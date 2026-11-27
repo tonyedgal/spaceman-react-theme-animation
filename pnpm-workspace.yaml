@@ -1,6 +1,6 @@
 packages:
   - 'packages/*'
-  - 'apps/examples/*'
+  - 'apps/*'
 
 overrides:
   launch-editor: ^2.14.2
