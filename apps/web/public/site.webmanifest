@@ -1,0 +1,11 @@
+{
+  "name": "Spaceman React Theme Animation",
+  "short_name": "Spaceman RTA",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ],
+  "theme_color": "#0c0c0b",
+  "background_color": "#0c0c0b",
+  "display": "standalone",
+  "start_url": "/"
+}
