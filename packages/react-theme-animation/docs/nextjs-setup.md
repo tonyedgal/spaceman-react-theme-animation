@@ -368,7 +368,7 @@ import {
 
 ## Reference Example
 
-- `apps/examples/example-next`
+- [Next.js guide](https://github.com/tonyedgal/spaceman-rta-framework-guides/tree/main/apps/example-next) ([live](https://rta.spaceman.sh/guides/next/))
 
 ## See Also
 

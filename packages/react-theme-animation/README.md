@@ -125,7 +125,9 @@ function ThemeToggle() {
 
 ## Documentation
 
-Repository documentation, framework guides, migration notes, and examples are linked from the GitHub docs hub:
+Live demos, the framework guides and an agent setup prompt are at https://rta.spaceman.sh.
+
+Repository documentation and migration notes are linked from the GitHub docs hub:
 
 - https://github.com/tonyedgal/spaceman-react-theme-animation#documentation
 
