@@ -16,6 +16,7 @@ export function HomePage(): React.JSX.Element {
     <div className='mx-auto flex w-full max-w-[640px] flex-col gap-12 px-5 pt-[max(20px,env(safe-area-inset-top))] pb-[max(32px,env(safe-area-inset-bottom))] md:gap-14 md:px-6'>
       <SiteHeader />
       <Hero />
+      <Guides />
       <section
         aria-label='Live demos'
         className='grid gap-x-3 gap-y-6 md:grid-cols-2'
@@ -27,7 +28,6 @@ export function HomePage(): React.JSX.Element {
       </section>
       <Install />
       <Usage />
-      <Guides />
       <SiteFooter />
     </div>
   )

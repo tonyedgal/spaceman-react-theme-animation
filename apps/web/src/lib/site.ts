@@ -23,6 +23,7 @@ export interface Framework {
   readonly label: string
   readonly guidePath: string
   readonly docPath: string
+  readonly summary: string
 }
 
 export const frameworks: readonly Framework[] = [
@@ -31,18 +32,21 @@ export const frameworks: readonly Framework[] = [
     label: 'Next.js',
     guidePath: '/guides/next/',
     docPath: '/docs/nextjs-setup.md',
+    summary: 'App Router setup',
   },
   {
     id: 'vite',
     label: 'Vite',
     guidePath: '/guides/vite/',
     docPath: '/docs/vite-setup.md',
+    summary: 'Single-page app setup',
   },
   {
     id: 'tanstack',
     label: 'TanStack Start',
     guidePath: '/guides/tanstack/',
     docPath: '/docs/tanstack-start-setup.md',
+    summary: 'Root route setup',
   },
 ]
 
