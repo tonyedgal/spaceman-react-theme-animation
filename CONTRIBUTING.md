@@ -16,10 +16,7 @@ This repository is a monorepo.
 
 ```text
 apps/
-  examples/
-    example-next/
-    example-tanstack/
-    example-tanstack-ssr/
+  web/
 packages/
   react-theme-animation/
 ```
@@ -28,9 +25,11 @@ packages/
 | ------------------------------------- | ------------------------------------------------- |
 | `packages/react-theme-animation`      | Published package source                          |
 | `packages/react-theme-animation/docs` | Framework setup guides                            |
-| `apps/examples/example-next`          | Next.js example app                               |
-| `apps/examples/example-tanstack`      | TanStack Start example using pre-hydration script |
-| `apps/examples/example-tanstack-ssr`  | TanStack Start example using cookie-based SSR     |
+| `apps/web`                            | The rta.spaceman.sh website (TanStack Start)      |
+
+The framework example apps live in the
+[spaceman-rta-framework-guides](https://github.com/tonyedgal/spaceman-rta-framework-guides)
+repository.
 
 ## Getting set up
 
@@ -61,9 +60,7 @@ Examples:
 
 ```bash
 pnpm --filter @space-man/react-theme-animation dev
-pnpm --filter example-next dev
-pnpm --filter example-tanstack dev
-pnpm --filter example-tanstack-ssr dev
+pnpm --filter web dev
 ```
 
 ## Verification
@@ -88,9 +85,7 @@ pnpm --filter @space-man/react-theme-animation test:browser
 ```bash
 pnpm --filter @space-man/react-theme-animation build
 pnpm --filter @space-man/react-theme-animation typecheck
-pnpm --filter example-next build
-pnpm --filter example-tanstack build
-pnpm --filter example-tanstack-ssr build
+pnpm --filter web build
 ```
 
 ## Documentation

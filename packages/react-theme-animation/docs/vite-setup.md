@@ -239,7 +239,7 @@ If your app already has a lot of CSS transitions, try enabling `disableTransitio
 
 ## Reference Example
 
-- `apps/examples/example-tanstack` for a root-level provider setup in a Vite-based app shell
+- [Vite guide](https://github.com/tonyedgal/spaceman-rta-framework-guides/tree/main/apps/example-vite) ([live](https://rta.spaceman.sh/guides/vite/))
 
 ## See Also
 

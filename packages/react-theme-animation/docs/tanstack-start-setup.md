@@ -61,8 +61,7 @@ The defaults differ: `TanStackThemeProvider` defaults `systemThemeMode` to `'css
 
 ## Reference Apps
 
-- `apps/examples/example-tanstack` - pre-hydration script setup
-- `apps/examples/example-tanstack-ssr` - cookie-based SSR setup
+- [TanStack Start guide](https://github.com/tonyedgal/spaceman-rta-framework-guides/tree/main/apps/example-tanstack) - pre-hydration script setup ([live](https://rta.spaceman.sh/guides/tanstack/))
 
 ## Option A: Cookie-Based SSR
 

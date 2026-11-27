@@ -19,11 +19,17 @@ Monorepo for `@space-man/react-theme-animation` and its example apps.
 
 - [`packages/react-theme-animation`](./packages/react-theme-animation/) - published package source
 
-## Workspace Examples
+## Website
 
-- [`apps/examples/example-next`](./apps/examples/example-next/) - Next.js example
-- [`apps/examples/example-tanstack`](./apps/examples/example-tanstack/) - TanStack Start example using pre-hydration script setup
-- [`apps/examples/example-tanstack-ssr`](./apps/examples/example-tanstack-ssr/) - TanStack Start example using cookie-based SSR setup
+- [`apps/web`](./apps/web/) - the [rta.spaceman.sh](https://rta.spaceman.sh) website, built with TanStack Start and deployed to Cloudflare
+
+## Framework Guides
+
+The framework guides live in [spaceman-rta-framework-guides](https://github.com/tonyedgal/spaceman-rta-framework-guides):
+
+- [Next.js guide](https://rta.spaceman.sh/guides/next/)
+- [Vite guide](https://rta.spaceman.sh/guides/vite/)
+- [TanStack Start guide](https://rta.spaceman.sh/guides/tanstack/)
 
 ## Development
 

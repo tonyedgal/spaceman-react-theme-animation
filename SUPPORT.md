@@ -23,7 +23,7 @@ Please check:
 
 - the package README: `packages/react-theme-animation/README.md`
 - the framework guides in `packages/react-theme-animation/docs/`
-- the example apps in `apps/examples/`
+- the framework guides at https://rta.spaceman.sh
 - `MIGRATION.md` if you are updating from older import paths
 
 ## Security
