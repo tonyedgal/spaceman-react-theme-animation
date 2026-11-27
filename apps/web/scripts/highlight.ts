@@ -5,12 +5,7 @@ import { fileURLToPath } from 'node:url'
 import { codeToTokens } from 'shiki'
 
 import { getPrompt } from '../src/lib/prompts.ts'
-import {
-  demoCode,
-  installCommand,
-  managers,
-  usage,
-} from '../src/lib/snippets.ts'
+import { installCommand, managers, usage } from '../src/lib/snippets.ts'
 import type { CodeLine } from '../src/lib/snippets.ts'
 import { codeThemes } from './code-themes.ts'
 
@@ -45,12 +40,6 @@ const output = {
     next: await tokens(usage.next.code, 'tsx'),
     vite: await tokens(usage.vite.code, 'tsx'),
     tanstack: await tokens(usage.tanstack.code, 'tsx'),
-  },
-  demos: {
-    effects: await tokens(demoCode.effects.code, 'tsx'),
-    colors: await tokens(demoCode.colors.code, 'tsx'),
-    origin: await tokens(demoCode.origin.code, 'tsx'),
-    hook: await tokens(demoCode.hook.code, 'tsx'),
   },
   prompts: {
     next: await tokens(getPrompt('next'), 'md'),

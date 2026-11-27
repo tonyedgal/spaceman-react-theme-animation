@@ -11,7 +11,6 @@ export function CodeBlock({
   copyLabel,
   caption,
   lineNumbers = false,
-  wrap = false,
   className,
 }: Readonly<{
   tokens: readonly CodeLine[]
@@ -19,7 +18,6 @@ export function CodeBlock({
   copyLabel: string
   caption?: string
   lineNumbers?: boolean
-  wrap?: boolean
   className?: string
 }>): React.JSX.Element {
   const pre = (
@@ -34,10 +32,7 @@ export function CodeBlock({
           <span
             key={line.k}
             className={clsx(
-              'block min-h-6 pr-4',
-              wrap
-                ? 'pl-[2ch] -indent-[2ch] break-words whitespace-pre-wrap'
-                : 'whitespace-pre',
+              'block min-h-6 pr-4 whitespace-pre',
               lineNumbers &&
                 'before:mr-5 before:inline-block before:w-4 before:text-right before:text-[var(--code-muted)] before:opacity-60 before:content-[counter(line)] before:[counter-increment:line]',
             )}
