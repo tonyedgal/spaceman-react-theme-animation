@@ -75,10 +75,65 @@ export const swatches = {
 export interface CodeToken {
   readonly k: string
   readonly c: string
-  readonly v: string
+  readonly s: Readonly<Record<string, string | undefined>>
 }
 
 export interface CodeLine {
   readonly k: string
   readonly t: readonly CodeToken[]
 }
+
+export const demoCode = {
+  effects: {
+    file: 'providers.tsx',
+    code: `<ThemeProvider
+  animationType='blur-circle'
+  duration={450}
+>
+  {children}
+</ThemeProvider>
+
+// circle · blur-circle · slide
+// clip-path · polygon-gradient
+// triangle · svg-logo`,
+  },
+  colors: {
+    file: 'providers.tsx',
+    code: `<ThemeProvider
+  colorThemes={['default', 'caffeine']}
+>
+
+const { switchColorTheme } = useTheme()
+
+switchColorTheme('caffeine', {
+  element: event.currentTarget,
+})`,
+  },
+  origin: {
+    file: 'tap-anywhere.tsx',
+    code: `const { switchTheme } = useTheme()
+
+onClick={(event) =>
+  switchTheme('dark', {
+    origin: {
+      x: event.clientX,
+      y: event.clientY,
+    },
+  })
+}`,
+  },
+  hook: {
+    file: 'theme-state.tsx',
+    code: `const {
+  theme,
+  resolvedTheme,
+  colorTheme,
+  switchTheme,
+  switchColorTheme,
+  toggleTheme,
+  ref, // on the trigger
+} = useTheme()`,
+  },
+} satisfies Record<string, Snippet>
+
+export type DemoCodeId = keyof typeof demoCode
