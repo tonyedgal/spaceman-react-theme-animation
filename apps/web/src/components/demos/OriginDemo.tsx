@@ -11,8 +11,6 @@ export function OriginDemo(): React.JSX.Element {
 
   return (
     <DemoCard
-      code='origin'
-      index='03'
       bleed
       title='Any origin'
       description='Start the reveal from a button, a point or a screen edge.'
