@@ -18,6 +18,7 @@ export function EffectDemo(): React.JSX.Element {
 
   return (
     <DemoCard
+      code='effects'
       index='01'
       title='Seven transitions'
       description='Pick an effect, then switch the theme from the button.'
