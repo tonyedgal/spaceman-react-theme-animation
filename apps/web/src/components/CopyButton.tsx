@@ -17,10 +17,12 @@ export function CopyButton({
   text,
   label,
   className,
+  tone = 'ui',
 }: Readonly<{
   text: string
   label: string
   className?: string
+  tone?: 'ui' | 'code'
 }>): React.JSX.Element {
   const { state, copy } = useCopy()
 
@@ -32,9 +34,11 @@ export function CopyButton({
       }}
       aria-label={state === 'failed' ? 'Copy failed' : label}
       className={clsx(
-        'press text-ink-11 relative grid size-7 shrink-0 place-items-center rounded-full',
+        'press relative grid size-7 shrink-0 place-items-center rounded-full',
         'before:absolute before:-inset-2 before:content-[""]',
-        '[@media(hover:hover)_and_(pointer:fine)]:hover:bg-ink-4 [@media(hover:hover)_and_(pointer:fine)]:hover:text-ink-12',
+        tone === 'code'
+          ? 'text-[var(--code-muted)] hover:bg-[color-mix(in_srgb,var(--code-foreground)_10%,transparent)] hover:text-[var(--code-foreground)]'
+          : 'text-ink-11 hover:bg-ink-4 hover:text-ink-12',
         className,
       )}
     >

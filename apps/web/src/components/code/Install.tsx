@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-import codeTokens from '@/generated/code-tokens.json'
+import { codeTokens } from '@/lib/code-tokens'
 import { installCommand, managers } from '@/lib/snippets'
 import type { Manager } from '@/lib/snippets'
 import { text } from '@/lib/text'

@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-import codeTokens from '@/generated/code-tokens.json'
+import { codeTokens } from '@/lib/code-tokens'
 import { frameworks } from '@/lib/site'
 import type { FrameworkId } from '@/lib/site'
 import { usage } from '@/lib/snippets'
