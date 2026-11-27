@@ -45,10 +45,11 @@ pids
 coverage/
 
 # Workspace apps
-apps/examples/*/node_modules/
-apps/examples/*/.next/
-apps/examples/*/out/
-apps/examples/*/.env.local
+apps/*/node_modules/
+apps/*/.output/
+apps/*/.wrangler/
+apps/*/.env.local
+apps/*/.tanstack/
 
 # Browser test artifacts
 **/test-results/
