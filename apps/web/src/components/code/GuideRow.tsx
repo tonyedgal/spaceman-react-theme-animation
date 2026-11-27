@@ -8,16 +8,18 @@ export function GuideRow({
   framework,
 }: Readonly<{ framework: Framework }>): React.JSX.Element {
   return (
-    <li>
+    <li className='flex min-w-0'>
       <a
         href={framework.guidePath}
-        className='text-ink-12 [@media(hover:hover)_and_(pointer:fine)]:hover:bg-ink-1 dark:[@media(hover:hover)_and_(pointer:fine)]:hover:bg-ink-3 flex min-h-12 items-center justify-between gap-4 px-4 text-sm transition-colors duration-150 ease-out'
+        className='press bg-raised dark:bg-ink-2 hover:bg-ink-1 dark:hover:bg-ink-3 flex min-h-16 min-w-0 flex-1 items-center justify-between gap-3 rounded-[var(--radius-container)] px-3.5 py-3 shadow-[var(--shadow-card)] transition-colors duration-150 ease-out max-md:min-h-14'
       >
-        <span>{framework.label}</span>
-        <span className='text-ink-10 flex shrink-0 items-center gap-1 text-xs'>
-          <span className='max-md:sr-only'>{framework.guidePath}</span>
-          <ArrowIcon className='size-3' />
+        <span className='flex min-w-0 flex-col'>
+          <span className='text-ink-12 text-sm'>{framework.label}</span>
+          <span className='text-ink-10 text-xs text-pretty'>
+            {framework.summary}
+          </span>
         </span>
+        <ArrowIcon className='text-ink-10 size-3.5 shrink-0' />
       </a>
     </li>
   )

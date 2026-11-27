@@ -7,10 +7,6 @@ export const text = {
   llms: 'llms.txt',
   madeBy: 'Made by ',
   guidesTitle: 'Framework guides',
-  guidesNote:
-    'Each guide is a small app you can run locally. The source is in ',
-  guidesRepo: 'spaceman-rta-framework-guides',
-  period: '.',
   install: 'Install',
   usage: 'Usage',
   dialogTitle: 'Set up with your agent',
