@@ -17,8 +17,6 @@ export function HookDemo(): React.JSX.Element {
 
   return (
     <DemoCard
-      code='hook'
-      index='04'
       title='One hook'
       description='Read and set everything from the same hook in any framework.'
     >

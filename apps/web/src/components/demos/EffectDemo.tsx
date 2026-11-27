@@ -1,15 +1,10 @@
 import React from 'react'
 
-import { effects, useEffectChoice } from '@/lib/effect'
+import { useEffectChoice } from '@/lib/effect'
 import { useTanStackTheme } from '@space-man/react-theme-animation'
 
-import { Segmented } from '../Segmented'
 import { DemoCard } from './DemoCard'
-
-const effectOptions = effects.map((item) => ({
-  value: item.type,
-  label: item.label,
-}))
+import { EffectPicker } from './EffectPicker'
 
 export function EffectDemo(): React.JSX.Element {
   const { effect, setEffect } = useEffectChoice()
@@ -18,18 +13,10 @@ export function EffectDemo(): React.JSX.Element {
 
   return (
     <DemoCard
-      code='effects'
-      index='01'
       title='Seven transitions'
       description='Pick an effect, then switch the theme from the button.'
     >
-      <Segmented
-        label='Transition effect'
-        options={effectOptions}
-        value={effect}
-        onChange={setEffect}
-        wrap
-      />
+      <EffectPicker value={effect} onChange={setEffect} />
       <button
         type='button'
         onClick={(event) => {

@@ -21,14 +21,12 @@ export function Segmented<T extends string>({
   value,
   onChange,
   className,
-  wrap = false,
 }: Readonly<{
   label: string
   options: readonly SegmentOption<T>[]
   value: T
   onChange: (value: T) => void
   className?: string
-  wrap?: boolean
 }>): React.JSX.Element {
   const id = useId()
   const reduce = useReducedMotion()
@@ -56,9 +54,7 @@ export function Segmented<T extends string>({
       aria-label={label}
       className={clsx(
         'bg-well flex w-fit max-w-full gap-0.5 rounded-[var(--radius-container)] p-0.5',
-        wrap
-          ? 'flex-wrap justify-center'
-          : '[scrollbar-width:none] overflow-x-auto',
+        '[scrollbar-width:none] overflow-x-auto',
         className,
       )}
     >
