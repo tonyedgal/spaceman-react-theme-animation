@@ -1,0 +1,126 @@
+import { execFileSync } from 'node:child_process'
+import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+import { frameworks, site } from '../src/lib/site.ts'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..')
+
+const publicDir = join(root, 'public')
+
+const docsSource = join(root, '..', '..', 'packages', 'react-theme-animation')
+
+function lastCommitDate(paths: readonly string[]): string | undefined {
+  try {
+    const output = execFileSync(
+      'git',
+      ['log', '-1', '--format=%cI', '--', ...paths],
+      { cwd: root, encoding: 'utf8' },
+    ).trim()
+
+    return output === '' ? undefined : output
+  } catch {
+    return undefined
+  }
+}
+
+const homeDate = lastCommitDate(['src', join(docsSource, 'README.md')])
+
+const urls = [
+  { loc: `${site.url}/`, lastmod: homeDate },
+  ...frameworks.map((item) => ({
+    loc: `${site.url}${item.guidePath}`,
+    lastmod: undefined,
+  })),
+]
+
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls
+  .map(
+    ({ loc, lastmod }) =>
+      `  <url>\n    <loc>${loc}</loc>${lastmod === undefined ? '' : `\n    <lastmod>${lastmod}</lastmod>`}\n  </url>`,
+  )
+  .join('\n')}
+</urlset>
+`
+
+const robots = `User-agent: *
+Allow: /
+
+Sitemap: ${site.url}/sitemap.xml
+`
+
+const docs = [
+  ['README.md', 'readme.md'],
+  ['docs/nextjs-setup.md', 'nextjs-setup.md'],
+  ['docs/vite-setup.md', 'vite-setup.md'],
+  ['docs/tanstack-start-setup.md', 'tanstack-start-setup.md'],
+  ['docs/theme-transitions.md', 'theme-transitions.md'],
+] as const
+
+mkdirSync(join(publicDir, 'docs'), { recursive: true })
+
+for (const [from, to] of docs) {
+  copyFileSync(join(docsSource, from), join(publicDir, 'docs', to))
+}
+
+const readme = readFileSync(join(docsSource, 'README.md'), 'utf8')
+
+const versionMatch = /"version":\s*"([^"]+)"/.exec(
+  readFileSync(join(docsSource, 'package.json'), 'utf8'),
+)
+
+const version = versionMatch?.[1] ?? 'latest'
+
+const llms = `# ${site.name}
+
+> ${site.description}
+
+Package: \`${site.packageName}\` (version ${version}, ESM only, React 18 or newer, peer dependencies \`motion\` and \`@radix-ui/react-select\`).
+
+Install with \`npm i ${site.packageName}\`, then pick the provider for your framework:
+
+- Next.js: \`ThemeProvider\` (or \`NextThemeProvider\`) in a \`'use client'\` providers file, hook \`useTheme\`.
+- Vite: \`ViteThemeProvider\`, hook \`useViteTheme\`.
+- TanStack Start: \`TanStackStartThemeScript\` in \`<head>\` and \`TanStackThemeProvider\`, hook \`useTanStackTheme\`.
+- Any React app: \`SpacemanThemeProvider\`, hook \`useSpacemanTheme\`.
+
+Put the hook's \`ref\` on the toggle button so the transition starts from it. The providers add the \`dark\` class to \`<html>\` and a \`theme-<name>\` class for color themes.
+
+## Setup guides
+
+${frameworks
+  .map(
+    (item) =>
+      `- [${item.label} setup](${site.url}${item.docPath}): full setup, props and common issues`,
+  )
+  .join('\n')}
+- [Theme transitions](${site.url}/docs/theme-transitions.md): the seven effects, origins, durations and SVG logos
+- [Package README](${site.url}/docs/readme.md): API reference for the shared hook
+
+## Example apps
+
+${frameworks
+  .map((item) => `- [${item.label} guide](${site.url}${item.guidePath})`)
+  .join('\n')}
+- [Source of the guides](${site.guidesRepo})
+
+## Links
+
+- [GitHub](${site.github})
+- [npm](${site.npm})
+`
+
+writeFileSync(join(publicDir, 'sitemap.xml'), sitemap)
+
+writeFileSync(join(publicDir, 'robots.txt'), robots)
+
+writeFileSync(join(publicDir, 'llms.txt'), llms)
+
+writeFileSync(join(publicDir, 'llms-full.txt'), `${llms}\n---\n\n${readme}`)
+
+process.stdout.write(
+  `seo: ${urls.length} sitemap urls, ${docs.length} docs, llms.txt\n`,
+)

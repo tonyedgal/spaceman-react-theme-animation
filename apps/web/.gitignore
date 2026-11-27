@@ -1,0 +1,8 @@
+dist/
+.wrangler/
+.tanstack/
+public/sitemap.xml
+public/robots.txt
+public/llms.txt
+public/llms-full.txt
+public/docs/

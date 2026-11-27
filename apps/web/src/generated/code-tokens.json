@@ -1,0 +1,520 @@
+{
+  "usage": {
+    "next": [
+      {
+        "k": "l0",
+        "t": [
+          {
+            "k": "l0t0",
+            "c": "'use client'",
+            "v": "var(--code-token-string-expression)"
+          }
+        ]
+      },
+      { "k": "l1", "t": [] },
+      {
+        "k": "l2",
+        "t": [
+          { "k": "l2t0", "c": "import", "v": "var(--code-token-keyword)" },
+          {
+            "k": "l2t1",
+            "c": " { ThemeProvider } ",
+            "v": "var(--code-foreground)"
+          },
+          { "k": "l2t2", "c": "from", "v": "var(--code-token-keyword)" },
+          { "k": "l2t3", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l2t4",
+            "c": "'@space-man/react-theme-animation'",
+            "v": "var(--code-token-string-expression)"
+          }
+        ]
+      },
+      { "k": "l3", "t": [] },
+      {
+        "k": "l4",
+        "t": [
+          { "k": "l4t0", "c": "export", "v": "var(--code-token-keyword)" },
+          { "k": "l4t1", "c": " ", "v": "var(--code-foreground)" },
+          { "k": "l4t2", "c": "function", "v": "var(--code-token-keyword)" },
+          { "k": "l4t3", "c": " ", "v": "var(--code-foreground)" },
+          { "k": "l4t4", "c": "Providers", "v": "var(--code-token-function)" },
+          {
+            "k": "l4t5",
+            "c": "({ children }) {",
+            "v": "var(--code-foreground)"
+          }
+        ]
+      },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "  ", "v": "var(--code-foreground)" },
+          { "k": "l5t1", "c": "return", "v": "var(--code-token-keyword)" },
+          { "k": "l5t2", "c": " (", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l6",
+        "t": [
+          { "k": "l6t0", "c": "    <", "v": "var(--code-foreground)" },
+          {
+            "k": "l6t1",
+            "c": "ThemeProvider",
+            "v": "var(--code-token-constant)"
+          },
+          { "k": "l6t2", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l6t3",
+            "c": "defaultTheme",
+            "v": "var(--code-token-function)"
+          },
+          { "k": "l6t4", "c": "=", "v": "var(--code-token-keyword)" },
+          {
+            "k": "l6t5",
+            "c": "'system'",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l6t6", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l6t7",
+            "c": "animationType",
+            "v": "var(--code-token-function)"
+          },
+          { "k": "l6t8", "c": "=", "v": "var(--code-token-keyword)" },
+          {
+            "k": "l6t9",
+            "c": "'circle'",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l6t10", "c": ">", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l7",
+        "t": [
+          {
+            "k": "l7t0",
+            "c": "      {children}",
+            "v": "var(--code-foreground)"
+          }
+        ]
+      },
+      {
+        "k": "l8",
+        "t": [
+          { "k": "l8t0", "c": "    </", "v": "var(--code-foreground)" },
+          {
+            "k": "l8t1",
+            "c": "ThemeProvider",
+            "v": "var(--code-token-constant)"
+          },
+          { "k": "l8t2", "c": ">", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l9",
+        "t": [{ "k": "l9t0", "c": "  )", "v": "var(--code-foreground)" }]
+      },
+      {
+        "k": "l10",
+        "t": [{ "k": "l10t0", "c": "}", "v": "var(--code-foreground)" }]
+      }
+    ],
+    "vite": [
+      {
+        "k": "l0",
+        "t": [
+          { "k": "l0t0", "c": "import", "v": "var(--code-token-keyword)" },
+          {
+            "k": "l0t1",
+            "c": " { ViteThemeProvider } ",
+            "v": "var(--code-foreground)"
+          },
+          { "k": "l0t2", "c": "from", "v": "var(--code-token-keyword)" },
+          { "k": "l0t3", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l0t4",
+            "c": "'@space-man/react-theme-animation'",
+            "v": "var(--code-token-string-expression)"
+          }
+        ]
+      },
+      { "k": "l1", "t": [] },
+      {
+        "k": "l2",
+        "t": [
+          { "k": "l2t0", "c": "createRoot", "v": "var(--code-token-function)" },
+          { "k": "l2t1", "c": "(", "v": "var(--code-foreground)" },
+          { "k": "l2t2", "c": "document", "v": "var(--code-token-constant)" },
+          {
+            "k": "l2t3",
+            "c": ".getElementById",
+            "v": "var(--code-token-function)"
+          },
+          { "k": "l2t4", "c": "(", "v": "var(--code-foreground)" },
+          {
+            "k": "l2t5",
+            "c": "'root'",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l2t6", "c": ")", "v": "var(--code-foreground)" },
+          { "k": "l2t7", "c": "!", "v": "var(--code-token-keyword)" },
+          { "k": "l2t8", "c": ")", "v": "var(--code-foreground)" },
+          { "k": "l2t9", "c": ".render", "v": "var(--code-token-function)" },
+          { "k": "l2t10", "c": "(", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l3",
+        "t": [
+          { "k": "l3t0", "c": "  <", "v": "var(--code-foreground)" },
+          {
+            "k": "l3t1",
+            "c": "ViteThemeProvider",
+            "v": "var(--code-token-constant)"
+          },
+          { "k": "l3t2", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l3t3",
+            "c": "defaultTheme",
+            "v": "var(--code-token-function)"
+          },
+          { "k": "l3t4", "c": "=", "v": "var(--code-token-keyword)" },
+          {
+            "k": "l3t5",
+            "c": "'system'",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l3t6", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l3t7",
+            "c": "animationType",
+            "v": "var(--code-token-function)"
+          },
+          { "k": "l3t8", "c": "=", "v": "var(--code-token-keyword)" },
+          {
+            "k": "l3t9",
+            "c": "'circle'",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l3t10", "c": ">", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l4",
+        "t": [
+          { "k": "l4t0", "c": "    <", "v": "var(--code-foreground)" },
+          { "k": "l4t1", "c": "App", "v": "var(--code-token-constant)" },
+          { "k": "l4t2", "c": " />", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "  </", "v": "var(--code-foreground)" },
+          {
+            "k": "l5t1",
+            "c": "ViteThemeProvider",
+            "v": "var(--code-token-constant)"
+          },
+          { "k": "l5t2", "c": ">", "v": "var(--code-foreground)" },
+          { "k": "l5t3", "c": ",", "v": "var(--code-token-punctuation)" }
+        ]
+      },
+      {
+        "k": "l6",
+        "t": [{ "k": "l6t0", "c": ")", "v": "var(--code-foreground)" }]
+      }
+    ],
+    "tanstack": [
+      {
+        "k": "l0",
+        "t": [
+          { "k": "l0t0", "c": "import", "v": "var(--code-token-keyword)" },
+          { "k": "l0t1", "c": " {", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l1",
+        "t": [
+          {
+            "k": "l1t0",
+            "c": "  TanStackStartThemeScript",
+            "v": "var(--code-foreground)"
+          },
+          { "k": "l1t1", "c": ",", "v": "var(--code-token-punctuation)" }
+        ]
+      },
+      {
+        "k": "l2",
+        "t": [
+          {
+            "k": "l2t0",
+            "c": "  TanStackThemeProvider",
+            "v": "var(--code-foreground)"
+          },
+          { "k": "l2t1", "c": ",", "v": "var(--code-token-punctuation)" }
+        ]
+      },
+      {
+        "k": "l3",
+        "t": [
+          { "k": "l3t0", "c": "} ", "v": "var(--code-foreground)" },
+          { "k": "l3t1", "c": "from", "v": "var(--code-token-keyword)" },
+          { "k": "l3t2", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l3t3",
+            "c": "'@space-man/react-theme-animation'",
+            "v": "var(--code-token-string-expression)"
+          }
+        ]
+      },
+      { "k": "l4", "t": [] },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "<", "v": "var(--code-foreground)" },
+          {
+            "k": "l5t1",
+            "c": "html",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l5t2", "c": " ", "v": "var(--code-foreground)" },
+          { "k": "l5t3", "c": "lang", "v": "var(--code-token-function)" },
+          { "k": "l5t4", "c": "=", "v": "var(--code-token-keyword)" },
+          {
+            "k": "l5t5",
+            "c": "'en'",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l5t6", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l5t7",
+            "c": "suppressHydrationWarning",
+            "v": "var(--code-token-function)"
+          },
+          { "k": "l5t8", "c": ">", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l6",
+        "t": [
+          { "k": "l6t0", "c": "  <", "v": "var(--code-foreground)" },
+          {
+            "k": "l6t1",
+            "c": "head",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l6t2", "c": ">", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l7",
+        "t": [
+          { "k": "l7t0", "c": "    <", "v": "var(--code-foreground)" },
+          {
+            "k": "l7t1",
+            "c": "TanStackStartThemeScript",
+            "v": "var(--code-token-constant)"
+          },
+          { "k": "l7t2", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l7t3",
+            "c": "systemThemeMode",
+            "v": "var(--code-token-function)"
+          },
+          { "k": "l7t4", "c": "=", "v": "var(--code-token-keyword)" },
+          {
+            "k": "l7t5",
+            "c": "'js'",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l7t6", "c": " />", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l8",
+        "t": [
+          { "k": "l8t0", "c": "    <", "v": "var(--code-foreground)" },
+          {
+            "k": "l8t1",
+            "c": "HeadContent",
+            "v": "var(--code-token-constant)"
+          },
+          { "k": "l8t2", "c": " />", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l9",
+        "t": [
+          { "k": "l9t0", "c": "  </", "v": "var(--code-foreground)" },
+          {
+            "k": "l9t1",
+            "c": "head",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l9t2", "c": ">", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l10",
+        "t": [
+          { "k": "l10t0", "c": "  <", "v": "var(--code-foreground)" },
+          {
+            "k": "l10t1",
+            "c": "body",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l10t2", "c": ">", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l11",
+        "t": [
+          { "k": "l11t0", "c": "    <", "v": "var(--code-foreground)" },
+          {
+            "k": "l11t1",
+            "c": "TanStackThemeProvider",
+            "v": "var(--code-token-constant)"
+          },
+          { "k": "l11t2", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l11t3",
+            "c": "systemThemeMode",
+            "v": "var(--code-token-function)"
+          },
+          { "k": "l11t4", "c": "=", "v": "var(--code-token-keyword)" },
+          {
+            "k": "l11t5",
+            "c": "'js'",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l11t6", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l11t7",
+            "c": "animationType",
+            "v": "var(--code-token-function)"
+          },
+          { "k": "l11t8", "c": "=", "v": "var(--code-token-keyword)" },
+          {
+            "k": "l11t9",
+            "c": "'circle'",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l11t10", "c": ">", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l12",
+        "t": [
+          { "k": "l12t0", "c": "      <", "v": "var(--code-foreground)" },
+          { "k": "l12t1", "c": "Outlet", "v": "var(--code-token-constant)" },
+          { "k": "l12t2", "c": " />", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l13",
+        "t": [
+          { "k": "l13t0", "c": "    </", "v": "var(--code-foreground)" },
+          {
+            "k": "l13t1",
+            "c": "TanStackThemeProvider",
+            "v": "var(--code-token-constant)"
+          },
+          { "k": "l13t2", "c": ">", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l14",
+        "t": [
+          { "k": "l14t0", "c": "  </", "v": "var(--code-foreground)" },
+          {
+            "k": "l14t1",
+            "c": "body",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l14t2", "c": ">", "v": "var(--code-foreground)" }
+        ]
+      },
+      {
+        "k": "l15",
+        "t": [
+          { "k": "l15t0", "c": "</", "v": "var(--code-foreground)" },
+          {
+            "k": "l15t1",
+            "c": "html",
+            "v": "var(--code-token-string-expression)"
+          },
+          { "k": "l15t2", "c": ">", "v": "var(--code-foreground)" }
+        ]
+      }
+    ]
+  },
+  "install": {
+    "npm": [
+      {
+        "k": "l0",
+        "t": [
+          { "k": "l0t0", "c": "npm", "v": "var(--code-token-function)" },
+          { "k": "l0t1", "c": " ", "v": "var(--code-foreground)" },
+          { "k": "l0t2", "c": "i", "v": "var(--code-token-string)" },
+          { "k": "l0t3", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l0t4",
+            "c": "@space-man/react-theme-animation",
+            "v": "var(--code-token-string)"
+          }
+        ]
+      }
+    ],
+    "pnpm": [
+      {
+        "k": "l0",
+        "t": [
+          { "k": "l0t0", "c": "pnpm", "v": "var(--code-token-function)" },
+          { "k": "l0t1", "c": " ", "v": "var(--code-foreground)" },
+          { "k": "l0t2", "c": "add", "v": "var(--code-token-string)" },
+          { "k": "l0t3", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l0t4",
+            "c": "@space-man/react-theme-animation",
+            "v": "var(--code-token-string)"
+          }
+        ]
+      }
+    ],
+    "yarn": [
+      {
+        "k": "l0",
+        "t": [
+          { "k": "l0t0", "c": "yarn", "v": "var(--code-token-function)" },
+          { "k": "l0t1", "c": " ", "v": "var(--code-foreground)" },
+          { "k": "l0t2", "c": "add", "v": "var(--code-token-string)" },
+          { "k": "l0t3", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l0t4",
+            "c": "@space-man/react-theme-animation",
+            "v": "var(--code-token-string)"
+          }
+        ]
+      }
+    ],
+    "bun": [
+      {
+        "k": "l0",
+        "t": [
+          { "k": "l0t0", "c": "bun", "v": "var(--code-token-function)" },
+          { "k": "l0t1", "c": " ", "v": "var(--code-foreground)" },
+          { "k": "l0t2", "c": "add", "v": "var(--code-token-string)" },
+          { "k": "l0t3", "c": " ", "v": "var(--code-foreground)" },
+          {
+            "k": "l0t4",
+            "c": "@space-man/react-theme-animation",
+            "v": "var(--code-token-string)"
+          }
+        ]
+      }
+    ]
+  }
+}

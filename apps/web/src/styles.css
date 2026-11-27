@@ -1,0 +1,367 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/geist-mono';
+
+@custom-variant dark (&:is(.dark *));
+
+/* palettes tint the neutral and pick the accent hue; steps keep their lightness so contrast holds */
+:root {
+  --ink-h: 90;
+  --ink-c: 0.004;
+  --accent-h: 255;
+  --accent-c: 0.16;
+
+  --l-1: 0.994;
+  --l-2: 0.982;
+  --l-3: 0.958;
+  --l-4: 0.936;
+  --l-5: 0.914;
+  --l-6: 0.89;
+  --l-7: 0.858;
+  --l-8: 0.8;
+  --l-9: 0.64;
+  --l-10: 0.56;
+  --l-11: 0.48;
+  --l-12: 0.24;
+
+  --ink-1: oklch(var(--l-1) var(--ink-c) var(--ink-h));
+  --ink-2: oklch(var(--l-2) var(--ink-c) var(--ink-h));
+  --ink-3: oklch(var(--l-3) var(--ink-c) var(--ink-h));
+  --ink-4: oklch(var(--l-4) var(--ink-c) var(--ink-h));
+  --ink-5: oklch(var(--l-5) var(--ink-c) var(--ink-h));
+  --ink-6: oklch(var(--l-6) var(--ink-c) var(--ink-h));
+  --ink-7: oklch(var(--l-7) var(--ink-c) var(--ink-h));
+  --ink-8: oklch(var(--l-8) var(--ink-c) var(--ink-h));
+  --ink-9: oklch(var(--l-9) var(--ink-c) var(--ink-h));
+  --ink-10: oklch(var(--l-10) var(--ink-c) var(--ink-h));
+  --ink-11: oklch(var(--l-11) var(--ink-c) var(--ink-h));
+  --ink-12: oklch(var(--l-12) var(--ink-c) var(--ink-h));
+
+  --accent-3: oklch(0.95 calc(var(--accent-c) * 0.2) var(--accent-h));
+  --accent-9: oklch(0.6 var(--accent-c) var(--accent-h));
+  --accent-11: oklch(0.48 var(--accent-c) var(--accent-h));
+
+  --surface-top: #fff;
+  --ground: var(--ink-2);
+  --raised: var(--surface-top);
+  --overlay: var(--surface-top);
+  --well: var(--ink-3);
+  --line: var(--ink-6);
+  --focus-ring: var(--ink-10);
+
+  --primary-bg: var(--ink-12);
+  --primary-fg: var(--ink-1);
+  --primary-hover: color-mix(
+    in oklab,
+    var(--primary-bg) 93%,
+    var(--primary-fg)
+  );
+
+  --shadow-ink: 33 32 28;
+  --shadow-button:
+    0 1px 2px 0 rgb(var(--shadow-ink) / 0.12),
+    0 0 0 1px rgb(var(--shadow-ink) / 0.08);
+  --shadow-primary: 0 0 0 1px var(--ink-1);
+  --shadow-card:
+    0 0 0 1px rgb(var(--shadow-ink) / 0.07),
+    0 1px 2px 0 rgb(var(--shadow-ink) / 0.12),
+    0 3px 4px -2px rgb(var(--shadow-ink) / 0.08);
+  --shadow-modal:
+    0 0 0 1px rgb(var(--shadow-ink) / 0.07),
+    0 1px 2px 0 rgb(var(--shadow-ink) / 0.14),
+    0 6px 8px -4px rgb(var(--shadow-ink) / 0.14);
+  --backdrop: rgb(0 0 0 / 0.3);
+
+  --radius-control: 6px;
+  --radius-container: 8px;
+  --radius-feature: 12px;
+  --radius-sheet: 14px;
+  --control-h: 36px;
+  --control-h-pill: 28px;
+
+  --code-foreground: var(--ink-12);
+  --code-muted: var(--ink-10);
+  --code-token-keyword: var(--accent-11);
+  --code-token-function: oklch(
+    0.5 calc(var(--accent-c) * 0.9) calc(var(--accent-h) + 60)
+  );
+  --code-token-string: oklch(
+    0.5 calc(var(--accent-c) * 0.8) calc(var(--accent-h) - 120)
+  );
+  --code-token-string-expression: var(--code-token-string);
+  --code-token-constant: oklch(
+    0.52 calc(var(--accent-c) * 0.8) calc(var(--accent-h) + 150)
+  );
+  --code-token-punctuation: var(--ink-11);
+  --code-token-parameter: var(--ink-12);
+  --code-token-comment: var(--ink-10);
+  --code-token-link: var(--accent-11);
+
+  --text-meta: 12px;
+  --leading-meta: 16px;
+  --text-body: 13px;
+  --leading-body: 20px;
+  --text-field: 13px;
+
+  color-scheme: light;
+}
+
+.dark {
+  --l-1: 0.18;
+  --l-2: 0.205;
+  --l-3: 0.24;
+  --l-4: 0.265;
+  --l-5: 0.29;
+  --l-6: 0.32;
+  --l-7: 0.37;
+  --l-8: 0.44;
+  --l-9: 0.52;
+  --l-10: 0.62;
+  --l-11: 0.8;
+  --l-12: 0.95;
+
+  --accent-3: oklch(0.27 calc(var(--accent-c) * 0.35) var(--accent-h));
+  --accent-9: oklch(0.68 var(--accent-c) var(--accent-h));
+  --accent-11: oklch(0.8 calc(var(--accent-c) * 0.8) var(--accent-h));
+
+  --code-token-function: oklch(
+    0.8 calc(var(--accent-c) * 0.7) calc(var(--accent-h) + 60)
+  );
+  --code-token-string: oklch(
+    0.8 calc(var(--accent-c) * 0.7) calc(var(--accent-h) - 120)
+  );
+  --code-token-constant: oklch(
+    0.8 calc(var(--accent-c) * 0.7) calc(var(--accent-h) + 150)
+  );
+
+  --surface-top: var(--ink-2);
+  --ground: oklch(0.13 var(--ink-c) var(--ink-h));
+  --raised: var(--ink-2);
+  --overlay: var(--ink-2);
+  --well: var(--ink-1);
+  --line: var(--ink-5);
+
+  --shadow-button: 0 0 0 0.5px var(--ink-6), 0 1px 2px 0 rgb(0 0 0 / 0.5);
+  --shadow-primary: 0 0 0 0.5px var(--primary-bg), 0 1px 2px 0 rgb(0 0 0 / 0.5);
+  --shadow-card:
+    0 0 0 0.5px var(--ink-6), 0 1px 2px 0 rgb(0 0 0 / 0.5),
+    0 3px 4px -2px rgb(0 0 0 / 0.4);
+  --shadow-modal:
+    0 0 0 0.5px var(--ink-7), 0 1px 2px 0 rgb(0 0 0 / 0.5),
+    0 6px 8px -4px rgb(0 0 0 / 0.5);
+  --backdrop: rgb(0 0 0 / 0.8);
+
+  color-scheme: dark;
+}
+
+.theme-caffeine {
+  --ink-h: 60;
+  --ink-c: 0.014;
+  --accent-h: 55;
+  --accent-c: 0.11;
+}
+
+.theme-mono {
+  --ink-h: 0;
+  --ink-c: 0;
+  --accent-h: 0;
+  --accent-c: 0;
+}
+
+.theme-supabase {
+  --ink-h: 160;
+  --ink-c: 0.008;
+  --accent-h: 155;
+  --accent-c: 0.15;
+}
+
+.theme-mocha {
+  --ink-h: 40;
+  --ink-c: 0.02;
+  --accent-h: 30;
+  --accent-c: 0.09;
+}
+
+.theme-perpetuity {
+  --ink-h: 200;
+  --ink-c: 0.02;
+  --accent-h: 195;
+  --accent-c: 0.1;
+}
+
+/* cards are a surface: controls on them take their edge from the card */
+.surface-card {
+  --shadow-button-on:
+    0 1px 2px 0 rgb(var(--shadow-ink) / 0.12),
+    0 0 0 1px rgb(var(--shadow-ink) / 0.08);
+}
+
+.dark .surface-card {
+  --shadow-button-on: 0 0 0 0.5px var(--ink-7), 0 1px 2px 0 rgb(0 0 0 / 0.5);
+}
+
+@media screen and (width < 48rem) {
+  :root {
+    --control-h: 44px;
+    --text-body: 15px;
+    --leading-body: 24px;
+    --text-meta: 15px;
+    --leading-meta: 20px;
+  }
+}
+
+@media (pointer: coarse) {
+  :root {
+    --text-field: 16px;
+  }
+}
+
+@theme inline {
+  --color-ink-1: var(--ink-1);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-ink-4: var(--ink-4);
+  --color-ink-5: var(--ink-5);
+  --color-ink-6: var(--ink-6);
+  --color-ink-7: var(--ink-7);
+  --color-ink-8: var(--ink-8);
+  --color-ink-9: var(--ink-9);
+  --color-ink-10: var(--ink-10);
+  --color-ink-11: var(--ink-11);
+  --color-ink-12: var(--ink-12);
+  --color-accent-3: var(--accent-3);
+  --color-accent-9: var(--accent-9);
+  --color-accent-11: var(--accent-11);
+  --color-ground: var(--ground);
+  --color-raised: var(--raised);
+  --color-overlay: var(--overlay);
+  --color-well: var(--well);
+  --color-line: var(--line);
+  --color-focus-ring: var(--focus-ring);
+  --color-primary: var(--primary-bg);
+  --color-primary-foreground: var(--primary-fg);
+  --color-primary-hover: var(--primary-hover);
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
+  --text-xs: var(--text-meta);
+  --text-xs--line-height: var(--leading-meta);
+  --text-sm: var(--text-body);
+  --text-sm--line-height: var(--leading-body);
+  --font-weight-normal: 500;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 500;
+  --breakpoint-md: 48rem;
+}
+
+@theme {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@layer base {
+  html {
+    background: var(--ground);
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    min-height: 100dvh;
+    background: var(--ground);
+    color: var(--ink-12);
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-size: var(--text-body);
+    line-height: var(--leading-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  [role='tab'],
+  [role='radio'] {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    touch-action: manipulation;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--accent-3);
+    color: var(--ink-12);
+  }
+}
+
+@layer components {
+  .press {
+    transition-property: transform, background-color, color, box-shadow;
+    transition-duration: 150ms;
+    transition-timing-function: var(--ease-out);
+  }
+
+  .press:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: var(--control-h);
+    padding-inline: 14px;
+    border-radius: var(--radius-control);
+    font-size: var(--text-body);
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+
+  .btn-primary {
+    background: var(--primary-bg);
+    color: var(--primary-fg);
+    box-shadow: var(--shadow-primary);
+  }
+
+  .btn-secondary {
+    background: var(--raised);
+    color: var(--ink-12);
+    box-shadow: var(--shadow-button-on, var(--shadow-button));
+  }
+
+  .dark .btn-secondary {
+    background: var(--ink-4);
+  }
+
+  .card {
+    background: var(--raised);
+    border-radius: var(--radius-feature);
+    box-shadow: var(--shadow-card);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-secondary:hover {
+      background: var(--ink-1);
+    }
+
+    .dark .btn-secondary:hover {
+      background: var(--ink-5);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .press:active:not(:disabled) {
+    transform: none;
+  }
+}

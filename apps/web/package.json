@@ -1,0 +1,44 @@
+{
+  "name": "web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm seo && pnpm highlight && vite build && tsx scripts/postbuild.ts && oxfmt -c ../../.oxfmtrc.json src/routeTree.gen.ts",
+    "deploy": "pnpm build && wrangler deploy",
+    "dev": "vite dev --port 3010",
+    "highlight": "tsx scripts/highlight.ts",
+    "og": "tsx scripts/og.ts",
+    "preview": "wrangler dev --port 3011",
+    "seo": "tsx scripts/seo.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist-mono": "5.3.0",
+    "@fontsource-variable/inter": "5.3.0",
+    "@radix-ui/react-dialog": "^1.3.1",
+    "@radix-ui/react-select": "^2.3.7",
+    "@space-man/react-theme-animation": "workspace:*",
+    "@tailwindcss/vite": "4.3.3",
+    "@tanstack/react-router": "1.170.46",
+    "@tanstack/react-start": "1.169.5",
+    "clsx": "^2.1.1",
+    "motion": "^14.0.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "tailwindcss": "4.3.3"
+  },
+  "devDependencies": {
+    "@fontsource/inter": "5.2.8",
+    "@resvg/resvg-js": "2.6.2",
+    "@types/node": "^26.6.4",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "satori": "0.63.2",
+    "shiki": "4.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3",
+    "vite": "8.3.8",
+    "wrangler": "4.165.0"
+  }
+}

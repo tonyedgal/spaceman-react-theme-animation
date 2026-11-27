@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "spaceman-rta-web",
+  "compatibility_date": "2026-11-01",
+  // static assets only: no worker code runs, so requests stay free on the workers free plan
+  "assets": {
+    "directory": "./dist/client",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+  },
+  "routes": [{ "pattern": "rta.spaceman.sh", "custom_domain": true }],
+}
