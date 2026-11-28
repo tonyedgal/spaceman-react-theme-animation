@@ -127,6 +127,9 @@ export function NextThemeProvider({
 
   const mounted = useHydrated()
 
+  // the pre-hydration script writes the light class, so the hook must own it too
+  const themeValue = useMemo(() => ({ light: 'light', ...value }), [value])
+
   const themeState = useThemeAnimation({
     ...animationOptions,
     animationType,
@@ -146,7 +149,7 @@ export function NextThemeProvider({
     nonce,
     theme: forcedTheme,
     themes: allowedThemes,
-    value,
+    value: themeValue,
   })
 
   const withTransitionsDisabled = useTransitionFreeze(
