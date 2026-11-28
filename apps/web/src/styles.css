@@ -1,81 +1,71 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/inter';
 @import '@fontsource-variable/geist-mono';
+@import '@fontsource/geist-mono/400.css';
+@import '@fontsource/geist-mono/500.css';
+@import '@fontsource/outfit/400.css';
+@import '@fontsource/outfit/500.css';
+@import '@fontsource/dm-sans/400.css';
+@import '@fontsource/dm-sans/500.css';
+@import '@fontsource/source-code-pro/400.css';
+@import '@fontsource/source-code-pro/500.css';
+@import './themes.css';
 
 @custom-variant dark (&:is(.dark *));
 
-/* palettes tint the neutral and pick the accent hue; steps keep their lightness so contrast holds */
+/* the tactile ink ladder is mixed from each theme's foreground and background */
 :root {
-  --ink-h: 90;
-  --ink-c: 0.004;
-  --accent-h: 255;
-  --accent-c: 0.16;
+  --ink-1: var(--background);
+  --ink-2: color-mix(in oklab, var(--foreground) 3%, var(--background));
+  --ink-3: color-mix(in oklab, var(--foreground) 6%, var(--background));
+  --ink-4: color-mix(in oklab, var(--foreground) 9%, var(--background));
+  --ink-5: color-mix(in oklab, var(--foreground) 12%, var(--background));
+  --ink-6: color-mix(in oklab, var(--foreground) 15%, var(--background));
+  --ink-7: color-mix(in oklab, var(--foreground) 20%, var(--background));
+  --ink-8: color-mix(in oklab, var(--foreground) 28%, var(--background));
+  --ink-9: color-mix(in oklab, var(--foreground) 48%, var(--background));
+  --ink-10: color-mix(in oklab, var(--foreground) 58%, var(--background));
+  --ink-11: color-mix(in oklab, var(--foreground) 72%, var(--background));
+  --ink-12: var(--foreground);
 
-  --l-1: 0.994;
-  --l-2: 0.982;
-  --l-3: 0.958;
-  --l-4: 0.936;
-  --l-5: 0.914;
-  --l-6: 0.89;
-  --l-7: 0.858;
-  --l-8: 0.8;
-  --l-9: 0.64;
-  --l-10: 0.56;
-  --l-11: 0.48;
-  --l-12: 0.24;
+  --accent-3: color-mix(in oklab, var(--primary) 14%, var(--background));
+  --accent-9: var(--primary);
+  --accent-11: color-mix(in oklab, var(--primary) 70%, var(--foreground));
 
-  --ink-1: oklch(var(--l-1) var(--ink-c) var(--ink-h));
-  --ink-2: oklch(var(--l-2) var(--ink-c) var(--ink-h));
-  --ink-3: oklch(var(--l-3) var(--ink-c) var(--ink-h));
-  --ink-4: oklch(var(--l-4) var(--ink-c) var(--ink-h));
-  --ink-5: oklch(var(--l-5) var(--ink-c) var(--ink-h));
-  --ink-6: oklch(var(--l-6) var(--ink-c) var(--ink-h));
-  --ink-7: oklch(var(--l-7) var(--ink-c) var(--ink-h));
-  --ink-8: oklch(var(--l-8) var(--ink-c) var(--ink-h));
-  --ink-9: oklch(var(--l-9) var(--ink-c) var(--ink-h));
-  --ink-10: oklch(var(--l-10) var(--ink-c) var(--ink-h));
-  --ink-11: oklch(var(--l-11) var(--ink-c) var(--ink-h));
-  --ink-12: oklch(var(--l-12) var(--ink-c) var(--ink-h));
-
-  --accent-3: oklch(0.95 calc(var(--accent-c) * 0.2) var(--accent-h));
-  --accent-9: oklch(0.6 var(--accent-c) var(--accent-h));
-  --accent-11: oklch(0.48 var(--accent-c) var(--accent-h));
-
-  --surface-top: #fff;
   --ground: var(--ink-2);
-  --raised: var(--surface-top);
-  --overlay: var(--surface-top);
-  --well: var(--ink-3);
-  --line: var(--ink-6);
-  --focus-ring: var(--ink-10);
+  --raised: var(--card);
+  --overlay: var(--popover);
+  --well: var(--input);
+  --line: var(--border);
+  --focus-ring: var(--ring);
 
-  --primary-bg: var(--ink-12);
-  --primary-fg: var(--ink-1);
+  --primary-bg: var(--primary);
+  --primary-fg: var(--primary-foreground);
   --primary-hover: color-mix(
     in oklab,
-    var(--primary-bg) 93%,
+    var(--primary-bg) 90%,
     var(--primary-fg)
   );
 
-  --shadow-ink: 33 32 28;
+  --shadow-tint: var(--shadow-color, #21201c);
   --shadow-button:
-    0 1px 2px 0 rgb(var(--shadow-ink) / 0.12),
-    0 0 0 1px rgb(var(--shadow-ink) / 0.08);
+    0 1px 2px 0 color-mix(in srgb, var(--shadow-tint) 12%, transparent),
+    0 0 0 1px color-mix(in srgb, var(--shadow-tint) 8%, transparent);
   --shadow-primary: 0 0 0 1px var(--ink-1);
   --shadow-card:
-    0 0 0 1px rgb(var(--shadow-ink) / 0.07),
-    0 1px 2px 0 rgb(var(--shadow-ink) / 0.12),
-    0 3px 4px -2px rgb(var(--shadow-ink) / 0.08);
+    0 0 0 1px color-mix(in srgb, var(--shadow-tint) 7%, transparent),
+    0 1px 2px 0 color-mix(in srgb, var(--shadow-tint) 12%, transparent),
+    0 3px 4px -2px color-mix(in srgb, var(--shadow-tint) 8%, transparent);
   --shadow-modal:
-    0 0 0 1px rgb(var(--shadow-ink) / 0.07),
-    0 1px 2px 0 rgb(var(--shadow-ink) / 0.14),
-    0 6px 8px -4px rgb(var(--shadow-ink) / 0.14);
+    0 0 0 1px color-mix(in srgb, var(--shadow-tint) 7%, transparent),
+    0 1px 2px 0 color-mix(in srgb, var(--shadow-tint) 14%, transparent),
+    0 6px 8px -4px color-mix(in srgb, var(--shadow-tint) 14%, transparent);
   --backdrop: rgb(0 0 0 / 0.3);
 
-  --radius-control: 6px;
-  --radius-container: 8px;
-  --radius-feature: 12px;
-  --radius-sheet: 14px;
+  --radius-control: calc(var(--radius) * 0.6);
+  --radius-container: calc(var(--radius) * 0.8);
+  --radius-feature: calc(var(--radius) * 1.2);
+  --radius-sheet: calc(var(--radius) * 1.4);
   --control-h: 36px;
   --control-h-pill: 28px;
 
@@ -89,29 +79,11 @@
 }
 
 .dark {
-  --l-1: 0.18;
-  --l-2: 0.205;
-  --l-3: 0.24;
-  --l-4: 0.265;
-  --l-5: 0.29;
-  --l-6: 0.32;
-  --l-7: 0.37;
-  --l-8: 0.44;
-  --l-9: 0.52;
-  --l-10: 0.62;
-  --l-11: 0.8;
-  --l-12: 0.95;
-
-  --accent-3: oklch(0.27 calc(var(--accent-c) * 0.35) var(--accent-h));
-  --accent-9: oklch(0.68 var(--accent-c) var(--accent-h));
-  --accent-11: oklch(0.8 calc(var(--accent-c) * 0.8) var(--accent-h));
-
-  --surface-top: var(--ink-2);
-  --ground: oklch(0.13 var(--ink-c) var(--ink-h));
-  --raised: var(--ink-2);
-  --overlay: var(--ink-2);
-  --well: var(--ink-1);
-  --line: var(--ink-5);
+  --ground: var(--background);
+  --ink-1: color-mix(in oklab, var(--foreground) 4%, var(--background));
+  --raised: var(--card);
+  --overlay: var(--popover);
+  --well: var(--background);
 
   --shadow-button: 0 0 0 0.5px var(--ink-6), 0 1px 2px 0 rgb(0 0 0 / 0.5);
   --shadow-primary: 0 0 0 0.5px var(--primary-bg), 0 1px 2px 0 rgb(0 0 0 / 0.5);
@@ -126,46 +98,9 @@
   color-scheme: dark;
 }
 
-.theme-caffeine {
-  --ink-h: 60;
-  --ink-c: 0.014;
-  --accent-h: 55;
-  --accent-c: 0.11;
-}
-
-.theme-mono {
-  --ink-h: 0;
-  --ink-c: 0;
-  --accent-h: 0;
-  --accent-c: 0;
-}
-
-.theme-supabase {
-  --ink-h: 160;
-  --ink-c: 0.008;
-  --accent-h: 155;
-  --accent-c: 0.15;
-}
-
-.theme-mocha {
-  --ink-h: 40;
-  --ink-c: 0.02;
-  --accent-h: 30;
-  --accent-c: 0.09;
-}
-
-.theme-perpetuity {
-  --ink-h: 200;
-  --ink-c: 0.02;
-  --accent-h: 195;
-  --accent-c: 0.1;
-}
-
 /* cards are a surface: controls on them take their edge from the card */
 .surface-card {
-  --shadow-button-on:
-    0 1px 2px 0 rgb(var(--shadow-ink) / 0.12),
-    0 0 0 1px rgb(var(--shadow-ink) / 0.08);
+  --shadow-button-on: var(--shadow-button);
 }
 
 .dark .surface-card {
@@ -213,8 +148,9 @@
   --color-primary: var(--primary-bg);
   --color-primary-foreground: var(--primary-fg);
   --color-primary-hover: var(--primary-hover);
-  --font-sans: 'Inter Variable', system-ui, sans-serif;
-  --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --tracking-normal: var(--tracking-normal, 0em);
   --text-xs: var(--text-meta);
   --text-xs--line-height: var(--leading-meta);
   --text-sm: var(--text-body);
@@ -243,6 +179,7 @@
     background: var(--ground);
     color: var(--ink-12);
     font-family: var(--font-sans);
+    letter-spacing: var(--tracking-normal, 0em);
     font-weight: 500;
     font-size: var(--text-body);
     line-height: var(--leading-body);
@@ -343,7 +280,7 @@
   --code-background: #ffffff;
   --code-foreground: #8388ad;
   --code-muted: #8388ad;
-  --code-border: rgb(33 32 28 / 0.1);
+  --code-border: color-mix(in srgb, var(--foreground) 10%, transparent);
   --code-scheme: light;
 }
 
