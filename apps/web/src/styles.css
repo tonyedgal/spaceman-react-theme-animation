@@ -1,5 +1,6 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/inter';
+@import '@fontsource/noto-sans/400.css';
+@import '@fontsource/noto-sans/500.css';
 @import '@fontsource-variable/geist-mono';
 @import '@fontsource/geist-mono/400.css';
 @import '@fontsource/geist-mono/500.css';
@@ -16,16 +17,16 @@
 /* the tactile ink ladder is mixed from each theme's foreground and background */
 :root {
   --ink-1: var(--background);
-  --ink-2: color-mix(in oklab, var(--foreground) 3%, var(--background));
-  --ink-3: color-mix(in oklab, var(--foreground) 6%, var(--background));
-  --ink-4: color-mix(in oklab, var(--foreground) 9%, var(--background));
-  --ink-5: color-mix(in oklab, var(--foreground) 12%, var(--background));
-  --ink-6: color-mix(in oklab, var(--foreground) 15%, var(--background));
-  --ink-7: color-mix(in oklab, var(--foreground) 20%, var(--background));
-  --ink-8: color-mix(in oklab, var(--foreground) 28%, var(--background));
-  --ink-9: color-mix(in oklab, var(--foreground) 48%, var(--background));
-  --ink-10: color-mix(in oklab, var(--foreground) 58%, var(--background));
-  --ink-11: color-mix(in oklab, var(--foreground) 72%, var(--background));
+  --ink-2: color-mix(in oklab, var(--foreground) 1.6%, var(--background));
+  --ink-3: color-mix(in oklab, var(--foreground) 4.8%, var(--background));
+  --ink-4: color-mix(in oklab, var(--foreground) 7.7%, var(--background));
+  --ink-5: color-mix(in oklab, var(--foreground) 10.6%, var(--background));
+  --ink-6: color-mix(in oklab, var(--foreground) 13.8%, var(--background));
+  --ink-7: color-mix(in oklab, var(--foreground) 18%, var(--background));
+  --ink-8: color-mix(in oklab, var(--foreground) 25.7%, var(--background));
+  --ink-9: color-mix(in oklab, var(--foreground) 46.9%, var(--background));
+  --ink-10: color-mix(in oklab, var(--foreground) 57.6%, var(--background));
+  --ink-11: color-mix(in oklab, var(--foreground) 68.2%, var(--background));
   --ink-12: var(--foreground);
 
   --accent-3: color-mix(in oklab, var(--primary) 14%, var(--background));
@@ -80,10 +81,20 @@
 
 .dark {
   --ground: var(--background);
-  --ink-1: color-mix(in oklab, var(--foreground) 4%, var(--background));
+  --ink-1: color-mix(in oklab, var(--foreground) 6.1%, var(--background));
+  --ink-2: color-mix(in oklab, var(--foreground) 9.1%, var(--background));
+  --ink-3: color-mix(in oklab, var(--foreground) 13.4%, var(--background));
+  --ink-4: color-mix(in oklab, var(--foreground) 16.5%, var(--background));
+  --ink-5: color-mix(in oklab, var(--foreground) 19.5%, var(--background));
+  --ink-6: color-mix(in oklab, var(--foreground) 23.2%, var(--background));
+  --ink-7: color-mix(in oklab, var(--foreground) 29.3%, var(--background));
+  --ink-8: color-mix(in oklab, var(--foreground) 37.8%, var(--background));
+  --ink-9: color-mix(in oklab, var(--foreground) 47.6%, var(--background));
+  --ink-10: color-mix(in oklab, var(--foreground) 59.8%, var(--background));
+  --ink-11: color-mix(in oklab, var(--foreground) 81.7%, var(--background));
   --raised: var(--card);
   --overlay: var(--popover);
-  --well: var(--background);
+  --well: var(--ink-1);
 
   --shadow-button: 0 0 0 0.5px var(--ink-6), 0 1px 2px 0 rgb(0 0 0 / 0.5);
   --shadow-primary: 0 0 0 0.5px var(--primary-bg), 0 1px 2px 0 rgb(0 0 0 / 0.5);
