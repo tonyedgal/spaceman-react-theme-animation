@@ -7,7 +7,15 @@ export default defineConfig({
     '**/.next/**',
     '**/coverage/**',
   ],
-  jsPlugins: [{ name: 'anti-slop', specifier: 'antislop-plugin' }],
+  jsPlugins: [
+    { name: 'anti-slop', specifier: 'antislop-plugin' },
+    { name: 'shadcn', specifier: '@shadcn/lint' },
+  ],
+  settings: {
+    shadcn: {
+      note: 'Use the theme tokens in apps/web/src/styles.css and apps/web/src/themes.css.',
+    },
+  },
   plugins: [
     'eslint',
     'typescript',
@@ -342,6 +350,17 @@ export default defineConfig({
             ],
           },
         ],
+      },
+    },
+    {
+      files: ['apps/web/src/**'],
+      rules: {
+        'shadcn/no-arbitrary-values': 'error',
+        'shadcn/no-inline-styles': 'error',
+        'shadcn/no-raw-colors': 'error',
+        'shadcn/no-restyle': 'error',
+        'shadcn/no-unknown-classes': 'error',
+        'shadcn/require-static-classes': 'error',
       },
     },
   ],
