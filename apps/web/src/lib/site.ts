@@ -62,7 +62,7 @@ export const colorThemes = [
 export type ColorThemeName = (typeof colorThemes)[number]
 
 export const colorThemeLabels: Record<ColorThemeName, string> = {
-  default: 'Default',
+  default: 'Sand',
   caffeine: 'Caffeine',
   mono: 'Mono',
   supabase: 'Supabase',
