@@ -36,7 +36,7 @@ const prompts: Record<FrameworkId, string> = {
     numbered([
       install,
       'In `src/main.tsx`, wrap `<App />` in `ViteThemeProvider` from `@space-man/react-theme-animation` with `defaultTheme="system"` and `defaultColorTheme="default"`.',
-      "To stop a flash of the wrong theme on load, add a small inline script to the `<head>` of `index.html` that reads `localStorage.getItem('vite-theme')` and adds the `dark` class to `<html>` when the saved theme is `dark`, or when it is `system` or missing and `prefers-color-scheme: dark` matches.",
+      'To stop a flash of the wrong theme on load, add `themeScript()` from `@space-man/react-theme-animation/vite` to the plugins in `vite.config.ts`. It applies the saved theme before React runs. If you change `storageKey`, `colorStorageKey` or `colorThemes` on the provider, pass the same values to `themeScript()`.',
       tailwind,
       'Add a theme toggle component. Call `useViteTheme()`, put its `ref` on the button so the transition starts from it, and call `toggleTheme()` on click. You can use the prebuilt `<ThemeSwitcher />` instead.',
       agentsNote('/docs/vite-setup.md'),
