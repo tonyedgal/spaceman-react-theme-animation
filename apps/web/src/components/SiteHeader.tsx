@@ -3,7 +3,7 @@ import React from 'react'
 import { site } from '@/lib/site'
 import { text } from '@/lib/text'
 
-import { GitHubIcon } from './icons/GitHubIcon'
+import { GitHubStars } from './GitHubStars'
 import { ThemeToggle } from './ThemeToggle'
 
 export function SiteHeader(): React.JSX.Element {
@@ -25,13 +25,7 @@ export function SiteHeader(): React.JSX.Element {
         <span className='text-ink-10 max-md:hidden'>{text.wordmarkSuffix}</span>
       </a>
       <div className='flex items-center gap-2'>
-        <a
-          href={site.github}
-          aria-label='GitHub repository'
-          className='press btn btn-secondary size-9 px-0 max-md:size-11'
-        >
-          <GitHubIcon />
-        </a>
+        <GitHubStars />
         <ThemeToggle />
       </div>
     </header>
