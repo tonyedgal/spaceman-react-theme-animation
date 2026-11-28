@@ -63,15 +63,6 @@ createRoot(document.getElementById('root')!).render(
   },
 } satisfies Record<FrameworkId, Snippet>
 
-export const swatches = {
-  default: { hue: 255, chroma: 0.16 },
-  caffeine: { hue: 55, chroma: 0.11 },
-  mono: { hue: 0, chroma: 0 },
-  supabase: { hue: 155, chroma: 0.15 },
-  mocha: { hue: 30, chroma: 0.09 },
-  perpetuity: { hue: 195, chroma: 0.1 },
-} as const
-
 export interface CodeToken {
   readonly k: string
   readonly c: string
