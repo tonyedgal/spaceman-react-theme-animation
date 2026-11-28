@@ -5,7 +5,7 @@ Monorepo for `@space-man/react-theme-animation` and its example apps.
 ## Documentation
 
 - [Package README](./packages/react-theme-animation/README.md) - installation, release notes, API overview, and package usage
-- [Next.js / SSR Setup Guide](./packages/react-theme-animation/docs/nextjs-setup.md) - Next.js App Router, Pages Router, SSR, and `ThemeProvider` / `useTheme`
+- [Next.js / SSR Setup Guide](./packages/react-theme-animation/docs/nextjs-setup.md) - Next.js App Router, Pages Router, SSR, and `NextThemeProvider` / `useNextTheme`
 - [TanStack Start Setup Guide](./packages/react-theme-animation/docs/tanstack-start-setup.md) - cookie-based SSR and pre-hydration script setups
 - [Vite React SPA Setup Guide](./packages/react-theme-animation/docs/vite-setup.md) - client-side setup and Vite provider usage
 - [Contributing Guide](./CONTRIBUTING.md) - monorepo structure, development workflow, and verification commands

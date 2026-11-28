@@ -85,10 +85,12 @@ Choose the right provider for your framework:
 
 | Provider              | Best For                       | Key Features                                      |
 | --------------------- | ------------------------------ | ------------------------------------------------- |
-| SpacemanThemeProvider | General React apps             | Universal provider with synchronized theme state  |
 | NextThemeProvider     | Next.js, Remix, SSR frameworks | Pre-hydration script, CSP support, animations     |
 | TanStackThemeProvider | TanStack Start apps            | Cookie SSR, pre-hydration script, system CSS mode |
 | ViteThemeProvider     | Vite React SPAs                | Lightweight, transition control, no SSR overhead  |
+| SpacemanThemeProvider | General React apps             | Universal provider with synchronized theme state  |
+
+Using another build tool? Read the [framework and build tools guide](https://github.com/tonyedgal/spaceman-rta-framework-guides).
 
 ## Quick Start
 
