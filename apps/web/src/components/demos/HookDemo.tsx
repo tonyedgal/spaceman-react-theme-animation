@@ -20,12 +20,12 @@ export function HookDemo(): React.JSX.Element {
       title='One hook'
       description='Read and set everything from the same hook in any framework.'
     >
-      <pre className='text-ink-11 w-full max-w-72 overflow-x-auto font-mono text-[13px] leading-6'>
+      <pre className='text-ink-11 text-code w-full max-w-72 overflow-x-auto font-mono leading-6'>
         <code>
           <span className='text-ink-12'>{text.hookName}</span>
           {text.hookOpen}
           {rows.map(([key, value]) => (
-            <span key={key} className='block pl-[2ch]'>
+            <span key={key} className='pl-indent block'>
               {`${key}: `}
               <span className='text-accent-11'>{show(value)}</span>
               {text.comma}

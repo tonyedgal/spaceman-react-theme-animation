@@ -11,6 +11,7 @@
 @import '@fontsource/source-code-pro/400.css';
 @import '@fontsource/source-code-pro/500.css';
 @import './themes.css';
+@import './generated/code-tokens.css';
 
 @custom-variant dark (&:is(.dark *));
 
@@ -67,6 +68,14 @@
   --radius-container: calc(var(--radius) * 0.8);
   --radius-feature: calc(var(--radius) * 1.2);
   --radius-sheet: calc(var(--radius) * 1.4);
+  --radius-frame: calc(var(--radius) * 1.4);
+  --radius-frame-inner: max(0px, calc(var(--radius-frame) - 5px));
+  --radius-seam: calc(var(--radius) * 0.3);
+  --radius-track-inner: max(0px, calc(var(--radius-feature) - 3px));
+  --radius-well: max(0px, calc(var(--radius-frame-inner) - 2px));
+  --shadow-button-on: var(--shadow-button);
+  --shadow-hairline: inset 0 0 0 0.5px var(--line);
+  --shadow-swatch: inset 0 0 0 1px rgb(0 0 0 / 0.12);
   --control-h: 36px;
   --control-h-pill: 28px;
 
@@ -166,10 +175,119 @@
   --text-xs--line-height: var(--leading-meta);
   --text-sm: var(--text-body);
   --text-sm--line-height: var(--leading-body);
+  --radius-control: var(--radius-control);
+  --radius-container: var(--radius-container);
+  --radius-feature: var(--radius-feature);
+  --radius-sheet: var(--radius-sheet);
+  --radius-frame: var(--radius-frame);
+  --radius-frame-inner: var(--radius-frame-inner);
+  --radius-seam: var(--radius-seam);
+  --radius-track-inner: var(--radius-track-inner);
+  --radius-well: var(--radius-well);
+  --shadow-button: var(--shadow-button);
+  --shadow-button-on: var(--shadow-button-on);
+  --shadow-card: var(--shadow-card);
+  --shadow-modal: var(--shadow-modal);
+  --shadow-hairline: var(--shadow-hairline);
+  --shadow-swatch: var(--shadow-swatch);
+  --color-backdrop: var(--backdrop);
+  --color-code-foreground: var(--code-foreground);
+  --color-code-muted: var(--code-muted);
+  --color-code-border: var(--code-border);
+  --color-code-hover: color-mix(
+    in srgb,
+    var(--code-foreground) 10%,
+    transparent
+  );
+  --text-display: 32px;
+  --text-display--line-height: 2.5rem;
+  --text-display-sm: 28px;
+  --text-display-sm--line-height: 2.25rem;
+  --text-code: 13px;
+  --tracking-control: -0.01em;
+  --tracking-display: -0.02em;
+  --blur-hairline: 2px;
+  --container-measure: 52ch;
   --font-weight-normal: 500;
   --font-weight-medium: 500;
   --font-weight-semibold: 500;
   --breakpoint-md: 48rem;
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility pt-safe-page {
+  padding-top: max(20px, env(safe-area-inset-top));
+}
+
+@utility pb-safe-page {
+  padding-bottom: max(32px, env(safe-area-inset-bottom));
+}
+
+@utility pb-safe-sheet {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+
+@utility max-h-sheet {
+  max-height: 90dvh;
+}
+
+@utility max-h-prompt {
+  max-height: 44dvh;
+}
+
+@utility w-dialog {
+  width: min(620px, calc(100vw - 48px));
+}
+
+@utility max-h-dialog {
+  max-height: min(720px, calc(100dvh - 48px));
+}
+
+@utility border-t-hairline {
+  border-top-width: 0.5px;
+}
+
+@utility border-b-hairline {
+  border-bottom-width: 0.5px;
+}
+
+@utility transition-pop {
+  transition-property: opacity, scale;
+}
+
+@utility bg-dots {
+  background-image: radial-gradient(var(--ink-6) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+@utility pl-indent {
+  padding-left: 2ch;
+}
+
+@utility hit-area {
+  &::before {
+    content: '';
+    position: absolute;
+    inset: -8px;
+  }
+}
+
+@utility line-counter {
+  counter-reset: line;
+}
+
+@utility line-number {
+  &::before {
+    content: counter(line);
+    counter-increment: line;
+  }
 }
 
 @theme {
@@ -394,62 +512,62 @@
   background: color-mix(in srgb, var(--code-foreground) 18%, transparent);
 }
 
-[data-code] span[style] {
+[data-code] [data-sk] {
   color: var(--shiki-sand-light, var(--code-foreground));
   font-style: var(--shiki-sand-light-font-style, normal);
 }
 
-.dark [data-code] span[style] {
+.dark [data-code] [data-sk] {
   color: var(--shiki-sand-dark, var(--code-foreground));
   font-style: var(--shiki-sand-dark-font-style, normal);
 }
 
-.theme-caffeine [data-code] span[style] {
+.theme-caffeine [data-code] [data-sk] {
   color: var(--shiki-caffeine-light, var(--code-foreground));
   font-style: var(--shiki-caffeine-light-font-style, normal);
 }
 
-.theme-caffeine.dark [data-code] span[style] {
+.theme-caffeine.dark [data-code] [data-sk] {
   color: var(--shiki-caffeine-dark, var(--code-foreground));
   font-style: var(--shiki-caffeine-dark-font-style, normal);
 }
 
-.theme-mocha [data-code] span[style] {
+.theme-mocha [data-code] [data-sk] {
   color: var(--shiki-caffeine-light, var(--code-foreground));
   font-style: var(--shiki-caffeine-light-font-style, normal);
 }
 
-.theme-mocha.dark [data-code] span[style] {
+.theme-mocha.dark [data-code] [data-sk] {
   color: var(--shiki-caffeine-dark, var(--code-foreground));
   font-style: var(--shiki-caffeine-dark-font-style, normal);
 }
 
-.theme-mono [data-code] span[style] {
+.theme-mono [data-code] [data-sk] {
   color: var(--shiki-mono-light, var(--code-foreground));
   font-style: var(--shiki-mono-light-font-style, normal);
 }
 
-.theme-mono.dark [data-code] span[style] {
+.theme-mono.dark [data-code] [data-sk] {
   color: var(--shiki-mono-dark, var(--code-foreground));
   font-style: var(--shiki-mono-dark-font-style, normal);
 }
 
-.theme-supabase [data-code] span[style] {
+.theme-supabase [data-code] [data-sk] {
   color: var(--shiki-supabase-light, var(--code-foreground));
   font-style: var(--shiki-supabase-light-font-style, normal);
 }
 
-.theme-supabase.dark [data-code] span[style] {
+.theme-supabase.dark [data-code] [data-sk] {
   color: var(--shiki-supabase-dark, var(--code-foreground));
   font-style: var(--shiki-supabase-dark-font-style, normal);
 }
 
-.theme-perpetuity [data-code] span[style] {
+.theme-perpetuity [data-code] [data-sk] {
   color: var(--shiki-perpetuity-light, var(--code-foreground));
   font-style: var(--shiki-perpetuity-light-font-style, normal);
 }
 
-.theme-perpetuity.dark [data-code] span[style] {
+.theme-perpetuity.dark [data-code] [data-sk] {
   color: var(--shiki-perpetuity-dark, var(--code-foreground));
   font-style: var(--shiki-perpetuity-dark-font-style, normal);
 }

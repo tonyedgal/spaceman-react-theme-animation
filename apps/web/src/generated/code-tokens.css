@@ -1,0 +1,337 @@
+[data-sk='0'] {
+  --shiki-sand-light: #6366b3;
+  --shiki-sand-dark: #acafff;
+  --shiki-caffeine-light: #7c6f64;
+  --shiki-caffeine-dark: #a89984;
+  --shiki-mono-light: #032f62;
+  --shiki-mono-dark: #a5d6ff;
+  --shiki-supabase-light: #b5695977;
+  --shiki-supabase-dark: #c98a7d77;
+  --shiki-perpetuity-light: #22863a;
+  --shiki-perpetuity-dark: #ffab70;
+}
+
+[data-sk='1'] {
+  --shiki-sand-light: #10a380;
+  --shiki-sand-dark: #23ebc0;
+  --shiki-caffeine-light: #79740e;
+  --shiki-caffeine-dark: #b8bb26;
+  --shiki-mono-light: #032f62;
+  --shiki-mono-dark: #a5d6ff;
+  --shiki-supabase-light: #b56959;
+  --shiki-supabase-dark: #c98a7d;
+  --shiki-perpetuity-light: #22863a;
+  --shiki-perpetuity-dark: #ffab70;
+}
+
+[data-sk='2'] {
+  --shiki-sand-light: #1585b3;
+  --shiki-sand-dark: #5cc9f5;
+  --shiki-caffeine-light: #9d0006;
+  --shiki-caffeine-dark: #fb4934;
+  --shiki-mono-light: #d73a49;
+  --shiki-mono-dark: #ff7b72;
+  --shiki-supabase-light: #1e754f;
+  --shiki-supabase-dark: #4d9375;
+  --shiki-perpetuity-light: #d32f2f;
+  --shiki-perpetuity-dark: #f97583;
+}
+
+[data-sk='3'] {
+  --shiki-sand-light: #8388ad;
+  --shiki-sand-dark: #9898a2;
+  --shiki-caffeine-light: #3c3836;
+  --shiki-caffeine-dark: #ebdbb2;
+  --shiki-mono-light: #24292e;
+  --shiki-mono-dark: #e6edf3;
+  --shiki-supabase-light: #393a34;
+  --shiki-supabase-dark: #dbd7caee;
+  --shiki-perpetuity-light: #24292eff;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='4'] {
+  --shiki-sand-light: #6366b3;
+  --shiki-sand-dark: #acafff;
+  --shiki-caffeine-light: #7c6f64;
+  --shiki-caffeine-dark: #a89984;
+  --shiki-mono-light: #24292e;
+  --shiki-mono-dark: #e6edf3;
+  --shiki-supabase-light: #999999;
+  --shiki-supabase-dark: #666666;
+  --shiki-perpetuity-light: #24292eff;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='5'] {
+  --shiki-sand-light: #8388ad;
+  --shiki-sand-dark: #9898a2;
+  --shiki-caffeine-light: #076678;
+  --shiki-caffeine-dark: #83a598;
+  --shiki-mono-light: #24292e;
+  --shiki-mono-dark: #e6edf3;
+  --shiki-supabase-light: #b07d48;
+  --shiki-supabase-dark: #bd976a;
+  --shiki-perpetuity-light: #24292eff;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='6'] {
+  --shiki-sand-light: #1585b3;
+  --shiki-sand-dark: #5cc9f5;
+  --shiki-caffeine-light: #af3a03;
+  --shiki-caffeine-dark: #fe8019;
+  --shiki-mono-light: #d73a49;
+  --shiki-mono-dark: #ff7b72;
+  --shiki-supabase-light: #ab5959;
+  --shiki-supabase-dark: #cb7676;
+  --shiki-perpetuity-light: #d32f2f;
+  --shiki-perpetuity-dark: #f97583;
+}
+
+[data-sk='7'] {
+  --shiki-sand-light: #de8601;
+  --shiki-sand-dark: #ffd493;
+  --shiki-caffeine-light: #b57614;
+  --shiki-caffeine-dark: #fabd2f;
+  --shiki-mono-light: #6f42c1;
+  --shiki-mono-dark: #d2a8ff;
+  --shiki-supabase-light: #59873a;
+  --shiki-supabase-dark: #80a665;
+  --shiki-perpetuity-light: #6f42c1;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='8'] {
+  --shiki-sand-light: #8388ad;
+  --shiki-sand-dark: #9898a2;
+  --shiki-caffeine-light: #076678;
+  --shiki-caffeine-dark: #83a598;
+  --shiki-mono-light: #e36209;
+  --shiki-mono-dark: #ffa657;
+  --shiki-supabase-light: #b07d48;
+  --shiki-supabase-dark: #bd976a;
+  --shiki-perpetuity-light: #24292eff;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='9'] {
+  --shiki-sand-light: #6366b3;
+  --shiki-sand-dark: #acafff;
+  --shiki-caffeine-light: #3c3836;
+  --shiki-caffeine-dark: #ebdbb2;
+  --shiki-mono-light: #24292e;
+  --shiki-mono-dark: #e6edf3;
+  --shiki-supabase-light: #999999;
+  --shiki-supabase-dark: #666666;
+  --shiki-perpetuity-light: #24292eff;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='10'] {
+  --shiki-sand-light: #6366b3;
+  --shiki-sand-dark: #acafff;
+  --shiki-caffeine-light: #076678;
+  --shiki-caffeine-dark: #83a598;
+  --shiki-mono-light: #24292e;
+  --shiki-mono-dark: #e6edf3;
+  --shiki-supabase-light: #999999;
+  --shiki-supabase-dark: #666666;
+  --shiki-perpetuity-light: #24292eff;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='11'] {
+  --shiki-sand-light: #6366b3;
+  --shiki-sand-dark: #acafff;
+  --shiki-caffeine-light: #427b58;
+  --shiki-caffeine-dark: #8ec07c;
+  --shiki-mono-light: #005cc5;
+  --shiki-mono-dark: #7ee787;
+  --shiki-supabase-light: #998418;
+  --shiki-supabase-dark: #b8a965;
+  --shiki-perpetuity-light: #1976d2;
+  --shiki-perpetuity-dark: #79b8ff;
+}
+
+[data-sk='12'] {
+  --shiki-sand-light: #b81ae6;
+  --shiki-sand-dark: #da68fb;
+  --shiki-caffeine-light: #b57614;
+  --shiki-caffeine-dark: #fabd2f;
+  --shiki-mono-light: #6f42c1;
+  --shiki-mono-dark: #79c0ff;
+  --shiki-supabase-light: #b07d48;
+  --shiki-supabase-dark: #bd976a;
+  --shiki-perpetuity-light: #6f42c1;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='13'] {
+  --shiki-sand-light: #1585b3;
+  --shiki-sand-dark: #5cc9f5;
+  --shiki-caffeine-light: #427b58;
+  --shiki-caffeine-dark: #8ec07c;
+  --shiki-mono-light: #d73a49;
+  --shiki-mono-dark: #ff7b72;
+  --shiki-supabase-light: #999999;
+  --shiki-supabase-dark: #666666;
+  --shiki-perpetuity-light: #d32f2f;
+  --shiki-perpetuity-dark: #f97583;
+}
+
+[data-sk='14'] {
+  --shiki-sand-light: #6366b3;
+  --shiki-sand-dark: #acafff;
+  --shiki-caffeine-light: #7c6f64;
+  --shiki-caffeine-dark: #a89984;
+  --shiki-mono-light: #24292e;
+  --shiki-mono-dark: #ff7b72;
+  --shiki-supabase-light: #999999;
+  --shiki-supabase-dark: #666666;
+  --shiki-perpetuity-light: #24292eff;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='15'] {
+  --shiki-sand-light: #8388ad;
+  --shiki-sand-dark: #9898a2;
+  --shiki-caffeine-light: #076678;
+  --shiki-caffeine-dark: #83a598;
+  --shiki-mono-light: #24292e;
+  --shiki-mono-dark: #e6edf3;
+  --shiki-supabase-light: #b07d48;
+  --shiki-supabase-dark: #bd976a;
+  --shiki-perpetuity-light: #1976d2;
+  --shiki-perpetuity-dark: #79b8ff;
+}
+
+[data-sk='16'] {
+  --shiki-sand-light: #6366b3;
+  --shiki-sand-dark: #acafff;
+  --shiki-caffeine-light: #7c6f64;
+  --shiki-caffeine-dark: #a89984;
+  --shiki-mono-light: #24292e;
+  --shiki-mono-dark: #e6edf3;
+  --shiki-supabase-light: #999999;
+  --shiki-supabase-dark: #666666;
+  --shiki-perpetuity-light: #6f42c1;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='17'] {
+  --shiki-sand-light: #1585b3;
+  --shiki-sand-dark: #5cc9f5;
+  --shiki-caffeine-light: #9d0006;
+  --shiki-caffeine-dark: #fb4934;
+  --shiki-mono-light: #d73a49;
+  --shiki-mono-dark: #ff7b72;
+  --shiki-supabase-light: #ab5959;
+  --shiki-supabase-dark: #cb7676;
+  --shiki-perpetuity-light: #d32f2f;
+  --shiki-perpetuity-dark: #f97583;
+}
+
+[data-sk='18'] {
+  --shiki-sand-light: #6366b3;
+  --shiki-sand-dark: #acafff;
+  --shiki-caffeine-light: #7c6f64;
+  --shiki-caffeine-dark: #a89984;
+  --shiki-mono-light: #24292e;
+  --shiki-mono-dark: #e6edf3;
+  --shiki-supabase-light: #999999;
+  --shiki-supabase-dark: #666666;
+  --shiki-perpetuity-light: #212121;
+  --shiki-perpetuity-dark: #bbbbbb;
+}
+
+[data-sk='19'] {
+  --shiki-sand-light: #6366b3;
+  --shiki-sand-dark: #acafff;
+  --shiki-caffeine-light: #427b58;
+  --shiki-caffeine-dark: #8ec07c;
+  --shiki-mono-light: #22863a;
+  --shiki-mono-dark: #7ee787;
+  --shiki-supabase-light: #1e754f;
+  --shiki-supabase-dark: #4d9375;
+  --shiki-perpetuity-light: #22863a;
+  --shiki-perpetuity-dark: #ffab70;
+}
+
+[data-sk='20'] {
+  --shiki-sand-light: #1585b3;
+  --shiki-sand-dark: #5cc9f5;
+  --shiki-caffeine-light: #7c6f64;
+  --shiki-caffeine-dark: #a89984;
+  --shiki-mono-light: #e36209;
+  --shiki-mono-dark: #ffa657;
+  --shiki-supabase-light: #a65e2b;
+  --shiki-supabase-dark: #d4976c;
+  --shiki-perpetuity-light: #24292eff;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='21'] {
+  --shiki-sand-light: #1585b3;
+  --shiki-sand-dark: #5cc9f5;
+  --shiki-caffeine-light: #3c3836;
+  --shiki-caffeine-dark: #ebdbb2;
+  --shiki-mono-light: #24292e;
+  --shiki-mono-dark: #e6edf3;
+  --shiki-supabase-light: #393a34;
+  --shiki-supabase-dark: #dbd7caee;
+  --shiki-perpetuity-light: #24292eff;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='22'] {
+  --shiki-sand-light: #6366b3;
+  --shiki-sand-dark: #acafff;
+  --shiki-caffeine-light: #7c6f64;
+  --shiki-caffeine-dark: #a89984;
+  --shiki-mono-light: #005cc5;
+  --shiki-mono-dark: #79c0ff;
+  --shiki-supabase-light: #999999;
+  --shiki-supabase-dark: #666666;
+  --shiki-perpetuity-light: #2b5581;
+  --shiki-perpetuity-dark: #9db1c5;
+}
+
+[data-sk='23'] {
+  --shiki-sand-light: #10a380;
+  --shiki-sand-dark: #23ebc0;
+  --shiki-caffeine-light: #427b58;
+  --shiki-caffeine-dark: #8ec07c;
+  --shiki-mono-light: #005cc5;
+  --shiki-mono-dark: #79c0ff;
+  --shiki-supabase-light: #393a34;
+  --shiki-supabase-dark: #dbd7caee;
+  --shiki-perpetuity-light: #2b5581;
+  --shiki-perpetuity-dark: #9db1c5;
+}
+
+[data-sk='24'] {
+  --shiki-sand-light: #de8601;
+  --shiki-sand-dark: #ffd493;
+  --shiki-caffeine-light: #b57614;
+  --shiki-caffeine-dark: #fabd2f;
+  --shiki-mono-light: #6f42c1;
+  --shiki-mono-dark: #ffa657;
+  --shiki-supabase-light: #59873a;
+  --shiki-supabase-dark: #80a665;
+  --shiki-perpetuity-light: #6f42c1;
+  --shiki-perpetuity-dark: #b392f0;
+}
+
+[data-sk='25'] {
+  --shiki-sand-light: #10a380;
+  --shiki-sand-dark: #23ebc0;
+  --shiki-caffeine-light: #79740e;
+  --shiki-caffeine-dark: #b8bb26;
+  --shiki-mono-light: #032f62;
+  --shiki-mono-dark: #a5d6ff;
+  --shiki-supabase-light: #b56959;
+  --shiki-supabase-dark: #c98a7d;
+  --shiki-perpetuity-light: #2b5581;
+  --shiki-perpetuity-dark: #9db1c5;
+}

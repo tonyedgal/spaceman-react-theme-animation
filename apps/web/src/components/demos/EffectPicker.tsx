@@ -52,13 +52,13 @@ export function EffectPicker({
     <div
       role='radiogroup'
       aria-label='Transition effect'
-      className='bg-ink-3 dark:bg-ink-1 flex w-full max-w-72 flex-col gap-[3px] rounded-[12px] p-[3px] shadow-[inset_0_0_0_0.5px_var(--line)]'
+      className='bg-ink-3 dark:bg-ink-1 rounded-feature shadow-hairline flex w-full max-w-72 flex-col gap-0.75 p-0.75'
     >
       {rows.map((row, rowIndex) => (
         <div
           key={row[0]?.type}
           className={clsx(
-            'grid gap-[3px]',
+            'grid gap-0.75',
             row.length === 4 ? 'grid-cols-4' : 'grid-cols-3',
           )}
         >
@@ -83,7 +83,7 @@ export function EffectPicker({
                   onKeyDown(event, index)
                 }}
                 className={clsx(
-                  'relative h-8 min-w-0 rounded-[9px] px-1 text-xs tracking-[-0.01em] transition-colors duration-150 ease-out max-md:h-11',
+                  'rounded-track-inner tracking-control relative h-8 min-w-0 px-1 text-xs transition-colors duration-150 ease-out max-md:h-11',
                   active ? 'text-ink-12' : 'text-ink-11 hover:text-ink-12',
                 )}
               >
@@ -95,7 +95,7 @@ export function EffectPicker({
                         ? { duration: 0 }
                         : { type: 'spring', bounce: 0.12, duration: 0.4 }
                     }
-                    className='bg-raised dark:bg-ink-4 absolute inset-0 rounded-[9px] shadow-[var(--shadow-button)]'
+                    className='bg-raised dark:bg-ink-4 rounded-track-inner shadow-button absolute inset-0'
                   />
                 ) : null}
                 <span className='relative block truncate'>{item.label}</span>

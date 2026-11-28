@@ -66,7 +66,7 @@ createRoot(document.getElementById('root')!).render(
 export interface CodeToken {
   readonly k: string
   readonly c: string
-  readonly s: Readonly<Record<string, string | undefined>>
+  readonly s: string
 }
 
 export interface CodeLine {

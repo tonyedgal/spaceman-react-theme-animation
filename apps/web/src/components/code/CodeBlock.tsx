@@ -23,8 +23,8 @@ export function CodeBlock({
   const pre = (
     <pre
       className={clsx(
-        'min-w-0 flex-1 [scrollbar-width:none] overflow-x-auto py-3 pl-4 font-mono text-xs leading-6 [&::-webkit-scrollbar]:hidden',
-        lineNumbers && '[counter-reset:line]',
+        'min-w-0 flex-1 scrollbar-none overflow-x-auto py-3 pl-4 font-mono text-xs leading-6',
+        lineNumbers && 'line-counter',
       )}
     >
       <code>
@@ -34,11 +34,11 @@ export function CodeBlock({
             className={clsx(
               'block min-h-6 pr-4 whitespace-pre',
               lineNumbers &&
-                'before:mr-5 before:inline-block before:w-4 before:text-right before:text-[var(--code-muted)] before:opacity-60 before:content-[counter(line)] before:[counter-increment:line]',
+                'line-number before:text-code-muted before:mr-5 before:inline-block before:w-4 before:text-right before:opacity-60',
             )}
           >
             {line.t.map((token) => (
-              <span key={token.k} style={token.s}>
+              <span key={token.k} data-sk={token.s}>
                 {token.c}
               </span>
             ))}
@@ -53,7 +53,7 @@ export function CodeBlock({
       <figure
         data-code=''
         className={clsx(
-          'flex min-w-0 items-start rounded-[var(--radius-container)]',
+          'rounded-container flex min-w-0 items-start',
           className,
         )}
       >
@@ -68,12 +68,9 @@ export function CodeBlock({
   return (
     <figure
       data-code=''
-      className={clsx(
-        'min-w-0 overflow-hidden rounded-[var(--radius-container)]',
-        className,
-      )}
+      className={clsx('rounded-container min-w-0 overflow-hidden', className)}
     >
-      <figcaption className='flex h-10 items-center justify-between gap-3 border-b-[0.5px] border-[var(--code-border)] pr-1.5 pl-4 text-xs text-[var(--code-muted)]'>
+      <figcaption className='border-b-hairline border-code-border text-code-muted flex h-10 items-center justify-between gap-3 pr-1.5 pl-4 text-xs'>
         <span className='truncate font-mono'>{caption}</span>
         <CopyButton text={copyText} label={copyLabel} tone='code' />
       </figcaption>

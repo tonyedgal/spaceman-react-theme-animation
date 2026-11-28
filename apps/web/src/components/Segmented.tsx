@@ -53,8 +53,8 @@ export function Segmented<T extends string>({
       role='radiogroup'
       aria-label={label}
       className={clsx(
-        'bg-well flex w-fit max-w-full gap-0.5 rounded-[var(--radius-container)] p-0.5',
-        '[scrollbar-width:none] overflow-x-auto',
+        'bg-well rounded-container flex w-fit max-w-full gap-0.5 p-0.5',
+        'scrollbar-none overflow-x-auto',
         className,
       )}
     >
@@ -78,7 +78,7 @@ export function Segmented<T extends string>({
               if (move(event.key, index)) event.preventDefault()
             }}
             className={clsx(
-              'relative h-7 shrink-0 rounded-[var(--radius-control)] px-2.5 text-xs tracking-[-0.01em] whitespace-nowrap transition-colors duration-150 ease-out max-md:h-9 max-md:px-3',
+              'rounded-control tracking-control relative h-7 shrink-0 px-2.5 text-xs whitespace-nowrap transition-colors duration-150 ease-out max-md:h-9 max-md:px-3',
               active ? 'text-ink-12' : 'text-ink-11',
               '[@media(hover:hover)_and_(pointer:fine)]:hover:text-ink-12',
             )}
@@ -91,7 +91,7 @@ export function Segmented<T extends string>({
                     ? { duration: 0 }
                     : { type: 'spring', bounce: 0.12, duration: 0.4 }
                 }
-                className='bg-raised dark:bg-ink-4 absolute inset-0 rounded-[var(--radius-control)] shadow-[var(--shadow-button)]'
+                className='bg-raised dark:bg-ink-4 rounded-control shadow-button absolute inset-0'
               />
             ) : null}
             <span className='relative'>{option.label}</span>

@@ -15,7 +15,7 @@ export function SheetHandle({
       onPointerDown={onDragStart}
       className='mx-auto grid h-11 w-24 shrink-0 cursor-grab touch-none place-items-center'
     >
-      <span className='bg-raised dark:bg-ink-6 h-[5px] w-9 rounded-full shadow-[var(--shadow-button)]' />
+      <span className='bg-raised dark:bg-ink-6 shadow-button h-1.25 w-9 rounded-full' />
     </button>
   )
 }
