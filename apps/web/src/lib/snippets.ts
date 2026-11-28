@@ -22,13 +22,13 @@ export const usage = {
     file: 'app/providers.tsx',
     code: `'use client'
 
-import { ThemeProvider } from '${site.packageName}'
+import { NextThemeProvider } from '${site.packageName}'
 
 export function Providers({ children }) {
   return (
-    <ThemeProvider defaultTheme='system' animationType='circle'>
+    <NextThemeProvider defaultTheme='system' animationType='circle'>
       {children}
-    </ThemeProvider>
+    </NextThemeProvider>
   )
 }`,
   },

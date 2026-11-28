@@ -82,9 +82,9 @@ Package: \`${site.packageName}\` (version ${version}, ESM only, React 18 or newe
 
 Install with \`npm i ${site.packageName}\`, then pick the provider for your framework:
 
-- Next.js: \`ThemeProvider\` (or \`NextThemeProvider\`) in a \`'use client'\` providers file, hook \`useTheme\`.
-- Vite: \`ViteThemeProvider\`, hook \`useViteTheme\`.
+- Next.js: \`NextThemeProvider\` in a \`'use client'\` providers file, hook \`useNextTheme\`.
 - TanStack Start: \`TanStackStartThemeScript\` in \`<head>\` and \`TanStackThemeProvider\`, hook \`useTanStackTheme\`.
+- Single-page app (Vite): \`ViteThemeProvider\`, hook \`useViteTheme\`. Add \`themeScript()\` from \`${site.packageName}/vite\` to stop the flash on load. Other build tools: ${site.guidesRepo}
 - Any React app: \`SpacemanThemeProvider\`, hook \`useSpacemanTheme\`.
 
 Put the hook's \`ref\` on the toggle button so the transition starts from it. The providers add the \`dark\` class to \`<html>\` and a \`theme-<name>\` class for color themes.
