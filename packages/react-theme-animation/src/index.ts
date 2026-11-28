@@ -75,3 +75,7 @@ export { TRANSITION_DIRECTIONS } from './core/types'
 export { preloadThemeLogo } from './core/logo'
 
 export { useHydrated } from './react/hooks/use-hydrated'
+
+export { getThemeScript } from './core/theme-script'
+
+export type { ThemeScriptOptions } from './core/theme-script'

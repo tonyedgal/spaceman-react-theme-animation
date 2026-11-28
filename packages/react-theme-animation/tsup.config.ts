@@ -6,6 +6,7 @@ export default defineConfig({
     'core/index': 'src/core/index.ts',
     'react/index': 'src/react/index.ts',
     'tanstack/index': 'src/tanstack/index.ts',
+    'vite/index': 'src/vite/index.ts',
   },
   format: ['esm'],
   dts: true,
