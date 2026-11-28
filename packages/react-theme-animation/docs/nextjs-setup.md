@@ -17,23 +17,21 @@ npm install @space-man/react-theme-animation
 Import public APIs from the package root:
 
 ```tsx
-import { ThemeProvider, useTheme } from '@space-man/react-theme-animation'
+import {
+  NextThemeProvider,
+  useNextTheme,
+} from '@space-man/react-theme-animation'
 ```
 
-In the App Router, import `ThemeProvider` from a local client component such as
+In the App Router, import `NextThemeProvider` from a local client component such as
 `app/providers.tsx`, then render that local component from `app/layout.tsx`. This keeps the layout
 as a server component while the theme provider runs on the client.
 
-For Next.js usage, the package exposes both:
-
-- `ThemeProvider` / `useTheme` for a drop-in `next-themes`-style API
-- `NextThemeProvider` / `useNextTheme` if you prefer the framework-specific names
-
-They point to the same implementation.
+`ThemeProvider` and `useTheme` are older names for the same provider and hook. They still work in version 3.
 
 ## When To Use This Provider
 
-Use `ThemeProvider` or `NextThemeProvider` when you need:
+Use `NextThemeProvider` when you need:
 
 - pre-hydration theme application to reduce flash on SSR pages
 - a `next-themes`-style API for theme state and setters
@@ -47,13 +45,13 @@ Use `ThemeProvider` or `NextThemeProvider` when you need:
 'use client'
 
 import type { ReactNode } from 'react'
-import { ThemeProvider } from '@space-man/react-theme-animation'
+import { NextThemeProvider } from '@space-man/react-theme-animation'
 
 export function Providers({ children }: { children: ReactNode }) {
   return (
-    <ThemeProvider defaultTheme='system' defaultColorTheme='default'>
+    <NextThemeProvider defaultTheme='system' defaultColorTheme='default'>
       {children}
-    </ThemeProvider>
+    </NextThemeProvider>
   )
 }
 ```
@@ -79,13 +77,13 @@ export default function RootLayout({ children }: { children: ReactNode }) {
 ```tsx
 // pages/_app.tsx
 import type { AppProps } from 'next/app'
-import { ThemeProvider } from '@space-man/react-theme-animation'
+import { NextThemeProvider } from '@space-man/react-theme-animation'
 
 export default function App({ Component, pageProps }: AppProps) {
   return (
-    <ThemeProvider defaultTheme='system' defaultColorTheme='default'>
+    <NextThemeProvider defaultTheme='system' defaultColorTheme='default'>
       <Component {...pageProps} />
-    </ThemeProvider>
+    </NextThemeProvider>
   )
 }
 ```
@@ -95,10 +93,10 @@ export default function App({ Component, pageProps }: AppProps) {
 ```tsx
 'use client'
 
-import { useTheme } from '@space-man/react-theme-animation'
+import { useNextTheme } from '@space-man/react-theme-animation'
 
 export function ThemeToggle() {
-  const { theme, toggleTheme, ref } = useTheme()
+  const { theme, toggleTheme, ref } = useNextTheme()
 
   return (
     <button ref={ref} onClick={() => toggleTheme()}>
@@ -113,10 +111,10 @@ export function ThemeToggle() {
 ```tsx
 'use client'
 
-import { useTheme } from '@space-man/react-theme-animation'
+import { useNextTheme } from '@space-man/react-theme-animation'
 
 export function ColorThemeButtons() {
-  const { createColorThemeToggle, isColorThemeActive } = useTheme()
+  const { createColorThemeToggle, isColorThemeActive } = useNextTheme()
 
   return (
     <div>
@@ -179,7 +177,7 @@ If your app uses CSP headers, pass the nonce into the provider. The pre-hydratio
 'use client'
 
 import type { ReactNode } from 'react'
-import { ThemeProvider } from '@space-man/react-theme-animation'
+import { NextThemeProvider } from '@space-man/react-theme-animation'
 
 export function Providers({
   children,
@@ -188,7 +186,7 @@ export function Providers({
   children: ReactNode
   nonce?: string
 }) {
-  return <ThemeProvider nonce={nonce}>{children}</ThemeProvider>
+  return <NextThemeProvider nonce={nonce}>{children}</NextThemeProvider>
 }
 ```
 
@@ -226,7 +224,7 @@ By default the provider uses `class` mode and applies:
 If you want custom values, pass a `value` map:
 
 ```tsx
-<ThemeProvider
+<NextThemeProvider
   attribute='class'
   value={{
     light: 'theme-light',
@@ -235,7 +233,7 @@ If you want custom values, pass a `value` map:
   }}
 >
   {children}
-</ThemeProvider>
+</NextThemeProvider>
 ```
 
 ## Complete Example
@@ -245,11 +243,11 @@ If you want custom values, pass a `value` map:
 'use client'
 
 import type { ReactNode } from 'react'
-import { ThemeProvider } from '@space-man/react-theme-animation'
+import { NextThemeProvider } from '@space-man/react-theme-animation'
 
 export function Providers({ children }: { children: ReactNode }) {
   return (
-    <ThemeProvider
+    <NextThemeProvider
       attribute='class'
       defaultTheme='system'
       defaultColorTheme='default'
@@ -258,7 +256,7 @@ export function Providers({ children }: { children: ReactNode }) {
       disableTransitionOnChange
     >
       {children}
-    </ThemeProvider>
+    </NextThemeProvider>
   )
 }
 ```
@@ -284,10 +282,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
 // components/theme-toggle.tsx
 'use client'
 
-import { useTheme } from '@space-man/react-theme-animation'
+import { useNextTheme } from '@space-man/react-theme-animation'
 
 export function ThemeToggle() {
-  const { theme, setTheme } = useTheme()
+  const { theme, setTheme } = useNextTheme()
 
   return (
     <div>
@@ -350,10 +348,10 @@ client component:
 'use client'
 
 import type { ReactNode } from 'react'
-import { ThemeProvider } from '@space-man/react-theme-animation'
+import { NextThemeProvider } from '@space-man/react-theme-animation'
 
 export function Providers({ children }: { children: ReactNode }) {
-  return <ThemeProvider>{children}</ThemeProvider>
+  return <NextThemeProvider>{children}</NextThemeProvider>
 }
 ```
 
