@@ -3,15 +3,13 @@ import React from 'react'
 
 import { colorThemeLabels } from '@/lib/site'
 import type { ColorThemeName } from '@/lib/site'
-import { swatches } from '@/lib/snippets'
 import { useTanStackTheme } from '@space-man/react-theme-animation'
 
 export function ColorSwatch({
   name,
 }: Readonly<{ name: ColorThemeName }>): React.JSX.Element {
-  const { colorTheme, switchColorTheme } = useTanStackTheme()
+  const { colorTheme, resolvedTheme, switchColorTheme } = useTanStackTheme()
   const active = colorTheme === name
-  const { hue, chroma } = swatches[name]
 
   return (
     <button
@@ -33,8 +31,11 @@ export function ColorSwatch({
     >
       <span
         aria-hidden
-        className='size-3 shrink-0 rounded-full shadow-[inset_0_0_0_1px_rgb(0_0_0/0.12)]'
-        style={{ background: `oklch(0.6 ${String(chroma)} ${String(hue)})` }}
+        className={clsx(
+          'size-3 shrink-0 rounded-full bg-(--primary) shadow-[inset_0_0_0_1px_rgb(0_0_0/0.12)]',
+          `theme-${name}`,
+          resolvedTheme === 'dark' && 'dark',
+        )}
       />
       {colorThemeLabels[name]}
     </button>
