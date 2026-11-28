@@ -48,3 +48,7 @@ export {
   getAnimationPosition,
   getSlideFromCoords,
 } from './utils/animations'
+
+export { getThemeScript } from './theme-script'
+
+export type { ThemeScriptOptions } from './theme-script'
