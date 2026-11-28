@@ -51,6 +51,58 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
 )
 ```
 
+## Prevent The Flash On Load
+
+A single-page app paints `index.html` before React runs. Without a script, a saved dark theme shows light for a moment. Add the theme script to the start of `<head>`. It reads the saved theme and writes the same classes as `ViteThemeProvider`, before the first paint.
+
+### Vite
+
+Add the plugin to `vite.config.ts`:
+
+```ts
+import react from '@vitejs/plugin-react'
+import { themeScript } from '@space-man/react-theme-animation/vite'
+import { defineConfig } from 'vite'
+
+export default defineConfig({
+  plugins: [react(), themeScript()],
+})
+```
+
+### Other bundlers
+
+`getThemeScript()` returns the script as a string. Put it in an inline `<script>` at the start of `<head>`:
+
+```ts
+import { getThemeScript } from '@space-man/react-theme-animation/core'
+
+const html = `<script>${getThemeScript()}</script>`
+```
+
+- **Rsbuild:** pass it in `html.tags`.
+- **Rspack and webpack:** put it in the `templateContent` of `HtmlRspackPlugin` or `html-webpack-plugin`.
+- **Farm:** add `themeScript()` to `vitePlugins`.
+- **Parcel, esbuild, Bun and Ionify:** write `index.html` from a template before the build.
+
+Each setup is a working app in the [build tool examples](https://github.com/tonyedgal/spaceman-rta-framework-guides/tree/main/apps).
+
+### Options
+
+Pass the same values to the script and the provider. The defaults match `ViteThemeProvider`.
+
+| Option              | Default                       |
+| ------------------- | ----------------------------- |
+| `storageKey`        | `'vite-theme'`                |
+| `colorStorageKey`   | `'vite-color-theme'`          |
+| `defaultTheme`      | `'system'`                    |
+| `defaultColorTheme` | `'default'`                   |
+| `themes`            | `['light', 'dark', 'system']` |
+| `colorThemes`       | `['default']`                 |
+| `globalClassName`   | `'dark'`                      |
+| `colorThemePrefix`  | `'theme-'`                    |
+
+The Vite plugin also takes `nonce` for a Content Security Policy.
+
 ## Theme Toggle Example
 
 ```tsx
