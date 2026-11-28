@@ -5,7 +5,7 @@ import { text } from '@/lib/text'
 
 export function SiteFooter(): React.JSX.Element {
   return (
-    <footer className='border-line text-ink-10 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-t-[0.5px] pt-6 text-xs'>
+    <footer className='border-line text-ink-10 border-t-hairline flex flex-wrap items-center justify-between gap-x-6 gap-y-3 pt-6 text-xs'>
       <span>
         {text.madeBy}
         <a

@@ -24,9 +24,9 @@ export function OriginDemo(): React.JSX.Element {
             animationOff: event.detail === 0,
           }).catch(() => undefined)
         }}
-        className='group text-ink-11 relative grid min-h-56 w-full flex-1 cursor-crosshair place-items-center rounded-[7px] bg-[radial-gradient(var(--ink-6)_1px,transparent_1px)] bg-[size:12px_12px] text-xs'
+        className='group text-ink-11 rounded-well bg-dots relative grid min-h-56 w-full flex-1 cursor-crosshair place-items-center text-xs'
       >
-        <span className='bg-raised dark:bg-ink-4 rounded-full px-2.5 py-1 shadow-[var(--shadow-button-on)]'>
+        <span className='bg-raised dark:bg-ink-4 shadow-button-on rounded-full px-2.5 py-1'>
           {text.tapAnywhere}
         </span>
       </button>

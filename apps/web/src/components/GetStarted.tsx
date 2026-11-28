@@ -40,7 +40,7 @@ export function GetStarted({
           <Dialog.Portal forceMount>
             <Dialog.Overlay asChild forceMount>
               <motion.div
-                className='fixed inset-0 z-40 bg-[var(--backdrop)] backdrop-blur-[2px]'
+                className='bg-backdrop backdrop-blur-hairline fixed inset-0 z-40'
                 initial={{ opacity: 0 }}
                 animate={overlayIn}
                 exit={overlayOut}
@@ -68,10 +68,10 @@ export function GetStarted({
                   }
                 }}
                 className={clsx(
-                  'bg-overlay text-ink-12 fixed z-50 flex flex-col shadow-[var(--shadow-modal)] outline-none',
+                  'bg-overlay text-ink-12 shadow-modal fixed z-50 flex flex-col outline-none',
                   phone
-                    ? 'inset-x-0 bottom-0 max-h-[90dvh] rounded-t-[var(--radius-sheet)] pb-[max(12px,env(safe-area-inset-bottom))]'
-                    : 'top-1/2 left-1/2 max-h-[min(720px,calc(100dvh-48px))] w-[min(620px,calc(100vw-48px))] rounded-[var(--radius-feature)]',
+                    ? 'max-h-sheet rounded-t-sheet pb-safe-sheet inset-x-0 bottom-0'
+                    : 'max-h-dialog w-dialog rounded-feature top-1/2 left-1/2',
                 )}
               >
                 <PromptPanel

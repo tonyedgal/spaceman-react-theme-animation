@@ -13,7 +13,7 @@ import { SiteHeader } from './SiteHeader'
 
 export function HomePage(): React.JSX.Element {
   return (
-    <div className='mx-auto flex w-full max-w-[640px] flex-col gap-12 px-5 pt-[max(20px,env(safe-area-inset-top))] pb-[max(32px,env(safe-area-inset-bottom))] md:gap-14 md:px-6'>
+    <div className='pt-safe-page pb-safe-page mx-auto flex w-full max-w-160 flex-col gap-12 px-5 md:gap-14 md:px-6'>
       <SiteHeader />
       <Hero />
       <Guides />

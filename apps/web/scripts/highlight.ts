@@ -11,6 +11,25 @@ import { codeThemes } from './code-themes.ts'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 
+const styles = new Map<string, string>()
+
+function styleKey(style: Readonly<Record<string, string>>): string {
+  const body = Object.entries(style)
+    .filter(([key]) => key.startsWith('--shiki-'))
+    .map(([key, value]) => `${key}:${value}`)
+    .join(';')
+
+  const existing = styles.get(body)
+
+  if (existing !== undefined) return existing
+
+  const key = String(styles.size)
+
+  styles.set(body, key)
+
+  return key
+}
+
 async function tokens(
   code: string,
   lang: 'tsx' | 'bash' | 'md',
@@ -26,11 +45,7 @@ async function tokens(
     t: line.map((token, tokenIndex) => ({
       k: `l${lineIndex}t${tokenIndex}`,
       c: token.content,
-      s: Object.fromEntries(
-        Object.entries(token.htmlStyle ?? {}).filter(([key]) =>
-          key.startsWith('--shiki-'),
-        ),
-      ),
+      s: styleKey(token.htmlStyle ?? {}),
     })),
   }))
 }
@@ -61,4 +76,16 @@ writeFileSync(
   `${JSON.stringify(output)}\n`,
 )
 
-process.stdout.write('highlight: wrote src/generated/code-tokens.json\n')
+writeFileSync(
+  join(root, 'src', 'generated', 'code-tokens.css'),
+  [...styles]
+    .map(
+      ([body, key]) =>
+        `[data-sk='${key}'] {\n  ${body.replaceAll(';', ';\n  ')};\n}\n`,
+    )
+    .join('\n'),
+)
+
+process.stdout.write(
+  'highlight: wrote src/generated/code-tokens.json and code-tokens.css\n',
+)

@@ -23,16 +23,16 @@ export function ColorSwatch({
         }).catch(() => undefined)
       }}
       className={clsx(
-        'press flex h-9 items-center gap-2 rounded-[var(--radius-control)] pr-3 pl-2.5 text-sm tracking-[-0.01em] max-md:h-11',
+        'press rounded-control tracking-control flex h-9 items-center gap-2 pr-3 pl-2.5 text-sm max-md:h-11',
         active
-          ? 'bg-raised text-ink-12 dark:bg-ink-4 shadow-[var(--shadow-button-on)]'
+          ? 'bg-raised text-ink-12 dark:bg-ink-4 shadow-button-on'
           : 'text-ink-11 [@media(hover:hover)_and_(pointer:fine)]:hover:bg-ink-3 [@media(hover:hover)_and_(pointer:fine)]:hover:text-ink-12',
       )}
     >
       <span
         aria-hidden
         className={clsx(
-          'size-3 shrink-0 rounded-full bg-(--primary) shadow-[inset_0_0_0_1px_rgb(0_0_0/0.12)]',
+          'shadow-swatch size-3 shrink-0 rounded-full bg-(--primary)',
           `theme-${name}`,
           resolvedTheme === 'dark' && 'dark',
         )}
