@@ -4,7 +4,7 @@ export const site = {
   url: 'https://rta.spaceman.sh',
   title: 'Spaceman React Theme Animation: animated dark mode for React',
   description:
-    'Animated theme switching for React with the View Transitions API. Dark mode, color themes and no-flash setups for Next.js, Vite and TanStack Start.',
+    'Animated theme switching for React with the View Transitions API. Dark mode, color themes and no-flash setups for Next.js, TanStack Start and Vite.',
   packageName: '@space-man/react-theme-animation',
   github: 'https://github.com/tonyedgal/spaceman-react-theme-animation',
   guidesRepo: 'https://github.com/tonyedgal/spaceman-rta-framework-guides',
@@ -24,6 +24,7 @@ export interface Framework {
   readonly guidePath: string
   readonly docPath: string
   readonly summary: string
+  readonly kind: 'framework' | 'spa'
 }
 
 export const frameworks: readonly Framework[] = [
@@ -33,13 +34,7 @@ export const frameworks: readonly Framework[] = [
     guidePath: '/guides/next/',
     docPath: '/docs/nextjs-setup.md',
     summary: 'App Router setup',
-  },
-  {
-    id: 'vite',
-    label: 'Vite',
-    guidePath: '/guides/vite/',
-    docPath: '/docs/vite-setup.md',
-    summary: 'Single-page app setup',
+    kind: 'framework',
   },
   {
     id: 'tanstack',
@@ -47,6 +42,15 @@ export const frameworks: readonly Framework[] = [
     guidePath: '/guides/tanstack/',
     docPath: '/docs/tanstack-start-setup.md',
     summary: 'Root route setup',
+    kind: 'framework',
+  },
+  {
+    id: 'vite',
+    label: 'Vite',
+    guidePath: '/guides/vite/',
+    docPath: '/docs/vite-setup.md',
+    summary: 'Single-page app setup',
+    kind: 'spa',
   },
 ]
 

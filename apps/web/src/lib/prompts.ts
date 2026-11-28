@@ -22,9 +22,9 @@ const prompts: Record<FrameworkId, string> = {
     '',
     numbered([
       install,
-      'Create `app/providers.tsx` with `\'use client\'`. Wrap `children` in `ThemeProvider` from `@space-man/react-theme-animation` with `defaultTheme="system"` and `defaultColorTheme="default"`. Render `<Providers>` inside `<body>` in `app/layout.tsx`, and add `suppressHydrationWarning` to `<html>`. The provider adds its own pre-hydration script, so the page does not flash.',
+      'Create `app/providers.tsx` with `\'use client\'`. Wrap `children` in `NextThemeProvider` from `@space-man/react-theme-animation` with `defaultTheme="system"` and `defaultColorTheme="default"`. Render `<Providers>` inside `<body>` in `app/layout.tsx`, and add `suppressHydrationWarning` to `<html>`. The provider adds its own pre-hydration script, so the page does not flash.',
       tailwind,
-      'Add a theme toggle client component. Call `useTheme()`, put its `ref` on the button so the transition starts from it, and call `toggleTheme()` on click. You can use the prebuilt `<ThemeSwitcher />` instead.',
+      'Add a theme toggle client component. Call `useNextTheme()`, put its `ref` on the button so the transition starts from it, and call `toggleTheme()` on click. You can use the prebuilt `<ThemeSwitcher />` instead.',
       agentsNote('/docs/nextjs-setup.md'),
       closing,
     ]),
