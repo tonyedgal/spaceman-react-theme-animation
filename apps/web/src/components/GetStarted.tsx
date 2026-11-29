@@ -9,7 +9,7 @@ import {
 import React, { useState } from 'react'
 
 import { dialogMotion, shouldCloseSheet } from '@/lib/dialog-motion'
-import type { FrameworkId } from '@/lib/site'
+import type { SetupId } from '@/lib/site'
 import { text } from '@/lib/text'
 import { useIsPhone } from '@/lib/use-is-phone'
 
@@ -23,7 +23,7 @@ export function GetStarted({
   className,
 }: Readonly<{ className?: string }>): React.JSX.Element {
   const [open, setOpen] = useState(false)
-  const [framework, setFramework] = useState<FrameworkId>('next')
+  const [setup, setSetup] = useState<SetupId>('next')
   const phone = useIsPhone()
   const reduced = useReducedMotion() === true
   const dragControls = useDragControls()
@@ -76,8 +76,8 @@ export function GetStarted({
               >
                 <PromptPanel
                   phone={phone}
-                  framework={framework}
-                  onFrameworkChange={setFramework}
+                  setup={setup}
+                  onSetupChange={setSetup}
                   onClose={() => {
                     setOpen(false)
                   }}

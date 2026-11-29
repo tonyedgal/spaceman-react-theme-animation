@@ -57,6 +57,7 @@ const docs = [
   ['docs/nextjs-setup.md', 'nextjs-setup.md'],
   ['docs/vite-setup.md', 'vite-setup.md'],
   ['docs/tanstack-start-setup.md', 'tanstack-start-setup.md'],
+  ['docs/spa-build-tools.md', 'spa-build-tools.md'],
   ['docs/theme-transitions.md', 'theme-transitions.md'],
 ] as const
 
@@ -97,6 +98,7 @@ ${frameworks
       `- [${item.label} setup](${site.url}${item.docPath}): full setup, props and common issues`,
   )
   .join('\n')}
+- [Other SPA build tools setup](${site.url}/docs/spa-build-tools.md): Farm, Rsbuild, Rspack, webpack, esbuild, Parcel, Bun and Ionify
 - [Theme transitions](${site.url}/docs/theme-transitions.md): the seven effects, origins, durations and SVG logos
 - [Package README](${site.url}/docs/readme.md): API reference for the shared hook
 

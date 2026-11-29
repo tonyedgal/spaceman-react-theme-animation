@@ -1,13 +1,13 @@
 import raw from '@/generated/code-tokens.json'
 
-import type { FrameworkId } from './site'
+import type { FrameworkId, SetupId } from './site'
 import type { CodeLine, Manager } from './snippets'
 
 type Group<Key extends string> = Readonly<Record<Key, readonly CodeLine[]>>
 
 interface CodeTokens {
   readonly usage: Group<FrameworkId>
-  readonly prompts: Group<FrameworkId>
+  readonly prompts: Group<SetupId>
   readonly install: Group<Manager>
 }
 

@@ -54,6 +54,39 @@ export const frameworks: readonly Framework[] = [
   },
 ]
 
+export type BuildToolId =
+  | 'farm'
+  | 'rsbuild'
+  | 'rspack'
+  | 'webpack'
+  | 'esbuild'
+  | 'parcel'
+  | 'bun'
+  | 'ionify'
+
+export type SetupId = FrameworkId | BuildToolId
+
+export interface BuildTool {
+  readonly id: BuildToolId
+  readonly label: string
+}
+
+export const buildTools: readonly BuildTool[] = [
+  { id: 'farm', label: 'Farm' },
+  { id: 'rsbuild', label: 'Rsbuild' },
+  { id: 'rspack', label: 'Rspack' },
+  { id: 'webpack', label: 'webpack' },
+  { id: 'esbuild', label: 'esbuild' },
+  { id: 'parcel', label: 'Parcel' },
+  { id: 'bun', label: 'Bun' },
+  { id: 'ionify', label: 'Ionify' },
+]
+
+export const setupIds: readonly SetupId[] = [
+  ...frameworks.map((item) => item.id),
+  ...buildTools.map((item) => item.id),
+]
+
 export const colorThemes = [
   'default',
   'caffeine',

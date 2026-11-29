@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url'
 import { codeToTokens } from 'shiki'
 
 import { getPrompt } from '../src/lib/prompts.ts'
+import { setupIds } from '../src/lib/site.ts'
 import { installCommand, managers, usage } from '../src/lib/snippets.ts'
 import type { CodeLine } from '../src/lib/snippets.ts'
 import { codeThemes } from './code-themes.ts'
@@ -56,11 +57,13 @@ const output = {
     vite: await tokens(usage.vite.code, 'tsx'),
     tanstack: await tokens(usage.tanstack.code, 'tsx'),
   },
-  prompts: {
-    next: await tokens(getPrompt('next'), 'md'),
-    vite: await tokens(getPrompt('vite'), 'md'),
-    tanstack: await tokens(getPrompt('tanstack'), 'md'),
-  },
+  prompts: Object.fromEntries(
+    await Promise.all(
+      setupIds.map(
+        async (setup) => [setup, await tokens(getPrompt(setup), 'md')] as const,
+      ),
+    ),
+  ),
   install: Object.fromEntries(
     await Promise.all(
       managers.map(

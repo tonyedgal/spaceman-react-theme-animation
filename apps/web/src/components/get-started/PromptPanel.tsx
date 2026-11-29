@@ -4,33 +4,27 @@ import React from 'react'
 
 import { codeTokens } from '@/lib/code-tokens'
 import { getPrompt } from '@/lib/prompts'
-import { frameworks } from '@/lib/site'
-import type { FrameworkId } from '@/lib/site'
+import type { SetupId } from '@/lib/site'
 import { text } from '@/lib/text'
 
-import { Segmented } from '../Segmented'
 import { CopyPromptButton } from './CopyPromptButton'
+import { SetupPicker } from './SetupPicker'
 import { SheetHandle } from './SheetHandle'
-
-const frameworkOptions = frameworks.map((item) => ({
-  value: item.id,
-  label: item.label,
-}))
 
 export function PromptPanel({
   phone,
-  framework,
-  onFrameworkChange,
+  setup,
+  onSetupChange,
   onClose,
   onDragStart,
 }: Readonly<{
   phone: boolean
-  framework: FrameworkId
-  onFrameworkChange: (framework: FrameworkId) => void
+  setup: SetupId
+  onSetupChange: (setup: SetupId) => void
   onClose: () => void
   onDragStart: (event: Readonly<React.PointerEvent>) => void
 }>): React.JSX.Element {
-  const prompt = getPrompt(framework)
+  const prompt = getPrompt(setup)
 
   return (
     <>
@@ -53,20 +47,15 @@ export function PromptPanel({
           {text.dialogDescription}
         </Dialog.Description>
       </header>
-      <div className='flex min-h-0 flex-1 flex-col gap-3 px-5'>
-        <Segmented
-          label='Framework'
-          options={frameworkOptions}
-          value={framework}
-          onChange={onFrameworkChange}
-        />
+      <div className='flex min-h-0 flex-1 flex-col gap-3 px-5 max-md:overflow-y-auto max-md:overscroll-contain'>
+        <SetupPicker value={setup} onChange={onSetupChange} />
         <pre
           data-code=''
           tabIndex={0}
           aria-label='Prompt'
-          className='rounded-container max-md:max-h-prompt min-h-0 flex-1 overflow-y-auto overscroll-contain p-4 font-mono text-xs leading-5 break-words whitespace-pre-wrap md:max-h-80'
+          className='rounded-container max-md:max-h-prompt min-h-0 flex-1 overflow-y-auto max-md:min-h-40 max-md:flex-none overscroll-contain p-4 font-mono text-xs leading-5 break-words whitespace-pre-wrap md:max-h-80'
         >
-          {codeTokens.prompts[framework].map((line) => (
+          {codeTokens.prompts[setup].map((line) => (
             <span key={line.k} className='block min-h-5'>
               {line.t.map((token) => (
                 <span key={token.k} data-sk={token.s}>

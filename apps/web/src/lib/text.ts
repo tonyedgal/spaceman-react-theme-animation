@@ -18,7 +18,9 @@ export const text = {
   usage: 'Usage',
   dialogTitle: 'Set up with your agent',
   dialogDescription:
-    'Pick your framework, then paste this prompt into your coding agent.',
+    'Pick your framework or build tool, then paste this prompt into your coding agent.',
+  setup: 'Setup',
+  otherBuildTools: 'Other build tools',
   close: 'Close',
   getStarted: 'Get started',
   wordmark: 'spaceman',
