@@ -76,22 +76,4 @@ for (const provider of ['hook', 'ui', 'next', 'vite', 'tanstack']) {
       ),
     ).toBe('rose')
   })
-
-  test(`${provider} forwards selector styling, label, and callbacks`, async ({
-    page,
-  }) => {
-    await page.goto(`/?provider=${provider}&widgets`)
-    const trigger = page.getByRole('combobox', { name: 'Palette' })
-    await expect(page.locator('.palette-selector')).toBeVisible()
-    await trigger.click()
-    await page.getByRole('option', { name: 'ocean', exact: true }).click()
-    await expect(page.locator('html')).toHaveClass(/theme-ocean/)
-    expect(
-      await page.evaluate(() =>
-        window.themeFixture.inspection.callbacks.filter(
-          (value) => value === 'selector:ocean',
-        ),
-      ),
-    ).toEqual(['selector:ocean'])
-  })
 }

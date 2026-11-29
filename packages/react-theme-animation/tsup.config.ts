@@ -15,11 +15,5 @@ export default defineConfig({
   splitting: true,
   treeshake: true,
   minify: true,
-  external: [
-    'react',
-    'react-dom',
-    'motion',
-    'motion/react',
-    '@radix-ui/react-select',
-  ],
+  external: ['react', 'react-dom'],
 })

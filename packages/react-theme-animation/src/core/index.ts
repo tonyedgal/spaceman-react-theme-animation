@@ -3,8 +3,6 @@ export type {
   SlideDirection,
   SystemThemeMode,
   Theme,
-  ThemeSelectorProps,
-  ThemeSwitcherProps,
   UseThemeAnimationProps,
   UseThemeAnimationReturn,
 } from './types'
@@ -25,6 +23,7 @@ export type {
   AnimationPosition,
   ColorThemeToggle,
   ThemeAnimationOptions,
+  ThemeAnimationTypeInput,
   ThemeLogoOptions,
   ThemeTransitionInput,
   ThemeTransitionOptions,
