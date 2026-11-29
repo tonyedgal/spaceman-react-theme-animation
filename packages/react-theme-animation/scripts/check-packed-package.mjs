@@ -56,6 +56,7 @@ try {
     'docs/vite-setup.md',
     'docs/spa-build-tools.md',
     'docs/theme-transitions.md',
+    'docs/api-reference.md',
   ])
     assert.ok(
       archive.files.some((file) => file.path === doc),
@@ -82,10 +83,6 @@ try {
           ),
           react: minimum ? '18.0.0' : versions.react,
           'react-dom': minimum ? '18.0.0' : versions['react-dom'],
-          motion: minimum ? '12.0.0' : versions.motion,
-          '@radix-ui/react-select': minimum
-            ? '2.0.0'
-            : versions['@radix-ui/react-select'],
           '@types/react': minimum ? '^18.3.0' : versions['@types/react'],
           '@types/react-dom': minimum
             ? '^18.3.0'
@@ -104,7 +101,7 @@ try {
     })
     writeFileSync(
       resolve(consumer, 'ssr.mjs'),
-      `import React from 'react'; import {renderToString} from 'react-dom/server'; import {SpacemanThemeProvider,ThemeSelector} from '@space-man/react-theme-animation'; import assert from 'node:assert/strict'; assert.ok(renderToString(React.createElement(SpacemanThemeProvider,{defaultTheme:'light'},React.createElement('span',null,'ready'))).includes('ready')); const selector=renderToString(React.createElement(ThemeSelector,{colorThemes:['default','ocean'],currentColorTheme:'',className:'custom-selector',placeholder:'Palette placeholder',colorThemeLabel:'Palette label'})); for(const text of ['custom-selector','Palette placeholder','Palette label']) assert.ok(selector.includes(text));`,
+      `import React from 'react'; import {renderToString} from 'react-dom/server'; import {SpacemanThemeProvider} from '@space-man/react-theme-animation'; import assert from 'node:assert/strict'; assert.ok(renderToString(React.createElement(SpacemanThemeProvider,{defaultTheme:'light'},React.createElement('span',null,'ready'))).includes('ready'));`,
     )
     execFileSync(process.execPath, ['ssr.mjs'], {
       cwd: consumer,
@@ -136,7 +133,7 @@ try {
       { stdio: 'inherit' },
     )
     console.log(
-      `Packed consumer passed: ${minimum ? 'React 18.0 / Motion 12.0.0 / Radix 2.0 minimums' : 'current dependencies'}`,
+      `Packed consumer passed: ${minimum ? 'React 18.0 minimum' : 'current dependencies'}`,
     )
   }
 } finally {

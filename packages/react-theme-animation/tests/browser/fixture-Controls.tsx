@@ -1,10 +1,6 @@
 import React from 'react'
 
-import {
-  preloadThemeLogo,
-  ThemeSelector,
-  ThemeSwitcher,
-} from '@space-man/react-theme-animation/react'
+import { preloadThemeLogo } from '@space-man/react-theme-animation/react'
 
 import { colorThemes, config, copy, inspection, params } from './fixture-config'
 import type { FixtureThemeState } from './fixture-types'
@@ -148,27 +144,6 @@ export function Controls({
           <h2>{copy.aThemedSurface}</h2>
           <p>{copy.textAndCardsShouldStayStillAs}</p>
         </div>
-        {params.has('widgets') && (
-          <>
-            <ThemeSwitcher
-              currentTheme={themeState.theme}
-              onThemeChange={(value) => {
-                state.setTheme(value)
-              }}
-            />
-            <ThemeSelector
-              className='palette-selector'
-              colorThemeLabel='Palette'
-              placeholder='Pick a palette'
-              colorThemes={colorThemes}
-              currentColorTheme={themeState.colorTheme}
-              onColorThemeChange={(value) => {
-                inspection.callbacks.push(`selector:${value}`)
-                state.setColorTheme(value)
-              }}
-            />
-          </>
-        )}
         <div className='tiles'>
           {Array.from({ length: 80 }, (_, i) => (
             <article key={`card-${i + 1}`}>

@@ -14,10 +14,6 @@ assert.equal(root.ThemeProvider, react.ThemeProvider)
 
 assert.equal(root.useThemeAnimation, react.useThemeAnimation)
 
-assert.equal(root.ThemeSelector, react.ThemeSelector)
-
-assert.equal(root.ThemeSwitcher, react.ThemeSwitcher)
-
 assert.equal(root.ThemeAnimationType, core.ThemeAnimationType)
 
 assert.equal(core.ThemeAnimationType.CIRCLE, 'circle')

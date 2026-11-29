@@ -1,9 +1,5 @@
 export { useThemeAnimation } from './hooks/use-theme-animation'
 
-export { ThemeSwitcher } from './components/ThemeSwitcher'
-
-export { ThemeSelector } from './components/ThemeSelector'
-
 export {
   SpacemanThemeProvider,
   useSpacemanTheme,
@@ -29,8 +25,6 @@ export type {
   SlideDirection,
   SystemThemeMode,
   Theme,
-  ThemeSelectorProps,
-  ThemeSwitcherProps,
   UseThemeAnimationProps,
   UseThemeAnimationReturn,
 } from '../core/types'
@@ -50,6 +44,7 @@ export type {
   AnimationPosition,
   ColorThemeToggle,
   ThemeAnimationOptions,
+  ThemeAnimationTypeInput,
   ThemeLogoOptions,
   ThemeTransitionInput,
   ThemeTransitionOptions,
