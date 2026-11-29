@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "pnpm seo && pnpm highlight && vite build && tsx scripts/postbuild.ts && oxfmt -c ../../.oxfmtrc.json src/routeTree.gen.ts src/generated/code-tokens.json src/generated/code-tokens.css",
+    "build": "pnpm seo && pnpm highlight && vite build && tsx scripts/postbuild.ts && oxfmt -c ../../.oxfmtrc.json src/generated/code-tokens.json src/generated/code-tokens.css",
     "deploy": "pnpm build && wrangler deploy",
     "dev": "vite dev --port 3010",
     "highlight": "tsx scripts/highlight.ts",
