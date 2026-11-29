@@ -390,290 +390,86 @@
         "k": "l4",
         "t": [
           { "k": "l4t0", "c": "2.", "s": "20" },
-          { "k": "l4t1", "c": " Create ", "s": "21" },
+          { "k": "l4t1", "c": " Before you change code, read ", "s": "21" },
           { "k": "l4t2", "c": "`", "s": "22" },
-          { "k": "l4t3", "c": "app/providers.tsx", "s": "23" },
-          { "k": "l4t4", "c": "`", "s": "22" },
-          { "k": "l4t5", "c": " with ", "s": "21" },
-          { "k": "l4t6", "c": "`", "s": "22" },
-          { "k": "l4t7", "c": "'use client'", "s": "23" },
-          { "k": "l4t8", "c": "`", "s": "22" },
-          { "k": "l4t9", "c": ". Wrap ", "s": "21" },
-          { "k": "l4t10", "c": "`", "s": "22" },
-          { "k": "l4t11", "c": "children", "s": "23" },
-          { "k": "l4t12", "c": "`", "s": "22" },
-          { "k": "l4t13", "c": " in ", "s": "21" },
-          { "k": "l4t14", "c": "`", "s": "22" },
-          { "k": "l4t15", "c": "NextThemeProvider", "s": "23" },
-          { "k": "l4t16", "c": "`", "s": "22" },
-          { "k": "l4t17", "c": " from ", "s": "21" },
-          { "k": "l4t18", "c": "`", "s": "22" },
-          { "k": "l4t19", "c": "@space-man/react-theme-animation", "s": "23" },
-          { "k": "l4t20", "c": "`", "s": "22" },
-          { "k": "l4t21", "c": " with ", "s": "21" },
-          { "k": "l4t22", "c": "`", "s": "22" },
-          { "k": "l4t23", "c": "defaultTheme=\"system\"", "s": "23" },
-          { "k": "l4t24", "c": "`", "s": "22" },
-          { "k": "l4t25", "c": " and ", "s": "21" },
-          { "k": "l4t26", "c": "`", "s": "22" },
-          { "k": "l4t27", "c": "defaultColorTheme=\"default\"", "s": "23" },
-          { "k": "l4t28", "c": "`", "s": "22" },
-          { "k": "l4t29", "c": ". Render ", "s": "21" },
-          { "k": "l4t30", "c": "`", "s": "22" },
-          { "k": "l4t31", "c": "<Providers>", "s": "23" },
-          { "k": "l4t32", "c": "`", "s": "22" },
-          { "k": "l4t33", "c": " inside ", "s": "21" },
-          { "k": "l4t34", "c": "`", "s": "22" },
-          { "k": "l4t35", "c": "<body>", "s": "23" },
-          { "k": "l4t36", "c": "`", "s": "22" },
-          { "k": "l4t37", "c": " in ", "s": "21" },
-          { "k": "l4t38", "c": "`", "s": "22" },
-          { "k": "l4t39", "c": "app/layout.tsx", "s": "23" },
-          { "k": "l4t40", "c": "`", "s": "22" },
-          { "k": "l4t41", "c": ", and add ", "s": "21" },
-          { "k": "l4t42", "c": "`", "s": "22" },
-          { "k": "l4t43", "c": "suppressHydrationWarning", "s": "23" },
-          { "k": "l4t44", "c": "`", "s": "22" },
-          { "k": "l4t45", "c": " to ", "s": "21" },
-          { "k": "l4t46", "c": "`", "s": "22" },
-          { "k": "l4t47", "c": "<html>", "s": "23" },
-          { "k": "l4t48", "c": "`", "s": "22" },
           {
-            "k": "l4t49",
+            "k": "l4t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/nextjs-setup.md",
+            "s": "23"
+          },
+          { "k": "l4t4", "c": "`", "s": "22" },
+          {
+            "k": "l4t5",
+            "c": ". It matches the installed version. Open ",
+            "s": "21"
+          },
+          { "k": "l4t6", "c": "`", "s": "22" },
+          {
+            "k": "l4t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l4t8", "c": "`", "s": "22" },
+          { "k": "l4t9", "c": " only if you need another topic.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "3.", "s": "20" },
+          { "k": "l5t1", "c": " Create ", "s": "21" },
+          { "k": "l5t2", "c": "`", "s": "22" },
+          { "k": "l5t3", "c": "app/providers.tsx", "s": "23" },
+          { "k": "l5t4", "c": "`", "s": "22" },
+          { "k": "l5t5", "c": " with ", "s": "21" },
+          { "k": "l5t6", "c": "`", "s": "22" },
+          { "k": "l5t7", "c": "'use client'", "s": "23" },
+          { "k": "l5t8", "c": "`", "s": "22" },
+          { "k": "l5t9", "c": ". Wrap ", "s": "21" },
+          { "k": "l5t10", "c": "`", "s": "22" },
+          { "k": "l5t11", "c": "children", "s": "23" },
+          { "k": "l5t12", "c": "`", "s": "22" },
+          { "k": "l5t13", "c": " in ", "s": "21" },
+          { "k": "l5t14", "c": "`", "s": "22" },
+          { "k": "l5t15", "c": "NextThemeProvider", "s": "23" },
+          { "k": "l5t16", "c": "`", "s": "22" },
+          { "k": "l5t17", "c": " from ", "s": "21" },
+          { "k": "l5t18", "c": "`", "s": "22" },
+          { "k": "l5t19", "c": "@space-man/react-theme-animation", "s": "23" },
+          { "k": "l5t20", "c": "`", "s": "22" },
+          { "k": "l5t21", "c": " with ", "s": "21" },
+          { "k": "l5t22", "c": "`", "s": "22" },
+          { "k": "l5t23", "c": "defaultTheme=\"system\"", "s": "23" },
+          { "k": "l5t24", "c": "`", "s": "22" },
+          { "k": "l5t25", "c": " and ", "s": "21" },
+          { "k": "l5t26", "c": "`", "s": "22" },
+          { "k": "l5t27", "c": "defaultColorTheme=\"default\"", "s": "23" },
+          { "k": "l5t28", "c": "`", "s": "22" },
+          { "k": "l5t29", "c": ". Render ", "s": "21" },
+          { "k": "l5t30", "c": "`", "s": "22" },
+          { "k": "l5t31", "c": "<Providers>", "s": "23" },
+          { "k": "l5t32", "c": "`", "s": "22" },
+          { "k": "l5t33", "c": " inside ", "s": "21" },
+          { "k": "l5t34", "c": "`", "s": "22" },
+          { "k": "l5t35", "c": "<body>", "s": "23" },
+          { "k": "l5t36", "c": "`", "s": "22" },
+          { "k": "l5t37", "c": " in ", "s": "21" },
+          { "k": "l5t38", "c": "`", "s": "22" },
+          { "k": "l5t39", "c": "app/layout.tsx", "s": "23" },
+          { "k": "l5t40", "c": "`", "s": "22" },
+          { "k": "l5t41", "c": ", and add ", "s": "21" },
+          { "k": "l5t42", "c": "`", "s": "22" },
+          { "k": "l5t43", "c": "suppressHydrationWarning", "s": "23" },
+          { "k": "l5t44", "c": "`", "s": "22" },
+          { "k": "l5t45", "c": " to ", "s": "21" },
+          { "k": "l5t46", "c": "`", "s": "22" },
+          { "k": "l5t47", "c": "<html>", "s": "23" },
+          { "k": "l5t48", "c": "`", "s": "22" },
+          {
+            "k": "l5t49",
             "c": ". The provider adds its own pre-hydration script, so the page does not flash.",
             "s": "21"
           }
-        ]
-      },
-      {
-        "k": "l5",
-        "t": [
-          { "k": "l5t0", "c": "3.", "s": "20" },
-          {
-            "k": "l5t1",
-            "c": " If the app uses Tailwind CSS v4, add ",
-            "s": "21"
-          },
-          { "k": "l5t2", "c": "`", "s": "22" },
-          {
-            "k": "l5t3",
-            "c": "@custom-variant dark (&:is(.dark *));",
-            "s": "23"
-          },
-          { "k": "l5t4", "c": "`", "s": "22" },
-          {
-            "k": "l5t5",
-            "c": " to the global stylesheet and define the dark values under ",
-            "s": "21"
-          },
-          { "k": "l5t6", "c": "`", "s": "22" },
-          { "k": "l5t7", "c": ".dark", "s": "23" },
-          { "k": "l5t8", "c": "`", "s": "22" },
-          {
-            "k": "l5t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l5t10", "c": "`", "s": "22" },
-          {
-            "k": "l5t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
-            "s": "23"
-          },
-          { "k": "l5t12", "c": "`", "s": "22" },
-          { "k": "l5t13", "c": " after ", "s": "21" },
-          { "k": "l5t14", "c": "`", "s": "22" },
-          { "k": "l5t15", "c": "@import 'tailwindcss';", "s": "23" },
-          { "k": "l5t16", "c": "`", "s": "22" },
-          {
-            "k": "l5t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
-            "s": "21"
-          }
-        ]
-      },
-      {
-        "k": "l6",
-        "t": [
-          { "k": "l6t0", "c": "4.", "s": "20" },
-          {
-            "k": "l6t1",
-            "c": " Add a theme toggle client component. Call ",
-            "s": "21"
-          },
-          { "k": "l6t2", "c": "`", "s": "22" },
-          { "k": "l6t3", "c": "useNextTheme()", "s": "23" },
-          { "k": "l6t4", "c": "`", "s": "22" },
-          { "k": "l6t5", "c": ", put its ", "s": "21" },
-          { "k": "l6t6", "c": "`", "s": "22" },
-          { "k": "l6t7", "c": "ref", "s": "23" },
-          { "k": "l6t8", "c": "`", "s": "22" },
-          {
-            "k": "l6t9",
-            "c": " on the button so the transition starts from it, and call ",
-            "s": "21"
-          },
-          { "k": "l6t10", "c": "`", "s": "22" },
-          { "k": "l6t11", "c": "toggleTheme()", "s": "23" },
-          { "k": "l6t12", "c": "`", "s": "22" },
-          {
-            "k": "l6t13",
-            "c": " on click. You can use the prebuilt ",
-            "s": "21"
-          },
-          { "k": "l6t14", "c": "`", "s": "22" },
-          { "k": "l6t15", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l6t16", "c": "`", "s": "22" },
-          { "k": "l6t17", "c": " instead.", "s": "21" }
-        ]
-      },
-      {
-        "k": "l7",
-        "t": [
-          { "k": "l7t0", "c": "5.", "s": "20" },
-          {
-            "k": "l7t1",
-            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read https://rta.spaceman.sh/llms.txt and https://rta.spaceman.sh/docs/nextjs-setup.md.",
-            "s": "21"
-          }
-        ]
-      },
-      {
-        "k": "l8",
-        "t": [
-          { "k": "l8t0", "c": "6.", "s": "20" },
-          {
-            "k": "l8t1",
-            "c": " Run the project’s build and make sure it passes.",
-            "s": "21"
-          }
-        ]
-      },
-      { "k": "l9", "t": [] },
-      {
-        "k": "l10",
-        "t": [
-          {
-            "k": "l10t0",
-            "c": "When you’re done, ask me which transition effect and color themes I’d like.",
-            "s": "3"
-          }
-        ]
-      }
-    ],
-    "vite": [
-      {
-        "k": "l0",
-        "t": [
-          {
-            "k": "l0t0",
-            "c": "Set up @space-man/react-theme-animation in this React project with Vite.",
-            "s": "3"
-          }
-        ]
-      },
-      {
-        "k": "l1",
-        "t": [
-          {
-            "k": "l1t0",
-            "c": "If the folder is empty, create the project first: npm create vite@latest . -- --template react-ts",
-            "s": "3"
-          }
-        ]
-      },
-      { "k": "l2", "t": [] },
-      {
-        "k": "l3",
-        "t": [
-          { "k": "l3t0", "c": "1.", "s": "20" },
-          {
-            "k": "l3t1",
-            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
-            "s": "21"
-          }
-        ]
-      },
-      {
-        "k": "l4",
-        "t": [
-          { "k": "l4t0", "c": "2.", "s": "20" },
-          { "k": "l4t1", "c": " In ", "s": "21" },
-          { "k": "l4t2", "c": "`", "s": "22" },
-          { "k": "l4t3", "c": "src/main.tsx", "s": "23" },
-          { "k": "l4t4", "c": "`", "s": "22" },
-          { "k": "l4t5", "c": ", wrap ", "s": "21" },
-          { "k": "l4t6", "c": "`", "s": "22" },
-          { "k": "l4t7", "c": "<App />", "s": "23" },
-          { "k": "l4t8", "c": "`", "s": "22" },
-          { "k": "l4t9", "c": " in ", "s": "21" },
-          { "k": "l4t10", "c": "`", "s": "22" },
-          { "k": "l4t11", "c": "ViteThemeProvider", "s": "23" },
-          { "k": "l4t12", "c": "`", "s": "22" },
-          { "k": "l4t13", "c": " from ", "s": "21" },
-          { "k": "l4t14", "c": "`", "s": "22" },
-          { "k": "l4t15", "c": "@space-man/react-theme-animation", "s": "23" },
-          { "k": "l4t16", "c": "`", "s": "22" },
-          { "k": "l4t17", "c": " with ", "s": "21" },
-          { "k": "l4t18", "c": "`", "s": "22" },
-          { "k": "l4t19", "c": "defaultTheme=\"system\"", "s": "23" },
-          { "k": "l4t20", "c": "`", "s": "22" },
-          { "k": "l4t21", "c": " and ", "s": "21" },
-          { "k": "l4t22", "c": "`", "s": "22" },
-          { "k": "l4t23", "c": "defaultColorTheme=\"default\"", "s": "23" },
-          { "k": "l4t24", "c": "`", "s": "22" },
-          { "k": "l4t25", "c": ".", "s": "21" }
-        ]
-      },
-      {
-        "k": "l5",
-        "t": [
-          { "k": "l5t0", "c": "3.", "s": "20" },
-          {
-            "k": "l5t1",
-            "c": " To stop a flash of the wrong theme on load, add ",
-            "s": "21"
-          },
-          { "k": "l5t2", "c": "`", "s": "22" },
-          { "k": "l5t3", "c": "themeScript()", "s": "23" },
-          { "k": "l5t4", "c": "`", "s": "22" },
-          { "k": "l5t5", "c": " from ", "s": "21" },
-          { "k": "l5t6", "c": "`", "s": "22" },
-          {
-            "k": "l5t7",
-            "c": "@space-man/react-theme-animation/vite",
-            "s": "23"
-          },
-          { "k": "l5t8", "c": "`", "s": "22" },
-          { "k": "l5t9", "c": " to the plugins in ", "s": "21" },
-          { "k": "l5t10", "c": "`", "s": "22" },
-          { "k": "l5t11", "c": "vite.config.ts", "s": "23" },
-          { "k": "l5t12", "c": "`", "s": "22" },
-          {
-            "k": "l5t13",
-            "c": ". It applies the saved theme before React runs. If you change ",
-            "s": "21"
-          },
-          { "k": "l5t14", "c": "`", "s": "22" },
-          { "k": "l5t15", "c": "storageKey", "s": "23" },
-          { "k": "l5t16", "c": "`", "s": "22" },
-          { "k": "l5t17", "c": ", ", "s": "21" },
-          { "k": "l5t18", "c": "`", "s": "22" },
-          { "k": "l5t19", "c": "colorStorageKey", "s": "23" },
-          { "k": "l5t20", "c": "`", "s": "22" },
-          { "k": "l5t21", "c": " or ", "s": "21" },
-          { "k": "l5t22", "c": "`", "s": "22" },
-          { "k": "l5t23", "c": "colorThemes", "s": "23" },
-          { "k": "l5t24", "c": "`", "s": "22" },
-          {
-            "k": "l5t25",
-            "c": " on the provider, pass the same values to ",
-            "s": "21"
-          },
-          { "k": "l5t26", "c": "`", "s": "22" },
-          { "k": "l5t27", "c": "themeScript()", "s": "23" },
-          { "k": "l5t28", "c": "`", "s": "22" },
-          { "k": "l5t29", "c": ".", "s": "21" }
         ]
       },
       {
@@ -729,11 +525,11 @@
           { "k": "l7t0", "c": "5.", "s": "20" },
           {
             "k": "l7t1",
-            "c": " Add a theme toggle component. Call ",
+            "c": " Add a theme toggle client component. Call ",
             "s": "21"
           },
           { "k": "l7t2", "c": "`", "s": "22" },
-          { "k": "l7t3", "c": "useViteTheme()", "s": "23" },
+          { "k": "l7t3", "c": "useNextTheme()", "s": "23" },
           { "k": "l7t4", "c": "`", "s": "22" },
           { "k": "l7t5", "c": ", put its ", "s": "21" },
           { "k": "l7t6", "c": "`", "s": "22" },
@@ -764,9 +560,25 @@
           { "k": "l8t0", "c": "6.", "s": "20" },
           {
             "k": "l8t1",
-            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read https://rta.spaceman.sh/llms.txt and https://rta.spaceman.sh/docs/vite-setup.md.",
+            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read ",
             "s": "21"
-          }
+          },
+          { "k": "l8t2", "c": "`", "s": "22" },
+          {
+            "k": "l8t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l8t4", "c": "`", "s": "22" },
+          { "k": "l8t5", "c": " and ", "s": "21" },
+          { "k": "l8t6", "c": "`", "s": "22" },
+          {
+            "k": "l8t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/nextjs-setup.md",
+            "s": "23"
+          },
+          { "k": "l8t8", "c": "`", "s": "22" },
+          { "k": "l8t9", "c": ".", "s": "21" }
         ]
       },
       {
@@ -829,104 +641,84 @@
         "k": "l4",
         "t": [
           { "k": "l4t0", "c": "2.", "s": "20" },
-          { "k": "l4t1", "c": " In ", "s": "21" },
+          { "k": "l4t1", "c": " Before you change code, read ", "s": "21" },
           { "k": "l4t2", "c": "`", "s": "22" },
-          { "k": "l4t3", "c": "src/routes/__root.tsx", "s": "23" },
+          {
+            "k": "l4t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/tanstack-start-setup.md",
+            "s": "23"
+          },
           { "k": "l4t4", "c": "`", "s": "22" },
-          { "k": "l4t5", "c": ", render ", "s": "21" },
+          {
+            "k": "l4t5",
+            "c": ". It matches the installed version. Open ",
+            "s": "21"
+          },
           { "k": "l4t6", "c": "`", "s": "22" },
           {
             "k": "l4t7",
-            "c": "<TanStackStartThemeScript defaultTheme=\"system\" systemThemeMode=\"js\" />",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
             "s": "23"
           },
           { "k": "l4t8", "c": "`", "s": "22" },
-          { "k": "l4t9", "c": " first in ", "s": "21" },
-          { "k": "l4t10", "c": "`", "s": "22" },
-          { "k": "l4t11", "c": "<head>", "s": "23" },
-          { "k": "l4t12", "c": "`", "s": "22" },
-          { "k": "l4t13", "c": ", add ", "s": "21" },
-          { "k": "l4t14", "c": "`", "s": "22" },
-          { "k": "l4t15", "c": "suppressHydrationWarning", "s": "23" },
-          { "k": "l4t16", "c": "`", "s": "22" },
-          { "k": "l4t17", "c": " to ", "s": "21" },
-          { "k": "l4t18", "c": "`", "s": "22" },
-          { "k": "l4t19", "c": "<html>", "s": "23" },
-          { "k": "l4t20", "c": "`", "s": "22" },
-          { "k": "l4t21", "c": ", and wrap the body content in ", "s": "21" },
-          { "k": "l4t22", "c": "`", "s": "22" },
-          { "k": "l4t23", "c": "TanStackThemeProvider", "s": "23" },
-          { "k": "l4t24", "c": "`", "s": "22" },
-          { "k": "l4t25", "c": " with ", "s": "21" },
-          { "k": "l4t26", "c": "`", "s": "22" },
-          { "k": "l4t27", "c": "defaultTheme=\"system\"", "s": "23" },
-          { "k": "l4t28", "c": "`", "s": "22" },
-          { "k": "l4t29", "c": ", ", "s": "21" },
-          { "k": "l4t30", "c": "`", "s": "22" },
-          { "k": "l4t31", "c": "defaultColorTheme=\"default\"", "s": "23" },
-          { "k": "l4t32", "c": "`", "s": "22" },
-          { "k": "l4t33", "c": " and ", "s": "21" },
-          { "k": "l4t34", "c": "`", "s": "22" },
-          { "k": "l4t35", "c": "systemThemeMode=\"js\"", "s": "23" },
-          { "k": "l4t36", "c": "`", "s": "22" },
-          { "k": "l4t37", "c": ". Both come from ", "s": "21" },
-          { "k": "l4t38", "c": "`", "s": "22" },
-          { "k": "l4t39", "c": "@space-man/react-theme-animation", "s": "23" },
-          { "k": "l4t40", "c": "`", "s": "22" },
-          { "k": "l4t41", "c": ". Pass the same ", "s": "21" },
-          { "k": "l4t42", "c": "`", "s": "22" },
-          { "k": "l4t43", "c": "systemThemeMode", "s": "23" },
-          { "k": "l4t44", "c": "`", "s": "22" },
-          {
-            "k": "l4t45",
-            "c": " to both so they write the same classes.",
-            "s": "21"
-          }
+          { "k": "l4t9", "c": " only if you need another topic.", "s": "21" }
         ]
       },
       {
         "k": "l5",
         "t": [
           { "k": "l5t0", "c": "3.", "s": "20" },
-          {
-            "k": "l5t1",
-            "c": " If the app uses Tailwind CSS v4, add ",
-            "s": "21"
-          },
+          { "k": "l5t1", "c": " In ", "s": "21" },
           { "k": "l5t2", "c": "`", "s": "22" },
-          {
-            "k": "l5t3",
-            "c": "@custom-variant dark (&:is(.dark *));",
-            "s": "23"
-          },
+          { "k": "l5t3", "c": "src/routes/__root.tsx", "s": "23" },
           { "k": "l5t4", "c": "`", "s": "22" },
-          {
-            "k": "l5t5",
-            "c": " to the global stylesheet and define the dark values under ",
-            "s": "21"
-          },
+          { "k": "l5t5", "c": ", render ", "s": "21" },
           { "k": "l5t6", "c": "`", "s": "22" },
-          { "k": "l5t7", "c": ".dark", "s": "23" },
-          { "k": "l5t8", "c": "`", "s": "22" },
           {
-            "k": "l5t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l5t10", "c": "`", "s": "22" },
-          {
-            "k": "l5t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
+            "k": "l5t7",
+            "c": "<TanStackStartThemeScript defaultTheme=\"system\" systemThemeMode=\"js\" />",
             "s": "23"
           },
+          { "k": "l5t8", "c": "`", "s": "22" },
+          { "k": "l5t9", "c": " first in ", "s": "21" },
+          { "k": "l5t10", "c": "`", "s": "22" },
+          { "k": "l5t11", "c": "<head>", "s": "23" },
           { "k": "l5t12", "c": "`", "s": "22" },
-          { "k": "l5t13", "c": " after ", "s": "21" },
+          { "k": "l5t13", "c": ", add ", "s": "21" },
           { "k": "l5t14", "c": "`", "s": "22" },
-          { "k": "l5t15", "c": "@import 'tailwindcss';", "s": "23" },
+          { "k": "l5t15", "c": "suppressHydrationWarning", "s": "23" },
           { "k": "l5t16", "c": "`", "s": "22" },
+          { "k": "l5t17", "c": " to ", "s": "21" },
+          { "k": "l5t18", "c": "`", "s": "22" },
+          { "k": "l5t19", "c": "<html>", "s": "23" },
+          { "k": "l5t20", "c": "`", "s": "22" },
+          { "k": "l5t21", "c": ", and wrap the body content in ", "s": "21" },
+          { "k": "l5t22", "c": "`", "s": "22" },
+          { "k": "l5t23", "c": "TanStackThemeProvider", "s": "23" },
+          { "k": "l5t24", "c": "`", "s": "22" },
+          { "k": "l5t25", "c": " with ", "s": "21" },
+          { "k": "l5t26", "c": "`", "s": "22" },
+          { "k": "l5t27", "c": "defaultTheme=\"system\"", "s": "23" },
+          { "k": "l5t28", "c": "`", "s": "22" },
+          { "k": "l5t29", "c": ", ", "s": "21" },
+          { "k": "l5t30", "c": "`", "s": "22" },
+          { "k": "l5t31", "c": "defaultColorTheme=\"default\"", "s": "23" },
+          { "k": "l5t32", "c": "`", "s": "22" },
+          { "k": "l5t33", "c": " and ", "s": "21" },
+          { "k": "l5t34", "c": "`", "s": "22" },
+          { "k": "l5t35", "c": "systemThemeMode=\"js\"", "s": "23" },
+          { "k": "l5t36", "c": "`", "s": "22" },
+          { "k": "l5t37", "c": ". Both come from ", "s": "21" },
+          { "k": "l5t38", "c": "`", "s": "22" },
+          { "k": "l5t39", "c": "@space-man/react-theme-animation", "s": "23" },
+          { "k": "l5t40", "c": "`", "s": "22" },
+          { "k": "l5t41", "c": ". Pass the same ", "s": "21" },
+          { "k": "l5t42", "c": "`", "s": "22" },
+          { "k": "l5t43", "c": "systemThemeMode", "s": "23" },
+          { "k": "l5t44", "c": "`", "s": "22" },
           {
-            "k": "l5t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
+            "k": "l5t45",
+            "c": " to both so they write the same classes.",
             "s": "21"
           }
         ]
@@ -937,37 +729,45 @@
           { "k": "l6t0", "c": "4.", "s": "20" },
           {
             "k": "l6t1",
-            "c": " Add a theme toggle component. Call ",
+            "c": " If the app uses Tailwind CSS v4, add ",
             "s": "21"
           },
           { "k": "l6t2", "c": "`", "s": "22" },
-          { "k": "l6t3", "c": "useTanStackTheme()", "s": "23" },
+          {
+            "k": "l6t3",
+            "c": "@custom-variant dark (&:is(.dark *));",
+            "s": "23"
+          },
           { "k": "l6t4", "c": "`", "s": "22" },
-          { "k": "l6t5", "c": ", put its ", "s": "21" },
+          {
+            "k": "l6t5",
+            "c": " to the global stylesheet and define the dark values under ",
+            "s": "21"
+          },
           { "k": "l6t6", "c": "`", "s": "22" },
-          { "k": "l6t7", "c": "ref", "s": "23" },
+          { "k": "l6t7", "c": ".dark", "s": "23" },
           { "k": "l6t8", "c": "`", "s": "22" },
           {
             "k": "l6t9",
-            "c": " on the button so the transition starts from it, disable the button until ",
+            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
             "s": "21"
           },
           { "k": "l6t10", "c": "`", "s": "22" },
-          { "k": "l6t11", "c": "isHydrated", "s": "23" },
+          {
+            "k": "l6t11",
+            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
+            "s": "23"
+          },
           { "k": "l6t12", "c": "`", "s": "22" },
-          { "k": "l6t13", "c": " is true, and call ", "s": "21" },
+          { "k": "l6t13", "c": " after ", "s": "21" },
           { "k": "l6t14", "c": "`", "s": "22" },
-          { "k": "l6t15", "c": "toggleTheme()", "s": "23" },
+          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
           { "k": "l6t16", "c": "`", "s": "22" },
           {
             "k": "l6t17",
-            "c": " on click. You can use the prebuilt ",
+            "c": ", with the path adjusted to the stylesheet’s folder.",
             "s": "21"
-          },
-          { "k": "l6t18", "c": "`", "s": "22" },
-          { "k": "l6t19", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l6t20", "c": "`", "s": "22" },
-          { "k": "l6t21", "c": " instead.", "s": "21" }
+          }
         ]
       },
       {
@@ -976,7 +776,274 @@
           { "k": "l7t0", "c": "5.", "s": "20" },
           {
             "k": "l7t1",
-            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read https://rta.spaceman.sh/llms.txt and https://rta.spaceman.sh/docs/tanstack-start-setup.md.",
+            "c": " Add a theme toggle component. Call ",
+            "s": "21"
+          },
+          { "k": "l7t2", "c": "`", "s": "22" },
+          { "k": "l7t3", "c": "useTanStackTheme()", "s": "23" },
+          { "k": "l7t4", "c": "`", "s": "22" },
+          { "k": "l7t5", "c": ", put its ", "s": "21" },
+          { "k": "l7t6", "c": "`", "s": "22" },
+          { "k": "l7t7", "c": "ref", "s": "23" },
+          { "k": "l7t8", "c": "`", "s": "22" },
+          {
+            "k": "l7t9",
+            "c": " on the button so the transition starts from it, disable the button until ",
+            "s": "21"
+          },
+          { "k": "l7t10", "c": "`", "s": "22" },
+          { "k": "l7t11", "c": "isHydrated", "s": "23" },
+          { "k": "l7t12", "c": "`", "s": "22" },
+          { "k": "l7t13", "c": " is true, and call ", "s": "21" },
+          { "k": "l7t14", "c": "`", "s": "22" },
+          { "k": "l7t15", "c": "toggleTheme()", "s": "23" },
+          { "k": "l7t16", "c": "`", "s": "22" },
+          {
+            "k": "l7t17",
+            "c": " on click. You can use the prebuilt ",
+            "s": "21"
+          },
+          { "k": "l7t18", "c": "`", "s": "22" },
+          { "k": "l7t19", "c": "<ThemeSwitcher />", "s": "23" },
+          { "k": "l7t20", "c": "`", "s": "22" },
+          { "k": "l7t21", "c": " instead.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l8",
+        "t": [
+          { "k": "l8t0", "c": "6.", "s": "20" },
+          {
+            "k": "l8t1",
+            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read ",
+            "s": "21"
+          },
+          { "k": "l8t2", "c": "`", "s": "22" },
+          {
+            "k": "l8t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l8t4", "c": "`", "s": "22" },
+          { "k": "l8t5", "c": " and ", "s": "21" },
+          { "k": "l8t6", "c": "`", "s": "22" },
+          {
+            "k": "l8t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/tanstack-start-setup.md",
+            "s": "23"
+          },
+          { "k": "l8t8", "c": "`", "s": "22" },
+          { "k": "l8t9", "c": ".", "s": "21" }
+        ]
+      },
+      {
+        "k": "l9",
+        "t": [
+          { "k": "l9t0", "c": "7.", "s": "20" },
+          {
+            "k": "l9t1",
+            "c": " Run the project’s build and make sure it passes.",
+            "s": "21"
+          }
+        ]
+      },
+      { "k": "l10", "t": [] },
+      {
+        "k": "l11",
+        "t": [
+          {
+            "k": "l11t0",
+            "c": "When you’re done, ask me which transition effect and color themes I’d like.",
+            "s": "3"
+          }
+        ]
+      }
+    ],
+    "vite": [
+      {
+        "k": "l0",
+        "t": [
+          {
+            "k": "l0t0",
+            "c": "Set up @space-man/react-theme-animation in this React project with Vite.",
+            "s": "3"
+          }
+        ]
+      },
+      {
+        "k": "l1",
+        "t": [
+          {
+            "k": "l1t0",
+            "c": "If the folder is empty, create the project first: npm create vite@latest . -- --template react-ts",
+            "s": "3"
+          }
+        ]
+      },
+      { "k": "l2", "t": [] },
+      {
+        "k": "l3",
+        "t": [
+          { "k": "l3t0", "c": "1.", "s": "20" },
+          {
+            "k": "l3t1",
+            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l4",
+        "t": [
+          { "k": "l4t0", "c": "2.", "s": "20" },
+          { "k": "l4t1", "c": " Before you change code, read ", "s": "21" },
+          { "k": "l4t2", "c": "`", "s": "22" },
+          {
+            "k": "l4t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/vite-setup.md",
+            "s": "23"
+          },
+          { "k": "l4t4", "c": "`", "s": "22" },
+          {
+            "k": "l4t5",
+            "c": ". It matches the installed version. Open ",
+            "s": "21"
+          },
+          { "k": "l4t6", "c": "`", "s": "22" },
+          {
+            "k": "l4t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l4t8", "c": "`", "s": "22" },
+          { "k": "l4t9", "c": " only if you need another topic.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "3.", "s": "20" },
+          { "k": "l5t1", "c": " In ", "s": "21" },
+          { "k": "l5t2", "c": "`", "s": "22" },
+          { "k": "l5t3", "c": "src/main.tsx", "s": "23" },
+          { "k": "l5t4", "c": "`", "s": "22" },
+          { "k": "l5t5", "c": ", wrap ", "s": "21" },
+          { "k": "l5t6", "c": "`", "s": "22" },
+          { "k": "l5t7", "c": "<App />", "s": "23" },
+          { "k": "l5t8", "c": "`", "s": "22" },
+          { "k": "l5t9", "c": " in ", "s": "21" },
+          { "k": "l5t10", "c": "`", "s": "22" },
+          { "k": "l5t11", "c": "ViteThemeProvider", "s": "23" },
+          { "k": "l5t12", "c": "`", "s": "22" },
+          { "k": "l5t13", "c": " from ", "s": "21" },
+          { "k": "l5t14", "c": "`", "s": "22" },
+          { "k": "l5t15", "c": "@space-man/react-theme-animation", "s": "23" },
+          { "k": "l5t16", "c": "`", "s": "22" },
+          { "k": "l5t17", "c": " with ", "s": "21" },
+          { "k": "l5t18", "c": "`", "s": "22" },
+          { "k": "l5t19", "c": "defaultTheme=\"system\"", "s": "23" },
+          { "k": "l5t20", "c": "`", "s": "22" },
+          { "k": "l5t21", "c": " and ", "s": "21" },
+          { "k": "l5t22", "c": "`", "s": "22" },
+          { "k": "l5t23", "c": "defaultColorTheme=\"default\"", "s": "23" },
+          { "k": "l5t24", "c": "`", "s": "22" },
+          { "k": "l5t25", "c": ".", "s": "21" }
+        ]
+      },
+      {
+        "k": "l6",
+        "t": [
+          { "k": "l6t0", "c": "4.", "s": "20" },
+          {
+            "k": "l6t1",
+            "c": " To stop a flash of the wrong theme on load, add ",
+            "s": "21"
+          },
+          { "k": "l6t2", "c": "`", "s": "22" },
+          { "k": "l6t3", "c": "themeScript()", "s": "23" },
+          { "k": "l6t4", "c": "`", "s": "22" },
+          { "k": "l6t5", "c": " from ", "s": "21" },
+          { "k": "l6t6", "c": "`", "s": "22" },
+          {
+            "k": "l6t7",
+            "c": "@space-man/react-theme-animation/vite",
+            "s": "23"
+          },
+          { "k": "l6t8", "c": "`", "s": "22" },
+          { "k": "l6t9", "c": " to the plugins in ", "s": "21" },
+          { "k": "l6t10", "c": "`", "s": "22" },
+          { "k": "l6t11", "c": "vite.config.ts", "s": "23" },
+          { "k": "l6t12", "c": "`", "s": "22" },
+          {
+            "k": "l6t13",
+            "c": ". It applies the saved theme before React runs. If you change ",
+            "s": "21"
+          },
+          { "k": "l6t14", "c": "`", "s": "22" },
+          { "k": "l6t15", "c": "storageKey", "s": "23" },
+          { "k": "l6t16", "c": "`", "s": "22" },
+          { "k": "l6t17", "c": ", ", "s": "21" },
+          { "k": "l6t18", "c": "`", "s": "22" },
+          { "k": "l6t19", "c": "colorStorageKey", "s": "23" },
+          { "k": "l6t20", "c": "`", "s": "22" },
+          { "k": "l6t21", "c": " or ", "s": "21" },
+          { "k": "l6t22", "c": "`", "s": "22" },
+          { "k": "l6t23", "c": "colorThemes", "s": "23" },
+          { "k": "l6t24", "c": "`", "s": "22" },
+          {
+            "k": "l6t25",
+            "c": " on the provider, pass the same values to ",
+            "s": "21"
+          },
+          { "k": "l6t26", "c": "`", "s": "22" },
+          { "k": "l6t27", "c": "themeScript()", "s": "23" },
+          { "k": "l6t28", "c": "`", "s": "22" },
+          { "k": "l6t29", "c": ".", "s": "21" }
+        ]
+      },
+      {
+        "k": "l7",
+        "t": [
+          { "k": "l7t0", "c": "5.", "s": "20" },
+          {
+            "k": "l7t1",
+            "c": " If the app uses Tailwind CSS v4, add ",
+            "s": "21"
+          },
+          { "k": "l7t2", "c": "`", "s": "22" },
+          {
+            "k": "l7t3",
+            "c": "@custom-variant dark (&:is(.dark *));",
+            "s": "23"
+          },
+          { "k": "l7t4", "c": "`", "s": "22" },
+          {
+            "k": "l7t5",
+            "c": " to the global stylesheet and define the dark values under ",
+            "s": "21"
+          },
+          { "k": "l7t6", "c": "`", "s": "22" },
+          { "k": "l7t7", "c": ".dark", "s": "23" },
+          { "k": "l7t8", "c": "`", "s": "22" },
+          {
+            "k": "l7t9",
+            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
+            "s": "21"
+          },
+          { "k": "l7t10", "c": "`", "s": "22" },
+          {
+            "k": "l7t11",
+            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
+            "s": "23"
+          },
+          { "k": "l7t12", "c": "`", "s": "22" },
+          { "k": "l7t13", "c": " after ", "s": "21" },
+          { "k": "l7t14", "c": "`", "s": "22" },
+          { "k": "l7t15", "c": "@import 'tailwindcss';", "s": "23" },
+          { "k": "l7t16", "c": "`", "s": "22" },
+          {
+            "k": "l7t17",
+            "c": ", with the path adjusted to the stylesheet’s folder.",
             "s": "21"
           }
         ]
@@ -987,17 +1054,2399 @@
           { "k": "l8t0", "c": "6.", "s": "20" },
           {
             "k": "l8t1",
+            "c": " Add a theme toggle component. Call ",
+            "s": "21"
+          },
+          { "k": "l8t2", "c": "`", "s": "22" },
+          { "k": "l8t3", "c": "useViteTheme()", "s": "23" },
+          { "k": "l8t4", "c": "`", "s": "22" },
+          { "k": "l8t5", "c": ", put its ", "s": "21" },
+          { "k": "l8t6", "c": "`", "s": "22" },
+          { "k": "l8t7", "c": "ref", "s": "23" },
+          { "k": "l8t8", "c": "`", "s": "22" },
+          {
+            "k": "l8t9",
+            "c": " on the button so the transition starts from it, and call ",
+            "s": "21"
+          },
+          { "k": "l8t10", "c": "`", "s": "22" },
+          { "k": "l8t11", "c": "toggleTheme()", "s": "23" },
+          { "k": "l8t12", "c": "`", "s": "22" },
+          {
+            "k": "l8t13",
+            "c": " on click. You can use the prebuilt ",
+            "s": "21"
+          },
+          { "k": "l8t14", "c": "`", "s": "22" },
+          { "k": "l8t15", "c": "<ThemeSwitcher />", "s": "23" },
+          { "k": "l8t16", "c": "`", "s": "22" },
+          { "k": "l8t17", "c": " instead.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l9",
+        "t": [
+          { "k": "l9t0", "c": "7.", "s": "20" },
+          {
+            "k": "l9t1",
+            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read ",
+            "s": "21"
+          },
+          { "k": "l9t2", "c": "`", "s": "22" },
+          {
+            "k": "l9t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l9t4", "c": "`", "s": "22" },
+          { "k": "l9t5", "c": " and ", "s": "21" },
+          { "k": "l9t6", "c": "`", "s": "22" },
+          {
+            "k": "l9t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/vite-setup.md",
+            "s": "23"
+          },
+          { "k": "l9t8", "c": "`", "s": "22" },
+          { "k": "l9t9", "c": ".", "s": "21" }
+        ]
+      },
+      {
+        "k": "l10",
+        "t": [
+          { "k": "l10t0", "c": "8.", "s": "20" },
+          {
+            "k": "l10t1",
             "c": " Run the project’s build and make sure it passes.",
             "s": "21"
           }
         ]
       },
-      { "k": "l9", "t": [] },
+      { "k": "l11", "t": [] },
       {
-        "k": "l10",
+        "k": "l12",
         "t": [
           {
-            "k": "l10t0",
+            "k": "l12t0",
+            "c": "When you’re done, ask me which transition effect and color themes I’d like.",
+            "s": "3"
+          }
+        ]
+      }
+    ],
+    "farm": [
+      {
+        "k": "l0",
+        "t": [
+          {
+            "k": "l0t0",
+            "c": "Set up @space-man/react-theme-animation in this React single-page app built with Farm.",
+            "s": "3"
+          }
+        ]
+      },
+      { "k": "l1", "t": [] },
+      {
+        "k": "l2",
+        "t": [
+          { "k": "l2t0", "c": "1.", "s": "20" },
+          {
+            "k": "l2t1",
+            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l3",
+        "t": [
+          { "k": "l3t0", "c": "2.", "s": "20" },
+          { "k": "l3t1", "c": " Before you change code, read ", "s": "21" },
+          { "k": "l3t2", "c": "`", "s": "22" },
+          {
+            "k": "l3t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l3t4", "c": "`", "s": "22" },
+          {
+            "k": "l3t5",
+            "c": ". It matches the installed version. Open ",
+            "s": "21"
+          },
+          { "k": "l3t6", "c": "`", "s": "22" },
+          {
+            "k": "l3t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l3t8", "c": "`", "s": "22" },
+          { "k": "l3t9", "c": " only if you need another topic.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l4",
+        "t": [
+          { "k": "l4t0", "c": "3.", "s": "20" },
+          { "k": "l4t1", "c": " In the app entry, like ", "s": "21" },
+          { "k": "l4t2", "c": "`", "s": "22" },
+          { "k": "l4t3", "c": "src/main.tsx", "s": "23" },
+          { "k": "l4t4", "c": "`", "s": "22" },
+          { "k": "l4t5", "c": ", wrap ", "s": "21" },
+          { "k": "l4t6", "c": "`", "s": "22" },
+          { "k": "l4t7", "c": "<App />", "s": "23" },
+          { "k": "l4t8", "c": "`", "s": "22" },
+          { "k": "l4t9", "c": " in ", "s": "21" },
+          { "k": "l4t10", "c": "`", "s": "22" },
+          { "k": "l4t11", "c": "ViteThemeProvider", "s": "23" },
+          { "k": "l4t12", "c": "`", "s": "22" },
+          { "k": "l4t13", "c": " from ", "s": "21" },
+          { "k": "l4t14", "c": "`", "s": "22" },
+          { "k": "l4t15", "c": "@space-man/react-theme-animation", "s": "23" },
+          { "k": "l4t16", "c": "`", "s": "22" },
+          { "k": "l4t17", "c": " with ", "s": "21" },
+          { "k": "l4t18", "c": "`", "s": "22" },
+          { "k": "l4t19", "c": "defaultTheme=\"system\"", "s": "23" },
+          { "k": "l4t20", "c": "`", "s": "22" },
+          { "k": "l4t21", "c": " and ", "s": "21" },
+          { "k": "l4t22", "c": "`", "s": "22" },
+          { "k": "l4t23", "c": "defaultColorTheme=\"default\"", "s": "23" },
+          { "k": "l4t24", "c": "`", "s": "22" },
+          {
+            "k": "l4t25",
+            "c": ". The provider works with any build tool.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "4.", "s": "20" },
+          {
+            "k": "l5t1",
+            "c": " To stop a flash of the wrong theme on load, add ",
+            "s": "21"
+          },
+          { "k": "l5t2", "c": "`", "s": "22" },
+          { "k": "l5t3", "c": "themeScript()", "s": "23" },
+          { "k": "l5t4", "c": "`", "s": "22" },
+          { "k": "l5t5", "c": " from ", "s": "21" },
+          { "k": "l5t6", "c": "`", "s": "22" },
+          {
+            "k": "l5t7",
+            "c": "@space-man/react-theme-animation/vite",
+            "s": "23"
+          },
+          { "k": "l5t8", "c": "`", "s": "22" },
+          { "k": "l5t9", "c": " to ", "s": "21" },
+          { "k": "l5t10", "c": "`", "s": "22" },
+          { "k": "l5t11", "c": "vitePlugins", "s": "23" },
+          { "k": "l5t12", "c": "`", "s": "22" },
+          { "k": "l5t13", "c": " in ", "s": "21" },
+          { "k": "l5t14", "c": "`", "s": "22" },
+          { "k": "l5t15", "c": "farm.config.ts", "s": "23" },
+          { "k": "l5t16", "c": "`", "s": "22" },
+          {
+            "k": "l5t17",
+            "c": ". The script applies the saved theme before React runs. If you change ",
+            "s": "21"
+          },
+          { "k": "l5t18", "c": "`", "s": "22" },
+          { "k": "l5t19", "c": "storageKey", "s": "23" },
+          { "k": "l5t20", "c": "`", "s": "22" },
+          { "k": "l5t21", "c": ", ", "s": "21" },
+          { "k": "l5t22", "c": "`", "s": "22" },
+          { "k": "l5t23", "c": "colorStorageKey", "s": "23" },
+          { "k": "l5t24", "c": "`", "s": "22" },
+          { "k": "l5t25", "c": " or ", "s": "21" },
+          { "k": "l5t26", "c": "`", "s": "22" },
+          { "k": "l5t27", "c": "colorThemes", "s": "23" },
+          { "k": "l5t28", "c": "`", "s": "22" },
+          {
+            "k": "l5t29",
+            "c": " on the provider, pass the same values to the script.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l6",
+        "t": [
+          { "k": "l6t0", "c": "5.", "s": "20" },
+          {
+            "k": "l6t1",
+            "c": " If the app uses Tailwind CSS v4, add ",
+            "s": "21"
+          },
+          { "k": "l6t2", "c": "`", "s": "22" },
+          {
+            "k": "l6t3",
+            "c": "@custom-variant dark (&:is(.dark *));",
+            "s": "23"
+          },
+          { "k": "l6t4", "c": "`", "s": "22" },
+          {
+            "k": "l6t5",
+            "c": " to the global stylesheet and define the dark values under ",
+            "s": "21"
+          },
+          { "k": "l6t6", "c": "`", "s": "22" },
+          { "k": "l6t7", "c": ".dark", "s": "23" },
+          { "k": "l6t8", "c": "`", "s": "22" },
+          {
+            "k": "l6t9",
+            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
+            "s": "21"
+          },
+          { "k": "l6t10", "c": "`", "s": "22" },
+          {
+            "k": "l6t11",
+            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
+            "s": "23"
+          },
+          { "k": "l6t12", "c": "`", "s": "22" },
+          { "k": "l6t13", "c": " after ", "s": "21" },
+          { "k": "l6t14", "c": "`", "s": "22" },
+          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
+          { "k": "l6t16", "c": "`", "s": "22" },
+          {
+            "k": "l6t17",
+            "c": ", with the path adjusted to the stylesheet’s folder.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l7",
+        "t": [
+          { "k": "l7t0", "c": "6.", "s": "20" },
+          {
+            "k": "l7t1",
+            "c": " Add a theme toggle component. Call ",
+            "s": "21"
+          },
+          { "k": "l7t2", "c": "`", "s": "22" },
+          { "k": "l7t3", "c": "useViteTheme()", "s": "23" },
+          { "k": "l7t4", "c": "`", "s": "22" },
+          { "k": "l7t5", "c": ", put its ", "s": "21" },
+          { "k": "l7t6", "c": "`", "s": "22" },
+          { "k": "l7t7", "c": "ref", "s": "23" },
+          { "k": "l7t8", "c": "`", "s": "22" },
+          {
+            "k": "l7t9",
+            "c": " on the button so the transition starts from it, and call ",
+            "s": "21"
+          },
+          { "k": "l7t10", "c": "`", "s": "22" },
+          { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
+          { "k": "l7t12", "c": "`", "s": "22" },
+          {
+            "k": "l7t13",
+            "c": " on click. You can use the prebuilt ",
+            "s": "21"
+          },
+          { "k": "l7t14", "c": "`", "s": "22" },
+          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
+          { "k": "l7t16", "c": "`", "s": "22" },
+          { "k": "l7t17", "c": " instead.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l8",
+        "t": [
+          { "k": "l8t0", "c": "7.", "s": "20" },
+          {
+            "k": "l8t1",
+            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read ",
+            "s": "21"
+          },
+          { "k": "l8t2", "c": "`", "s": "22" },
+          {
+            "k": "l8t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l8t4", "c": "`", "s": "22" },
+          { "k": "l8t5", "c": " and ", "s": "21" },
+          { "k": "l8t6", "c": "`", "s": "22" },
+          {
+            "k": "l8t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l8t8", "c": "`", "s": "22" },
+          { "k": "l8t9", "c": ".", "s": "21" }
+        ]
+      },
+      {
+        "k": "l9",
+        "t": [
+          { "k": "l9t0", "c": "8.", "s": "20" },
+          {
+            "k": "l9t1",
+            "c": " Run the project’s build and make sure it passes.",
+            "s": "21"
+          }
+        ]
+      },
+      { "k": "l10", "t": [] },
+      {
+        "k": "l11",
+        "t": [
+          {
+            "k": "l11t0",
+            "c": "When you’re done, ask me which transition effect and color themes I’d like.",
+            "s": "3"
+          }
+        ]
+      }
+    ],
+    "rsbuild": [
+      {
+        "k": "l0",
+        "t": [
+          {
+            "k": "l0t0",
+            "c": "Set up @space-man/react-theme-animation in this React single-page app built with Rsbuild.",
+            "s": "3"
+          }
+        ]
+      },
+      { "k": "l1", "t": [] },
+      {
+        "k": "l2",
+        "t": [
+          { "k": "l2t0", "c": "1.", "s": "20" },
+          {
+            "k": "l2t1",
+            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l3",
+        "t": [
+          { "k": "l3t0", "c": "2.", "s": "20" },
+          { "k": "l3t1", "c": " Before you change code, read ", "s": "21" },
+          { "k": "l3t2", "c": "`", "s": "22" },
+          {
+            "k": "l3t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l3t4", "c": "`", "s": "22" },
+          {
+            "k": "l3t5",
+            "c": ". It matches the installed version. Open ",
+            "s": "21"
+          },
+          { "k": "l3t6", "c": "`", "s": "22" },
+          {
+            "k": "l3t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l3t8", "c": "`", "s": "22" },
+          { "k": "l3t9", "c": " only if you need another topic.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l4",
+        "t": [
+          { "k": "l4t0", "c": "3.", "s": "20" },
+          { "k": "l4t1", "c": " In the app entry, like ", "s": "21" },
+          { "k": "l4t2", "c": "`", "s": "22" },
+          { "k": "l4t3", "c": "src/main.tsx", "s": "23" },
+          { "k": "l4t4", "c": "`", "s": "22" },
+          { "k": "l4t5", "c": ", wrap ", "s": "21" },
+          { "k": "l4t6", "c": "`", "s": "22" },
+          { "k": "l4t7", "c": "<App />", "s": "23" },
+          { "k": "l4t8", "c": "`", "s": "22" },
+          { "k": "l4t9", "c": " in ", "s": "21" },
+          { "k": "l4t10", "c": "`", "s": "22" },
+          { "k": "l4t11", "c": "ViteThemeProvider", "s": "23" },
+          { "k": "l4t12", "c": "`", "s": "22" },
+          { "k": "l4t13", "c": " from ", "s": "21" },
+          { "k": "l4t14", "c": "`", "s": "22" },
+          { "k": "l4t15", "c": "@space-man/react-theme-animation", "s": "23" },
+          { "k": "l4t16", "c": "`", "s": "22" },
+          { "k": "l4t17", "c": " with ", "s": "21" },
+          { "k": "l4t18", "c": "`", "s": "22" },
+          { "k": "l4t19", "c": "defaultTheme=\"system\"", "s": "23" },
+          { "k": "l4t20", "c": "`", "s": "22" },
+          { "k": "l4t21", "c": " and ", "s": "21" },
+          { "k": "l4t22", "c": "`", "s": "22" },
+          { "k": "l4t23", "c": "defaultColorTheme=\"default\"", "s": "23" },
+          { "k": "l4t24", "c": "`", "s": "22" },
+          {
+            "k": "l4t25",
+            "c": ". The provider works with any build tool.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "4.", "s": "20" },
+          {
+            "k": "l5t1",
+            "c": " To stop a flash of the wrong theme on load, add ",
+            "s": "21"
+          },
+          { "k": "l5t2", "c": "`", "s": "22" },
+          {
+            "k": "l5t3",
+            "c": "{ tag: 'script', children: getThemeScript(), head: true, append: false }",
+            "s": "23"
+          },
+          { "k": "l5t4", "c": "`", "s": "22" },
+          { "k": "l5t5", "c": " to ", "s": "21" },
+          { "k": "l5t6", "c": "`", "s": "22" },
+          { "k": "l5t7", "c": "html.tags", "s": "23" },
+          { "k": "l5t8", "c": "`", "s": "22" },
+          { "k": "l5t9", "c": " in ", "s": "21" },
+          { "k": "l5t10", "c": "`", "s": "22" },
+          { "k": "l5t11", "c": "rsbuild.config.ts", "s": "23" },
+          { "k": "l5t12", "c": "`", "s": "22" },
+          { "k": "l5t13", "c": ". Import ", "s": "21" },
+          { "k": "l5t14", "c": "`", "s": "22" },
+          { "k": "l5t15", "c": "getThemeScript", "s": "23" },
+          { "k": "l5t16", "c": "`", "s": "22" },
+          { "k": "l5t17", "c": " from ", "s": "21" },
+          { "k": "l5t18", "c": "`", "s": "22" },
+          {
+            "k": "l5t19",
+            "c": "@space-man/react-theme-animation/core",
+            "s": "23"
+          },
+          { "k": "l5t20", "c": "`", "s": "22" },
+          {
+            "k": "l5t21",
+            "c": ". The script applies the saved theme before React runs. If you change ",
+            "s": "21"
+          },
+          { "k": "l5t22", "c": "`", "s": "22" },
+          { "k": "l5t23", "c": "storageKey", "s": "23" },
+          { "k": "l5t24", "c": "`", "s": "22" },
+          { "k": "l5t25", "c": ", ", "s": "21" },
+          { "k": "l5t26", "c": "`", "s": "22" },
+          { "k": "l5t27", "c": "colorStorageKey", "s": "23" },
+          { "k": "l5t28", "c": "`", "s": "22" },
+          { "k": "l5t29", "c": " or ", "s": "21" },
+          { "k": "l5t30", "c": "`", "s": "22" },
+          { "k": "l5t31", "c": "colorThemes", "s": "23" },
+          { "k": "l5t32", "c": "`", "s": "22" },
+          {
+            "k": "l5t33",
+            "c": " on the provider, pass the same values to the script.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l6",
+        "t": [
+          { "k": "l6t0", "c": "5.", "s": "20" },
+          {
+            "k": "l6t1",
+            "c": " If the app uses Tailwind CSS v4, add ",
+            "s": "21"
+          },
+          { "k": "l6t2", "c": "`", "s": "22" },
+          {
+            "k": "l6t3",
+            "c": "@custom-variant dark (&:is(.dark *));",
+            "s": "23"
+          },
+          { "k": "l6t4", "c": "`", "s": "22" },
+          {
+            "k": "l6t5",
+            "c": " to the global stylesheet and define the dark values under ",
+            "s": "21"
+          },
+          { "k": "l6t6", "c": "`", "s": "22" },
+          { "k": "l6t7", "c": ".dark", "s": "23" },
+          { "k": "l6t8", "c": "`", "s": "22" },
+          {
+            "k": "l6t9",
+            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
+            "s": "21"
+          },
+          { "k": "l6t10", "c": "`", "s": "22" },
+          {
+            "k": "l6t11",
+            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
+            "s": "23"
+          },
+          { "k": "l6t12", "c": "`", "s": "22" },
+          { "k": "l6t13", "c": " after ", "s": "21" },
+          { "k": "l6t14", "c": "`", "s": "22" },
+          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
+          { "k": "l6t16", "c": "`", "s": "22" },
+          {
+            "k": "l6t17",
+            "c": ", with the path adjusted to the stylesheet’s folder.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l7",
+        "t": [
+          { "k": "l7t0", "c": "6.", "s": "20" },
+          {
+            "k": "l7t1",
+            "c": " Add a theme toggle component. Call ",
+            "s": "21"
+          },
+          { "k": "l7t2", "c": "`", "s": "22" },
+          { "k": "l7t3", "c": "useViteTheme()", "s": "23" },
+          { "k": "l7t4", "c": "`", "s": "22" },
+          { "k": "l7t5", "c": ", put its ", "s": "21" },
+          { "k": "l7t6", "c": "`", "s": "22" },
+          { "k": "l7t7", "c": "ref", "s": "23" },
+          { "k": "l7t8", "c": "`", "s": "22" },
+          {
+            "k": "l7t9",
+            "c": " on the button so the transition starts from it, and call ",
+            "s": "21"
+          },
+          { "k": "l7t10", "c": "`", "s": "22" },
+          { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
+          { "k": "l7t12", "c": "`", "s": "22" },
+          {
+            "k": "l7t13",
+            "c": " on click. You can use the prebuilt ",
+            "s": "21"
+          },
+          { "k": "l7t14", "c": "`", "s": "22" },
+          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
+          { "k": "l7t16", "c": "`", "s": "22" },
+          { "k": "l7t17", "c": " instead.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l8",
+        "t": [
+          { "k": "l8t0", "c": "7.", "s": "20" },
+          {
+            "k": "l8t1",
+            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read ",
+            "s": "21"
+          },
+          { "k": "l8t2", "c": "`", "s": "22" },
+          {
+            "k": "l8t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l8t4", "c": "`", "s": "22" },
+          { "k": "l8t5", "c": " and ", "s": "21" },
+          { "k": "l8t6", "c": "`", "s": "22" },
+          {
+            "k": "l8t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l8t8", "c": "`", "s": "22" },
+          { "k": "l8t9", "c": ".", "s": "21" }
+        ]
+      },
+      {
+        "k": "l9",
+        "t": [
+          { "k": "l9t0", "c": "8.", "s": "20" },
+          {
+            "k": "l9t1",
+            "c": " Run the project’s build and make sure it passes.",
+            "s": "21"
+          }
+        ]
+      },
+      { "k": "l10", "t": [] },
+      {
+        "k": "l11",
+        "t": [
+          {
+            "k": "l11t0",
+            "c": "When you’re done, ask me which transition effect and color themes I’d like.",
+            "s": "3"
+          }
+        ]
+      }
+    ],
+    "rspack": [
+      {
+        "k": "l0",
+        "t": [
+          {
+            "k": "l0t0",
+            "c": "Set up @space-man/react-theme-animation in this React single-page app built with Rspack.",
+            "s": "3"
+          }
+        ]
+      },
+      { "k": "l1", "t": [] },
+      {
+        "k": "l2",
+        "t": [
+          { "k": "l2t0", "c": "1.", "s": "20" },
+          {
+            "k": "l2t1",
+            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l3",
+        "t": [
+          { "k": "l3t0", "c": "2.", "s": "20" },
+          { "k": "l3t1", "c": " Before you change code, read ", "s": "21" },
+          { "k": "l3t2", "c": "`", "s": "22" },
+          {
+            "k": "l3t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l3t4", "c": "`", "s": "22" },
+          {
+            "k": "l3t5",
+            "c": ". It matches the installed version. Open ",
+            "s": "21"
+          },
+          { "k": "l3t6", "c": "`", "s": "22" },
+          {
+            "k": "l3t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l3t8", "c": "`", "s": "22" },
+          { "k": "l3t9", "c": " only if you need another topic.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l4",
+        "t": [
+          { "k": "l4t0", "c": "3.", "s": "20" },
+          { "k": "l4t1", "c": " In the app entry, like ", "s": "21" },
+          { "k": "l4t2", "c": "`", "s": "22" },
+          { "k": "l4t3", "c": "src/main.tsx", "s": "23" },
+          { "k": "l4t4", "c": "`", "s": "22" },
+          { "k": "l4t5", "c": ", wrap ", "s": "21" },
+          { "k": "l4t6", "c": "`", "s": "22" },
+          { "k": "l4t7", "c": "<App />", "s": "23" },
+          { "k": "l4t8", "c": "`", "s": "22" },
+          { "k": "l4t9", "c": " in ", "s": "21" },
+          { "k": "l4t10", "c": "`", "s": "22" },
+          { "k": "l4t11", "c": "ViteThemeProvider", "s": "23" },
+          { "k": "l4t12", "c": "`", "s": "22" },
+          { "k": "l4t13", "c": " from ", "s": "21" },
+          { "k": "l4t14", "c": "`", "s": "22" },
+          { "k": "l4t15", "c": "@space-man/react-theme-animation", "s": "23" },
+          { "k": "l4t16", "c": "`", "s": "22" },
+          { "k": "l4t17", "c": " with ", "s": "21" },
+          { "k": "l4t18", "c": "`", "s": "22" },
+          { "k": "l4t19", "c": "defaultTheme=\"system\"", "s": "23" },
+          { "k": "l4t20", "c": "`", "s": "22" },
+          { "k": "l4t21", "c": " and ", "s": "21" },
+          { "k": "l4t22", "c": "`", "s": "22" },
+          { "k": "l4t23", "c": "defaultColorTheme=\"default\"", "s": "23" },
+          { "k": "l4t24", "c": "`", "s": "22" },
+          {
+            "k": "l4t25",
+            "c": ". The provider works with any build tool.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "4.", "s": "20" },
+          {
+            "k": "l5t1",
+            "c": " To stop a flash of the wrong theme on load, put ",
+            "s": "21"
+          },
+          { "k": "l5t2", "c": "`", "s": "22" },
+          {
+            "k": "l5t3",
+            "c": "<script>${getThemeScript()}</script>",
+            "s": "23"
+          },
+          { "k": "l5t4", "c": "`", "s": "22" },
+          { "k": "l5t5", "c": " first in ", "s": "21" },
+          { "k": "l5t6", "c": "`", "s": "22" },
+          { "k": "l5t7", "c": "<head>", "s": "23" },
+          { "k": "l5t8", "c": "`", "s": "22" },
+          { "k": "l5t9", "c": " in the ", "s": "21" },
+          { "k": "l5t10", "c": "`", "s": "22" },
+          { "k": "l5t11", "c": "templateContent", "s": "23" },
+          { "k": "l5t12", "c": "`", "s": "22" },
+          { "k": "l5t13", "c": " of ", "s": "21" },
+          { "k": "l5t14", "c": "`", "s": "22" },
+          { "k": "l5t15", "c": "HtmlRspackPlugin", "s": "23" },
+          { "k": "l5t16", "c": "`", "s": "22" },
+          { "k": "l5t17", "c": " in ", "s": "21" },
+          { "k": "l5t18", "c": "`", "s": "22" },
+          { "k": "l5t19", "c": "rspack.config.mjs", "s": "23" },
+          { "k": "l5t20", "c": "`", "s": "22" },
+          { "k": "l5t21", "c": ". Import ", "s": "21" },
+          { "k": "l5t22", "c": "`", "s": "22" },
+          { "k": "l5t23", "c": "getThemeScript", "s": "23" },
+          { "k": "l5t24", "c": "`", "s": "22" },
+          { "k": "l5t25", "c": " from ", "s": "21" },
+          { "k": "l5t26", "c": "`", "s": "22" },
+          {
+            "k": "l5t27",
+            "c": "@space-man/react-theme-animation/core",
+            "s": "23"
+          },
+          { "k": "l5t28", "c": "`", "s": "22" },
+          {
+            "k": "l5t29",
+            "c": ". The script applies the saved theme before React runs. If you change ",
+            "s": "21"
+          },
+          { "k": "l5t30", "c": "`", "s": "22" },
+          { "k": "l5t31", "c": "storageKey", "s": "23" },
+          { "k": "l5t32", "c": "`", "s": "22" },
+          { "k": "l5t33", "c": ", ", "s": "21" },
+          { "k": "l5t34", "c": "`", "s": "22" },
+          { "k": "l5t35", "c": "colorStorageKey", "s": "23" },
+          { "k": "l5t36", "c": "`", "s": "22" },
+          { "k": "l5t37", "c": " or ", "s": "21" },
+          { "k": "l5t38", "c": "`", "s": "22" },
+          { "k": "l5t39", "c": "colorThemes", "s": "23" },
+          { "k": "l5t40", "c": "`", "s": "22" },
+          {
+            "k": "l5t41",
+            "c": " on the provider, pass the same values to the script.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l6",
+        "t": [
+          { "k": "l6t0", "c": "5.", "s": "20" },
+          {
+            "k": "l6t1",
+            "c": " If the app uses Tailwind CSS v4, add ",
+            "s": "21"
+          },
+          { "k": "l6t2", "c": "`", "s": "22" },
+          {
+            "k": "l6t3",
+            "c": "@custom-variant dark (&:is(.dark *));",
+            "s": "23"
+          },
+          { "k": "l6t4", "c": "`", "s": "22" },
+          {
+            "k": "l6t5",
+            "c": " to the global stylesheet and define the dark values under ",
+            "s": "21"
+          },
+          { "k": "l6t6", "c": "`", "s": "22" },
+          { "k": "l6t7", "c": ".dark", "s": "23" },
+          { "k": "l6t8", "c": "`", "s": "22" },
+          {
+            "k": "l6t9",
+            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
+            "s": "21"
+          },
+          { "k": "l6t10", "c": "`", "s": "22" },
+          {
+            "k": "l6t11",
+            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
+            "s": "23"
+          },
+          { "k": "l6t12", "c": "`", "s": "22" },
+          { "k": "l6t13", "c": " after ", "s": "21" },
+          { "k": "l6t14", "c": "`", "s": "22" },
+          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
+          { "k": "l6t16", "c": "`", "s": "22" },
+          {
+            "k": "l6t17",
+            "c": ", with the path adjusted to the stylesheet’s folder.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l7",
+        "t": [
+          { "k": "l7t0", "c": "6.", "s": "20" },
+          {
+            "k": "l7t1",
+            "c": " Add a theme toggle component. Call ",
+            "s": "21"
+          },
+          { "k": "l7t2", "c": "`", "s": "22" },
+          { "k": "l7t3", "c": "useViteTheme()", "s": "23" },
+          { "k": "l7t4", "c": "`", "s": "22" },
+          { "k": "l7t5", "c": ", put its ", "s": "21" },
+          { "k": "l7t6", "c": "`", "s": "22" },
+          { "k": "l7t7", "c": "ref", "s": "23" },
+          { "k": "l7t8", "c": "`", "s": "22" },
+          {
+            "k": "l7t9",
+            "c": " on the button so the transition starts from it, and call ",
+            "s": "21"
+          },
+          { "k": "l7t10", "c": "`", "s": "22" },
+          { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
+          { "k": "l7t12", "c": "`", "s": "22" },
+          {
+            "k": "l7t13",
+            "c": " on click. You can use the prebuilt ",
+            "s": "21"
+          },
+          { "k": "l7t14", "c": "`", "s": "22" },
+          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
+          { "k": "l7t16", "c": "`", "s": "22" },
+          { "k": "l7t17", "c": " instead.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l8",
+        "t": [
+          { "k": "l8t0", "c": "7.", "s": "20" },
+          {
+            "k": "l8t1",
+            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read ",
+            "s": "21"
+          },
+          { "k": "l8t2", "c": "`", "s": "22" },
+          {
+            "k": "l8t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l8t4", "c": "`", "s": "22" },
+          { "k": "l8t5", "c": " and ", "s": "21" },
+          { "k": "l8t6", "c": "`", "s": "22" },
+          {
+            "k": "l8t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l8t8", "c": "`", "s": "22" },
+          { "k": "l8t9", "c": ".", "s": "21" }
+        ]
+      },
+      {
+        "k": "l9",
+        "t": [
+          { "k": "l9t0", "c": "8.", "s": "20" },
+          {
+            "k": "l9t1",
+            "c": " Run the project’s build and make sure it passes.",
+            "s": "21"
+          }
+        ]
+      },
+      { "k": "l10", "t": [] },
+      {
+        "k": "l11",
+        "t": [
+          {
+            "k": "l11t0",
+            "c": "When you’re done, ask me which transition effect and color themes I’d like.",
+            "s": "3"
+          }
+        ]
+      }
+    ],
+    "webpack": [
+      {
+        "k": "l0",
+        "t": [
+          {
+            "k": "l0t0",
+            "c": "Set up @space-man/react-theme-animation in this React single-page app built with webpack.",
+            "s": "3"
+          }
+        ]
+      },
+      { "k": "l1", "t": [] },
+      {
+        "k": "l2",
+        "t": [
+          { "k": "l2t0", "c": "1.", "s": "20" },
+          {
+            "k": "l2t1",
+            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l3",
+        "t": [
+          { "k": "l3t0", "c": "2.", "s": "20" },
+          { "k": "l3t1", "c": " Before you change code, read ", "s": "21" },
+          { "k": "l3t2", "c": "`", "s": "22" },
+          {
+            "k": "l3t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l3t4", "c": "`", "s": "22" },
+          {
+            "k": "l3t5",
+            "c": ". It matches the installed version. Open ",
+            "s": "21"
+          },
+          { "k": "l3t6", "c": "`", "s": "22" },
+          {
+            "k": "l3t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l3t8", "c": "`", "s": "22" },
+          { "k": "l3t9", "c": " only if you need another topic.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l4",
+        "t": [
+          { "k": "l4t0", "c": "3.", "s": "20" },
+          { "k": "l4t1", "c": " In the app entry, like ", "s": "21" },
+          { "k": "l4t2", "c": "`", "s": "22" },
+          { "k": "l4t3", "c": "src/main.tsx", "s": "23" },
+          { "k": "l4t4", "c": "`", "s": "22" },
+          { "k": "l4t5", "c": ", wrap ", "s": "21" },
+          { "k": "l4t6", "c": "`", "s": "22" },
+          { "k": "l4t7", "c": "<App />", "s": "23" },
+          { "k": "l4t8", "c": "`", "s": "22" },
+          { "k": "l4t9", "c": " in ", "s": "21" },
+          { "k": "l4t10", "c": "`", "s": "22" },
+          { "k": "l4t11", "c": "ViteThemeProvider", "s": "23" },
+          { "k": "l4t12", "c": "`", "s": "22" },
+          { "k": "l4t13", "c": " from ", "s": "21" },
+          { "k": "l4t14", "c": "`", "s": "22" },
+          { "k": "l4t15", "c": "@space-man/react-theme-animation", "s": "23" },
+          { "k": "l4t16", "c": "`", "s": "22" },
+          { "k": "l4t17", "c": " with ", "s": "21" },
+          { "k": "l4t18", "c": "`", "s": "22" },
+          { "k": "l4t19", "c": "defaultTheme=\"system\"", "s": "23" },
+          { "k": "l4t20", "c": "`", "s": "22" },
+          { "k": "l4t21", "c": " and ", "s": "21" },
+          { "k": "l4t22", "c": "`", "s": "22" },
+          { "k": "l4t23", "c": "defaultColorTheme=\"default\"", "s": "23" },
+          { "k": "l4t24", "c": "`", "s": "22" },
+          {
+            "k": "l4t25",
+            "c": ". The provider works with any build tool.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "4.", "s": "20" },
+          {
+            "k": "l5t1",
+            "c": " To stop a flash of the wrong theme on load, put ",
+            "s": "21"
+          },
+          { "k": "l5t2", "c": "`", "s": "22" },
+          {
+            "k": "l5t3",
+            "c": "<script>${getThemeScript()}</script>",
+            "s": "23"
+          },
+          { "k": "l5t4", "c": "`", "s": "22" },
+          { "k": "l5t5", "c": " first in ", "s": "21" },
+          { "k": "l5t6", "c": "`", "s": "22" },
+          { "k": "l5t7", "c": "<head>", "s": "23" },
+          { "k": "l5t8", "c": "`", "s": "22" },
+          { "k": "l5t9", "c": " in the ", "s": "21" },
+          { "k": "l5t10", "c": "`", "s": "22" },
+          { "k": "l5t11", "c": "templateContent", "s": "23" },
+          { "k": "l5t12", "c": "`", "s": "22" },
+          { "k": "l5t13", "c": " of ", "s": "21" },
+          { "k": "l5t14", "c": "`", "s": "22" },
+          { "k": "l5t15", "c": "html-webpack-plugin", "s": "23" },
+          { "k": "l5t16", "c": "`", "s": "22" },
+          { "k": "l5t17", "c": " in ", "s": "21" },
+          { "k": "l5t18", "c": "`", "s": "22" },
+          { "k": "l5t19", "c": "webpack.config.mjs", "s": "23" },
+          { "k": "l5t20", "c": "`", "s": "22" },
+          { "k": "l5t21", "c": ". Import ", "s": "21" },
+          { "k": "l5t22", "c": "`", "s": "22" },
+          { "k": "l5t23", "c": "getThemeScript", "s": "23" },
+          { "k": "l5t24", "c": "`", "s": "22" },
+          { "k": "l5t25", "c": " from ", "s": "21" },
+          { "k": "l5t26", "c": "`", "s": "22" },
+          {
+            "k": "l5t27",
+            "c": "@space-man/react-theme-animation/core",
+            "s": "23"
+          },
+          { "k": "l5t28", "c": "`", "s": "22" },
+          {
+            "k": "l5t29",
+            "c": ". The script applies the saved theme before React runs. If you change ",
+            "s": "21"
+          },
+          { "k": "l5t30", "c": "`", "s": "22" },
+          { "k": "l5t31", "c": "storageKey", "s": "23" },
+          { "k": "l5t32", "c": "`", "s": "22" },
+          { "k": "l5t33", "c": ", ", "s": "21" },
+          { "k": "l5t34", "c": "`", "s": "22" },
+          { "k": "l5t35", "c": "colorStorageKey", "s": "23" },
+          { "k": "l5t36", "c": "`", "s": "22" },
+          { "k": "l5t37", "c": " or ", "s": "21" },
+          { "k": "l5t38", "c": "`", "s": "22" },
+          { "k": "l5t39", "c": "colorThemes", "s": "23" },
+          { "k": "l5t40", "c": "`", "s": "22" },
+          {
+            "k": "l5t41",
+            "c": " on the provider, pass the same values to the script.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l6",
+        "t": [
+          { "k": "l6t0", "c": "5.", "s": "20" },
+          {
+            "k": "l6t1",
+            "c": " If the app uses Tailwind CSS v4, add ",
+            "s": "21"
+          },
+          { "k": "l6t2", "c": "`", "s": "22" },
+          {
+            "k": "l6t3",
+            "c": "@custom-variant dark (&:is(.dark *));",
+            "s": "23"
+          },
+          { "k": "l6t4", "c": "`", "s": "22" },
+          {
+            "k": "l6t5",
+            "c": " to the global stylesheet and define the dark values under ",
+            "s": "21"
+          },
+          { "k": "l6t6", "c": "`", "s": "22" },
+          { "k": "l6t7", "c": ".dark", "s": "23" },
+          { "k": "l6t8", "c": "`", "s": "22" },
+          {
+            "k": "l6t9",
+            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
+            "s": "21"
+          },
+          { "k": "l6t10", "c": "`", "s": "22" },
+          {
+            "k": "l6t11",
+            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
+            "s": "23"
+          },
+          { "k": "l6t12", "c": "`", "s": "22" },
+          { "k": "l6t13", "c": " after ", "s": "21" },
+          { "k": "l6t14", "c": "`", "s": "22" },
+          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
+          { "k": "l6t16", "c": "`", "s": "22" },
+          {
+            "k": "l6t17",
+            "c": ", with the path adjusted to the stylesheet’s folder.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l7",
+        "t": [
+          { "k": "l7t0", "c": "6.", "s": "20" },
+          {
+            "k": "l7t1",
+            "c": " Add a theme toggle component. Call ",
+            "s": "21"
+          },
+          { "k": "l7t2", "c": "`", "s": "22" },
+          { "k": "l7t3", "c": "useViteTheme()", "s": "23" },
+          { "k": "l7t4", "c": "`", "s": "22" },
+          { "k": "l7t5", "c": ", put its ", "s": "21" },
+          { "k": "l7t6", "c": "`", "s": "22" },
+          { "k": "l7t7", "c": "ref", "s": "23" },
+          { "k": "l7t8", "c": "`", "s": "22" },
+          {
+            "k": "l7t9",
+            "c": " on the button so the transition starts from it, and call ",
+            "s": "21"
+          },
+          { "k": "l7t10", "c": "`", "s": "22" },
+          { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
+          { "k": "l7t12", "c": "`", "s": "22" },
+          {
+            "k": "l7t13",
+            "c": " on click. You can use the prebuilt ",
+            "s": "21"
+          },
+          { "k": "l7t14", "c": "`", "s": "22" },
+          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
+          { "k": "l7t16", "c": "`", "s": "22" },
+          { "k": "l7t17", "c": " instead.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l8",
+        "t": [
+          { "k": "l8t0", "c": "7.", "s": "20" },
+          {
+            "k": "l8t1",
+            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read ",
+            "s": "21"
+          },
+          { "k": "l8t2", "c": "`", "s": "22" },
+          {
+            "k": "l8t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l8t4", "c": "`", "s": "22" },
+          { "k": "l8t5", "c": " and ", "s": "21" },
+          { "k": "l8t6", "c": "`", "s": "22" },
+          {
+            "k": "l8t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l8t8", "c": "`", "s": "22" },
+          { "k": "l8t9", "c": ".", "s": "21" }
+        ]
+      },
+      {
+        "k": "l9",
+        "t": [
+          { "k": "l9t0", "c": "8.", "s": "20" },
+          {
+            "k": "l9t1",
+            "c": " Run the project’s build and make sure it passes.",
+            "s": "21"
+          }
+        ]
+      },
+      { "k": "l10", "t": [] },
+      {
+        "k": "l11",
+        "t": [
+          {
+            "k": "l11t0",
+            "c": "When you’re done, ask me which transition effect and color themes I’d like.",
+            "s": "3"
+          }
+        ]
+      }
+    ],
+    "esbuild": [
+      {
+        "k": "l0",
+        "t": [
+          {
+            "k": "l0t0",
+            "c": "Set up @space-man/react-theme-animation in this React single-page app built with esbuild.",
+            "s": "3"
+          }
+        ]
+      },
+      { "k": "l1", "t": [] },
+      {
+        "k": "l2",
+        "t": [
+          { "k": "l2t0", "c": "1.", "s": "20" },
+          {
+            "k": "l2t1",
+            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l3",
+        "t": [
+          { "k": "l3t0", "c": "2.", "s": "20" },
+          { "k": "l3t1", "c": " Before you change code, read ", "s": "21" },
+          { "k": "l3t2", "c": "`", "s": "22" },
+          {
+            "k": "l3t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l3t4", "c": "`", "s": "22" },
+          {
+            "k": "l3t5",
+            "c": ". It matches the installed version. Open ",
+            "s": "21"
+          },
+          { "k": "l3t6", "c": "`", "s": "22" },
+          {
+            "k": "l3t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l3t8", "c": "`", "s": "22" },
+          { "k": "l3t9", "c": " only if you need another topic.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l4",
+        "t": [
+          { "k": "l4t0", "c": "3.", "s": "20" },
+          { "k": "l4t1", "c": " In the app entry, like ", "s": "21" },
+          { "k": "l4t2", "c": "`", "s": "22" },
+          { "k": "l4t3", "c": "src/main.tsx", "s": "23" },
+          { "k": "l4t4", "c": "`", "s": "22" },
+          { "k": "l4t5", "c": ", wrap ", "s": "21" },
+          { "k": "l4t6", "c": "`", "s": "22" },
+          { "k": "l4t7", "c": "<App />", "s": "23" },
+          { "k": "l4t8", "c": "`", "s": "22" },
+          { "k": "l4t9", "c": " in ", "s": "21" },
+          { "k": "l4t10", "c": "`", "s": "22" },
+          { "k": "l4t11", "c": "ViteThemeProvider", "s": "23" },
+          { "k": "l4t12", "c": "`", "s": "22" },
+          { "k": "l4t13", "c": " from ", "s": "21" },
+          { "k": "l4t14", "c": "`", "s": "22" },
+          { "k": "l4t15", "c": "@space-man/react-theme-animation", "s": "23" },
+          { "k": "l4t16", "c": "`", "s": "22" },
+          { "k": "l4t17", "c": " with ", "s": "21" },
+          { "k": "l4t18", "c": "`", "s": "22" },
+          { "k": "l4t19", "c": "defaultTheme=\"system\"", "s": "23" },
+          { "k": "l4t20", "c": "`", "s": "22" },
+          { "k": "l4t21", "c": " and ", "s": "21" },
+          { "k": "l4t22", "c": "`", "s": "22" },
+          { "k": "l4t23", "c": "defaultColorTheme=\"default\"", "s": "23" },
+          { "k": "l4t24", "c": "`", "s": "22" },
+          {
+            "k": "l4t25",
+            "c": ". The provider works with any build tool.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "4.", "s": "20" },
+          {
+            "k": "l5t1",
+            "c": " To stop a flash of the wrong theme on load, write ",
+            "s": "21"
+          },
+          { "k": "l5t2", "c": "`", "s": "22" },
+          { "k": "l5t3", "c": "dist/index.html", "s": "23" },
+          { "k": "l5t4", "c": "`", "s": "22" },
+          { "k": "l5t5", "c": " in the build script from ", "s": "21" },
+          { "k": "l5t6", "c": "`", "s": "22" },
+          { "k": "l5t7", "c": "index.template.html", "s": "23" },
+          { "k": "l5t8", "c": "`", "s": "22" },
+          { "k": "l5t9", "c": ", replacing a ", "s": "21" },
+          { "k": "l5t10", "c": "`", "s": "22" },
+          { "k": "l5t11", "c": "<!-- theme-script -->", "s": "23" },
+          { "k": "l5t12", "c": "`", "s": "22" },
+          { "k": "l5t13", "c": " marker placed first in ", "s": "21" },
+          { "k": "l5t14", "c": "`", "s": "22" },
+          { "k": "l5t15", "c": "<head>", "s": "23" },
+          { "k": "l5t16", "c": "`", "s": "22" },
+          { "k": "l5t17", "c": " with ", "s": "21" },
+          { "k": "l5t18", "c": "`", "s": "22" },
+          {
+            "k": "l5t19",
+            "c": "<script>${getThemeScript()}</script>",
+            "s": "23"
+          },
+          { "k": "l5t20", "c": "`", "s": "22" },
+          { "k": "l5t21", "c": ". Import ", "s": "21" },
+          { "k": "l5t22", "c": "`", "s": "22" },
+          { "k": "l5t23", "c": "getThemeScript", "s": "23" },
+          { "k": "l5t24", "c": "`", "s": "22" },
+          { "k": "l5t25", "c": " from ", "s": "21" },
+          { "k": "l5t26", "c": "`", "s": "22" },
+          {
+            "k": "l5t27",
+            "c": "@space-man/react-theme-animation/core",
+            "s": "23"
+          },
+          { "k": "l5t28", "c": "`", "s": "22" },
+          {
+            "k": "l5t29",
+            "c": ". The script applies the saved theme before React runs. If you change ",
+            "s": "21"
+          },
+          { "k": "l5t30", "c": "`", "s": "22" },
+          { "k": "l5t31", "c": "storageKey", "s": "23" },
+          { "k": "l5t32", "c": "`", "s": "22" },
+          { "k": "l5t33", "c": ", ", "s": "21" },
+          { "k": "l5t34", "c": "`", "s": "22" },
+          { "k": "l5t35", "c": "colorStorageKey", "s": "23" },
+          { "k": "l5t36", "c": "`", "s": "22" },
+          { "k": "l5t37", "c": " or ", "s": "21" },
+          { "k": "l5t38", "c": "`", "s": "22" },
+          { "k": "l5t39", "c": "colorThemes", "s": "23" },
+          { "k": "l5t40", "c": "`", "s": "22" },
+          {
+            "k": "l5t41",
+            "c": " on the provider, pass the same values to the script.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l6",
+        "t": [
+          { "k": "l6t0", "c": "5.", "s": "20" },
+          {
+            "k": "l6t1",
+            "c": " If the app uses Tailwind CSS v4, add ",
+            "s": "21"
+          },
+          { "k": "l6t2", "c": "`", "s": "22" },
+          {
+            "k": "l6t3",
+            "c": "@custom-variant dark (&:is(.dark *));",
+            "s": "23"
+          },
+          { "k": "l6t4", "c": "`", "s": "22" },
+          {
+            "k": "l6t5",
+            "c": " to the global stylesheet and define the dark values under ",
+            "s": "21"
+          },
+          { "k": "l6t6", "c": "`", "s": "22" },
+          { "k": "l6t7", "c": ".dark", "s": "23" },
+          { "k": "l6t8", "c": "`", "s": "22" },
+          {
+            "k": "l6t9",
+            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
+            "s": "21"
+          },
+          { "k": "l6t10", "c": "`", "s": "22" },
+          {
+            "k": "l6t11",
+            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
+            "s": "23"
+          },
+          { "k": "l6t12", "c": "`", "s": "22" },
+          { "k": "l6t13", "c": " after ", "s": "21" },
+          { "k": "l6t14", "c": "`", "s": "22" },
+          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
+          { "k": "l6t16", "c": "`", "s": "22" },
+          {
+            "k": "l6t17",
+            "c": ", with the path adjusted to the stylesheet’s folder.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l7",
+        "t": [
+          { "k": "l7t0", "c": "6.", "s": "20" },
+          {
+            "k": "l7t1",
+            "c": " Add a theme toggle component. Call ",
+            "s": "21"
+          },
+          { "k": "l7t2", "c": "`", "s": "22" },
+          { "k": "l7t3", "c": "useViteTheme()", "s": "23" },
+          { "k": "l7t4", "c": "`", "s": "22" },
+          { "k": "l7t5", "c": ", put its ", "s": "21" },
+          { "k": "l7t6", "c": "`", "s": "22" },
+          { "k": "l7t7", "c": "ref", "s": "23" },
+          { "k": "l7t8", "c": "`", "s": "22" },
+          {
+            "k": "l7t9",
+            "c": " on the button so the transition starts from it, and call ",
+            "s": "21"
+          },
+          { "k": "l7t10", "c": "`", "s": "22" },
+          { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
+          { "k": "l7t12", "c": "`", "s": "22" },
+          {
+            "k": "l7t13",
+            "c": " on click. You can use the prebuilt ",
+            "s": "21"
+          },
+          { "k": "l7t14", "c": "`", "s": "22" },
+          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
+          { "k": "l7t16", "c": "`", "s": "22" },
+          { "k": "l7t17", "c": " instead.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l8",
+        "t": [
+          { "k": "l8t0", "c": "7.", "s": "20" },
+          {
+            "k": "l8t1",
+            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read ",
+            "s": "21"
+          },
+          { "k": "l8t2", "c": "`", "s": "22" },
+          {
+            "k": "l8t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l8t4", "c": "`", "s": "22" },
+          { "k": "l8t5", "c": " and ", "s": "21" },
+          { "k": "l8t6", "c": "`", "s": "22" },
+          {
+            "k": "l8t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l8t8", "c": "`", "s": "22" },
+          { "k": "l8t9", "c": ".", "s": "21" }
+        ]
+      },
+      {
+        "k": "l9",
+        "t": [
+          { "k": "l9t0", "c": "8.", "s": "20" },
+          {
+            "k": "l9t1",
+            "c": " Run the project’s build and make sure it passes.",
+            "s": "21"
+          }
+        ]
+      },
+      { "k": "l10", "t": [] },
+      {
+        "k": "l11",
+        "t": [
+          {
+            "k": "l11t0",
+            "c": "When you’re done, ask me which transition effect and color themes I’d like.",
+            "s": "3"
+          }
+        ]
+      }
+    ],
+    "parcel": [
+      {
+        "k": "l0",
+        "t": [
+          {
+            "k": "l0t0",
+            "c": "Set up @space-man/react-theme-animation in this React single-page app built with Parcel.",
+            "s": "3"
+          }
+        ]
+      },
+      { "k": "l1", "t": [] },
+      {
+        "k": "l2",
+        "t": [
+          { "k": "l2t0", "c": "1.", "s": "20" },
+          {
+            "k": "l2t1",
+            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l3",
+        "t": [
+          { "k": "l3t0", "c": "2.", "s": "20" },
+          { "k": "l3t1", "c": " Before you change code, read ", "s": "21" },
+          { "k": "l3t2", "c": "`", "s": "22" },
+          {
+            "k": "l3t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l3t4", "c": "`", "s": "22" },
+          {
+            "k": "l3t5",
+            "c": ". It matches the installed version. Open ",
+            "s": "21"
+          },
+          { "k": "l3t6", "c": "`", "s": "22" },
+          {
+            "k": "l3t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l3t8", "c": "`", "s": "22" },
+          { "k": "l3t9", "c": " only if you need another topic.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l4",
+        "t": [
+          { "k": "l4t0", "c": "3.", "s": "20" },
+          { "k": "l4t1", "c": " In the app entry, like ", "s": "21" },
+          { "k": "l4t2", "c": "`", "s": "22" },
+          { "k": "l4t3", "c": "src/main.tsx", "s": "23" },
+          { "k": "l4t4", "c": "`", "s": "22" },
+          { "k": "l4t5", "c": ", wrap ", "s": "21" },
+          { "k": "l4t6", "c": "`", "s": "22" },
+          { "k": "l4t7", "c": "<App />", "s": "23" },
+          { "k": "l4t8", "c": "`", "s": "22" },
+          { "k": "l4t9", "c": " in ", "s": "21" },
+          { "k": "l4t10", "c": "`", "s": "22" },
+          { "k": "l4t11", "c": "ViteThemeProvider", "s": "23" },
+          { "k": "l4t12", "c": "`", "s": "22" },
+          { "k": "l4t13", "c": " from ", "s": "21" },
+          { "k": "l4t14", "c": "`", "s": "22" },
+          { "k": "l4t15", "c": "@space-man/react-theme-animation", "s": "23" },
+          { "k": "l4t16", "c": "`", "s": "22" },
+          { "k": "l4t17", "c": " with ", "s": "21" },
+          { "k": "l4t18", "c": "`", "s": "22" },
+          { "k": "l4t19", "c": "defaultTheme=\"system\"", "s": "23" },
+          { "k": "l4t20", "c": "`", "s": "22" },
+          { "k": "l4t21", "c": " and ", "s": "21" },
+          { "k": "l4t22", "c": "`", "s": "22" },
+          { "k": "l4t23", "c": "defaultColorTheme=\"default\"", "s": "23" },
+          { "k": "l4t24", "c": "`", "s": "22" },
+          {
+            "k": "l4t25",
+            "c": ". The provider works with any build tool.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "4.", "s": "20" },
+          {
+            "k": "l5t1",
+            "c": " To stop a flash of the wrong theme on load, add a ",
+            "s": "21"
+          },
+          { "k": "l5t2", "c": "`", "s": "22" },
+          { "k": "l5t3", "c": "scripts/html.mjs", "s": "23" },
+          { "k": "l5t4", "c": "`", "s": "22" },
+          { "k": "l5t5", "c": " that reads ", "s": "21" },
+          { "k": "l5t6", "c": "`", "s": "22" },
+          { "k": "l5t7", "c": "index.template.html", "s": "23" },
+          { "k": "l5t8", "c": "`", "s": "22" },
+          { "k": "l5t9", "c": ", replaces a ", "s": "21" },
+          { "k": "l5t10", "c": "`", "s": "22" },
+          { "k": "l5t11", "c": "<!-- theme-script -->", "s": "23" },
+          { "k": "l5t12", "c": "`", "s": "22" },
+          { "k": "l5t13", "c": " marker placed first in ", "s": "21" },
+          { "k": "l5t14", "c": "`", "s": "22" },
+          { "k": "l5t15", "c": "<head>", "s": "23" },
+          { "k": "l5t16", "c": "`", "s": "22" },
+          { "k": "l5t17", "c": " with ", "s": "21" },
+          { "k": "l5t18", "c": "`", "s": "22" },
+          {
+            "k": "l5t19",
+            "c": "<script>${getThemeScript()}</script>",
+            "s": "23"
+          },
+          { "k": "l5t20", "c": "`", "s": "22" },
+          { "k": "l5t21", "c": ", and writes ", "s": "21" },
+          { "k": "l5t22", "c": "`", "s": "22" },
+          { "k": "l5t23", "c": "index.html", "s": "23" },
+          { "k": "l5t24", "c": "`", "s": "22" },
+          { "k": "l5t25", "c": ". Import ", "s": "21" },
+          { "k": "l5t26", "c": "`", "s": "22" },
+          { "k": "l5t27", "c": "getThemeScript", "s": "23" },
+          { "k": "l5t28", "c": "`", "s": "22" },
+          { "k": "l5t29", "c": " from ", "s": "21" },
+          { "k": "l5t30", "c": "`", "s": "22" },
+          {
+            "k": "l5t31",
+            "c": "@space-man/react-theme-animation/core",
+            "s": "23"
+          },
+          { "k": "l5t32", "c": "`", "s": "22" },
+          {
+            "k": "l5t33",
+            "c": ". Run the script before the dev server and the build in ",
+            "s": "21"
+          },
+          { "k": "l5t34", "c": "`", "s": "22" },
+          { "k": "l5t35", "c": "package.json", "s": "23" },
+          { "k": "l5t36", "c": "`", "s": "22" },
+          { "k": "l5t37", "c": ", and add ", "s": "21" },
+          { "k": "l5t38", "c": "`", "s": "22" },
+          { "k": "l5t39", "c": "index.html", "s": "23" },
+          { "k": "l5t40", "c": "`", "s": "22" },
+          { "k": "l5t41", "c": " to ", "s": "21" },
+          { "k": "l5t42", "c": "`", "s": "22" },
+          { "k": "l5t43", "c": ".gitignore", "s": "23" },
+          { "k": "l5t44", "c": "`", "s": "22" },
+          { "k": "l5t45", "c": ". Also add ", "s": "21" },
+          { "k": "l5t46", "c": "`", "s": "22" },
+          {
+            "k": "l5t47",
+            "c": "\"@parcel/resolver-default\": { \"packageExports\": true }",
+            "s": "23"
+          },
+          { "k": "l5t48", "c": "`", "s": "22" },
+          { "k": "l5t49", "c": " to the root ", "s": "21" },
+          { "k": "l5t50", "c": "`", "s": "22" },
+          { "k": "l5t51", "c": "package.json", "s": "23" },
+          { "k": "l5t52", "c": "`", "s": "22" },
+          {
+            "k": "l5t53",
+            "c": " so Parcel resolves the package subpaths. The script applies the saved theme before React runs. If you change ",
+            "s": "21"
+          },
+          { "k": "l5t54", "c": "`", "s": "22" },
+          { "k": "l5t55", "c": "storageKey", "s": "23" },
+          { "k": "l5t56", "c": "`", "s": "22" },
+          { "k": "l5t57", "c": ", ", "s": "21" },
+          { "k": "l5t58", "c": "`", "s": "22" },
+          { "k": "l5t59", "c": "colorStorageKey", "s": "23" },
+          { "k": "l5t60", "c": "`", "s": "22" },
+          { "k": "l5t61", "c": " or ", "s": "21" },
+          { "k": "l5t62", "c": "`", "s": "22" },
+          { "k": "l5t63", "c": "colorThemes", "s": "23" },
+          { "k": "l5t64", "c": "`", "s": "22" },
+          {
+            "k": "l5t65",
+            "c": " on the provider, pass the same values to the script.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l6",
+        "t": [
+          { "k": "l6t0", "c": "5.", "s": "20" },
+          {
+            "k": "l6t1",
+            "c": " If the app uses Tailwind CSS v4, add ",
+            "s": "21"
+          },
+          { "k": "l6t2", "c": "`", "s": "22" },
+          {
+            "k": "l6t3",
+            "c": "@custom-variant dark (&:is(.dark *));",
+            "s": "23"
+          },
+          { "k": "l6t4", "c": "`", "s": "22" },
+          {
+            "k": "l6t5",
+            "c": " to the global stylesheet and define the dark values under ",
+            "s": "21"
+          },
+          { "k": "l6t6", "c": "`", "s": "22" },
+          { "k": "l6t7", "c": ".dark", "s": "23" },
+          { "k": "l6t8", "c": "`", "s": "22" },
+          {
+            "k": "l6t9",
+            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
+            "s": "21"
+          },
+          { "k": "l6t10", "c": "`", "s": "22" },
+          {
+            "k": "l6t11",
+            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
+            "s": "23"
+          },
+          { "k": "l6t12", "c": "`", "s": "22" },
+          { "k": "l6t13", "c": " after ", "s": "21" },
+          { "k": "l6t14", "c": "`", "s": "22" },
+          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
+          { "k": "l6t16", "c": "`", "s": "22" },
+          {
+            "k": "l6t17",
+            "c": ", with the path adjusted to the stylesheet’s folder.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l7",
+        "t": [
+          { "k": "l7t0", "c": "6.", "s": "20" },
+          {
+            "k": "l7t1",
+            "c": " Add a theme toggle component. Call ",
+            "s": "21"
+          },
+          { "k": "l7t2", "c": "`", "s": "22" },
+          { "k": "l7t3", "c": "useViteTheme()", "s": "23" },
+          { "k": "l7t4", "c": "`", "s": "22" },
+          { "k": "l7t5", "c": ", put its ", "s": "21" },
+          { "k": "l7t6", "c": "`", "s": "22" },
+          { "k": "l7t7", "c": "ref", "s": "23" },
+          { "k": "l7t8", "c": "`", "s": "22" },
+          {
+            "k": "l7t9",
+            "c": " on the button so the transition starts from it, and call ",
+            "s": "21"
+          },
+          { "k": "l7t10", "c": "`", "s": "22" },
+          { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
+          { "k": "l7t12", "c": "`", "s": "22" },
+          {
+            "k": "l7t13",
+            "c": " on click. You can use the prebuilt ",
+            "s": "21"
+          },
+          { "k": "l7t14", "c": "`", "s": "22" },
+          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
+          { "k": "l7t16", "c": "`", "s": "22" },
+          { "k": "l7t17", "c": " instead.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l8",
+        "t": [
+          { "k": "l8t0", "c": "7.", "s": "20" },
+          {
+            "k": "l8t1",
+            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read ",
+            "s": "21"
+          },
+          { "k": "l8t2", "c": "`", "s": "22" },
+          {
+            "k": "l8t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l8t4", "c": "`", "s": "22" },
+          { "k": "l8t5", "c": " and ", "s": "21" },
+          { "k": "l8t6", "c": "`", "s": "22" },
+          {
+            "k": "l8t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l8t8", "c": "`", "s": "22" },
+          { "k": "l8t9", "c": ".", "s": "21" }
+        ]
+      },
+      {
+        "k": "l9",
+        "t": [
+          { "k": "l9t0", "c": "8.", "s": "20" },
+          {
+            "k": "l9t1",
+            "c": " Run the project’s build and make sure it passes.",
+            "s": "21"
+          }
+        ]
+      },
+      { "k": "l10", "t": [] },
+      {
+        "k": "l11",
+        "t": [
+          {
+            "k": "l11t0",
+            "c": "When you’re done, ask me which transition effect and color themes I’d like.",
+            "s": "3"
+          }
+        ]
+      }
+    ],
+    "bun": [
+      {
+        "k": "l0",
+        "t": [
+          {
+            "k": "l0t0",
+            "c": "Set up @space-man/react-theme-animation in this React single-page app built with Bun.",
+            "s": "3"
+          }
+        ]
+      },
+      { "k": "l1", "t": [] },
+      {
+        "k": "l2",
+        "t": [
+          { "k": "l2t0", "c": "1.", "s": "20" },
+          {
+            "k": "l2t1",
+            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l3",
+        "t": [
+          { "k": "l3t0", "c": "2.", "s": "20" },
+          { "k": "l3t1", "c": " Before you change code, read ", "s": "21" },
+          { "k": "l3t2", "c": "`", "s": "22" },
+          {
+            "k": "l3t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l3t4", "c": "`", "s": "22" },
+          {
+            "k": "l3t5",
+            "c": ". It matches the installed version. Open ",
+            "s": "21"
+          },
+          { "k": "l3t6", "c": "`", "s": "22" },
+          {
+            "k": "l3t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l3t8", "c": "`", "s": "22" },
+          { "k": "l3t9", "c": " only if you need another topic.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l4",
+        "t": [
+          { "k": "l4t0", "c": "3.", "s": "20" },
+          { "k": "l4t1", "c": " In the app entry, like ", "s": "21" },
+          { "k": "l4t2", "c": "`", "s": "22" },
+          { "k": "l4t3", "c": "src/main.tsx", "s": "23" },
+          { "k": "l4t4", "c": "`", "s": "22" },
+          { "k": "l4t5", "c": ", wrap ", "s": "21" },
+          { "k": "l4t6", "c": "`", "s": "22" },
+          { "k": "l4t7", "c": "<App />", "s": "23" },
+          { "k": "l4t8", "c": "`", "s": "22" },
+          { "k": "l4t9", "c": " in ", "s": "21" },
+          { "k": "l4t10", "c": "`", "s": "22" },
+          { "k": "l4t11", "c": "ViteThemeProvider", "s": "23" },
+          { "k": "l4t12", "c": "`", "s": "22" },
+          { "k": "l4t13", "c": " from ", "s": "21" },
+          { "k": "l4t14", "c": "`", "s": "22" },
+          { "k": "l4t15", "c": "@space-man/react-theme-animation", "s": "23" },
+          { "k": "l4t16", "c": "`", "s": "22" },
+          { "k": "l4t17", "c": " with ", "s": "21" },
+          { "k": "l4t18", "c": "`", "s": "22" },
+          { "k": "l4t19", "c": "defaultTheme=\"system\"", "s": "23" },
+          { "k": "l4t20", "c": "`", "s": "22" },
+          { "k": "l4t21", "c": " and ", "s": "21" },
+          { "k": "l4t22", "c": "`", "s": "22" },
+          { "k": "l4t23", "c": "defaultColorTheme=\"default\"", "s": "23" },
+          { "k": "l4t24", "c": "`", "s": "22" },
+          {
+            "k": "l4t25",
+            "c": ". The provider works with any build tool.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "4.", "s": "20" },
+          {
+            "k": "l5t1",
+            "c": " To stop a flash of the wrong theme on load, add a ",
+            "s": "21"
+          },
+          { "k": "l5t2", "c": "`", "s": "22" },
+          { "k": "l5t3", "c": "scripts/html.mjs", "s": "23" },
+          { "k": "l5t4", "c": "`", "s": "22" },
+          { "k": "l5t5", "c": " that reads ", "s": "21" },
+          { "k": "l5t6", "c": "`", "s": "22" },
+          { "k": "l5t7", "c": "index.template.html", "s": "23" },
+          { "k": "l5t8", "c": "`", "s": "22" },
+          { "k": "l5t9", "c": ", replaces a ", "s": "21" },
+          { "k": "l5t10", "c": "`", "s": "22" },
+          { "k": "l5t11", "c": "<!-- theme-script -->", "s": "23" },
+          { "k": "l5t12", "c": "`", "s": "22" },
+          { "k": "l5t13", "c": " marker placed first in ", "s": "21" },
+          { "k": "l5t14", "c": "`", "s": "22" },
+          { "k": "l5t15", "c": "<head>", "s": "23" },
+          { "k": "l5t16", "c": "`", "s": "22" },
+          { "k": "l5t17", "c": " with ", "s": "21" },
+          { "k": "l5t18", "c": "`", "s": "22" },
+          {
+            "k": "l5t19",
+            "c": "<script>${getThemeScript()}</script>",
+            "s": "23"
+          },
+          { "k": "l5t20", "c": "`", "s": "22" },
+          { "k": "l5t21", "c": ", and writes ", "s": "21" },
+          { "k": "l5t22", "c": "`", "s": "22" },
+          { "k": "l5t23", "c": "index.html", "s": "23" },
+          { "k": "l5t24", "c": "`", "s": "22" },
+          { "k": "l5t25", "c": ". Import ", "s": "21" },
+          { "k": "l5t26", "c": "`", "s": "22" },
+          { "k": "l5t27", "c": "getThemeScript", "s": "23" },
+          { "k": "l5t28", "c": "`", "s": "22" },
+          { "k": "l5t29", "c": " from ", "s": "21" },
+          { "k": "l5t30", "c": "`", "s": "22" },
+          {
+            "k": "l5t31",
+            "c": "@space-man/react-theme-animation/core",
+            "s": "23"
+          },
+          { "k": "l5t32", "c": "`", "s": "22" },
+          {
+            "k": "l5t33",
+            "c": ". Run the script before the dev server and the build in ",
+            "s": "21"
+          },
+          { "k": "l5t34", "c": "`", "s": "22" },
+          { "k": "l5t35", "c": "package.json", "s": "23" },
+          { "k": "l5t36", "c": "`", "s": "22" },
+          { "k": "l5t37", "c": ", and add ", "s": "21" },
+          { "k": "l5t38", "c": "`", "s": "22" },
+          { "k": "l5t39", "c": "index.html", "s": "23" },
+          { "k": "l5t40", "c": "`", "s": "22" },
+          { "k": "l5t41", "c": " to ", "s": "21" },
+          { "k": "l5t42", "c": "`", "s": "22" },
+          { "k": "l5t43", "c": ".gitignore", "s": "23" },
+          { "k": "l5t44", "c": "`", "s": "22" },
+          {
+            "k": "l5t45",
+            "c": ". The script applies the saved theme before React runs. If you change ",
+            "s": "21"
+          },
+          { "k": "l5t46", "c": "`", "s": "22" },
+          { "k": "l5t47", "c": "storageKey", "s": "23" },
+          { "k": "l5t48", "c": "`", "s": "22" },
+          { "k": "l5t49", "c": ", ", "s": "21" },
+          { "k": "l5t50", "c": "`", "s": "22" },
+          { "k": "l5t51", "c": "colorStorageKey", "s": "23" },
+          { "k": "l5t52", "c": "`", "s": "22" },
+          { "k": "l5t53", "c": " or ", "s": "21" },
+          { "k": "l5t54", "c": "`", "s": "22" },
+          { "k": "l5t55", "c": "colorThemes", "s": "23" },
+          { "k": "l5t56", "c": "`", "s": "22" },
+          {
+            "k": "l5t57",
+            "c": " on the provider, pass the same values to the script.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l6",
+        "t": [
+          { "k": "l6t0", "c": "5.", "s": "20" },
+          {
+            "k": "l6t1",
+            "c": " If the app uses Tailwind CSS v4, add ",
+            "s": "21"
+          },
+          { "k": "l6t2", "c": "`", "s": "22" },
+          {
+            "k": "l6t3",
+            "c": "@custom-variant dark (&:is(.dark *));",
+            "s": "23"
+          },
+          { "k": "l6t4", "c": "`", "s": "22" },
+          {
+            "k": "l6t5",
+            "c": " to the global stylesheet and define the dark values under ",
+            "s": "21"
+          },
+          { "k": "l6t6", "c": "`", "s": "22" },
+          { "k": "l6t7", "c": ".dark", "s": "23" },
+          { "k": "l6t8", "c": "`", "s": "22" },
+          {
+            "k": "l6t9",
+            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
+            "s": "21"
+          },
+          { "k": "l6t10", "c": "`", "s": "22" },
+          {
+            "k": "l6t11",
+            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
+            "s": "23"
+          },
+          { "k": "l6t12", "c": "`", "s": "22" },
+          { "k": "l6t13", "c": " after ", "s": "21" },
+          { "k": "l6t14", "c": "`", "s": "22" },
+          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
+          { "k": "l6t16", "c": "`", "s": "22" },
+          {
+            "k": "l6t17",
+            "c": ", with the path adjusted to the stylesheet’s folder.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l7",
+        "t": [
+          { "k": "l7t0", "c": "6.", "s": "20" },
+          {
+            "k": "l7t1",
+            "c": " Add a theme toggle component. Call ",
+            "s": "21"
+          },
+          { "k": "l7t2", "c": "`", "s": "22" },
+          { "k": "l7t3", "c": "useViteTheme()", "s": "23" },
+          { "k": "l7t4", "c": "`", "s": "22" },
+          { "k": "l7t5", "c": ", put its ", "s": "21" },
+          { "k": "l7t6", "c": "`", "s": "22" },
+          { "k": "l7t7", "c": "ref", "s": "23" },
+          { "k": "l7t8", "c": "`", "s": "22" },
+          {
+            "k": "l7t9",
+            "c": " on the button so the transition starts from it, and call ",
+            "s": "21"
+          },
+          { "k": "l7t10", "c": "`", "s": "22" },
+          { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
+          { "k": "l7t12", "c": "`", "s": "22" },
+          {
+            "k": "l7t13",
+            "c": " on click. You can use the prebuilt ",
+            "s": "21"
+          },
+          { "k": "l7t14", "c": "`", "s": "22" },
+          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
+          { "k": "l7t16", "c": "`", "s": "22" },
+          { "k": "l7t17", "c": " instead.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l8",
+        "t": [
+          { "k": "l8t0", "c": "7.", "s": "20" },
+          {
+            "k": "l8t1",
+            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read ",
+            "s": "21"
+          },
+          { "k": "l8t2", "c": "`", "s": "22" },
+          {
+            "k": "l8t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l8t4", "c": "`", "s": "22" },
+          { "k": "l8t5", "c": " and ", "s": "21" },
+          { "k": "l8t6", "c": "`", "s": "22" },
+          {
+            "k": "l8t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l8t8", "c": "`", "s": "22" },
+          { "k": "l8t9", "c": ".", "s": "21" }
+        ]
+      },
+      {
+        "k": "l9",
+        "t": [
+          { "k": "l9t0", "c": "8.", "s": "20" },
+          {
+            "k": "l9t1",
+            "c": " Run the project’s build and make sure it passes.",
+            "s": "21"
+          }
+        ]
+      },
+      { "k": "l10", "t": [] },
+      {
+        "k": "l11",
+        "t": [
+          {
+            "k": "l11t0",
+            "c": "When you’re done, ask me which transition effect and color themes I’d like.",
+            "s": "3"
+          }
+        ]
+      }
+    ],
+    "ionify": [
+      {
+        "k": "l0",
+        "t": [
+          {
+            "k": "l0t0",
+            "c": "Set up @space-man/react-theme-animation in this React single-page app built with Ionify.",
+            "s": "3"
+          }
+        ]
+      },
+      { "k": "l1", "t": [] },
+      {
+        "k": "l2",
+        "t": [
+          { "k": "l2t0", "c": "1.", "s": "20" },
+          {
+            "k": "l2t1",
+            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l3",
+        "t": [
+          { "k": "l3t0", "c": "2.", "s": "20" },
+          { "k": "l3t1", "c": " Before you change code, read ", "s": "21" },
+          { "k": "l3t2", "c": "`", "s": "22" },
+          {
+            "k": "l3t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l3t4", "c": "`", "s": "22" },
+          {
+            "k": "l3t5",
+            "c": ". It matches the installed version. Open ",
+            "s": "21"
+          },
+          { "k": "l3t6", "c": "`", "s": "22" },
+          {
+            "k": "l3t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l3t8", "c": "`", "s": "22" },
+          { "k": "l3t9", "c": " only if you need another topic.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l4",
+        "t": [
+          { "k": "l4t0", "c": "3.", "s": "20" },
+          { "k": "l4t1", "c": " In the app entry, like ", "s": "21" },
+          { "k": "l4t2", "c": "`", "s": "22" },
+          { "k": "l4t3", "c": "src/main.tsx", "s": "23" },
+          { "k": "l4t4", "c": "`", "s": "22" },
+          { "k": "l4t5", "c": ", wrap ", "s": "21" },
+          { "k": "l4t6", "c": "`", "s": "22" },
+          { "k": "l4t7", "c": "<App />", "s": "23" },
+          { "k": "l4t8", "c": "`", "s": "22" },
+          { "k": "l4t9", "c": " in ", "s": "21" },
+          { "k": "l4t10", "c": "`", "s": "22" },
+          { "k": "l4t11", "c": "ViteThemeProvider", "s": "23" },
+          { "k": "l4t12", "c": "`", "s": "22" },
+          { "k": "l4t13", "c": " from ", "s": "21" },
+          { "k": "l4t14", "c": "`", "s": "22" },
+          { "k": "l4t15", "c": "@space-man/react-theme-animation", "s": "23" },
+          { "k": "l4t16", "c": "`", "s": "22" },
+          { "k": "l4t17", "c": " with ", "s": "21" },
+          { "k": "l4t18", "c": "`", "s": "22" },
+          { "k": "l4t19", "c": "defaultTheme=\"system\"", "s": "23" },
+          { "k": "l4t20", "c": "`", "s": "22" },
+          { "k": "l4t21", "c": " and ", "s": "21" },
+          { "k": "l4t22", "c": "`", "s": "22" },
+          { "k": "l4t23", "c": "defaultColorTheme=\"default\"", "s": "23" },
+          { "k": "l4t24", "c": "`", "s": "22" },
+          {
+            "k": "l4t25",
+            "c": ". The provider works with any build tool.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l5",
+        "t": [
+          { "k": "l5t0", "c": "4.", "s": "20" },
+          {
+            "k": "l5t1",
+            "c": " To stop a flash of the wrong theme on load, add a ",
+            "s": "21"
+          },
+          { "k": "l5t2", "c": "`", "s": "22" },
+          { "k": "l5t3", "c": "scripts/html.mjs", "s": "23" },
+          { "k": "l5t4", "c": "`", "s": "22" },
+          { "k": "l5t5", "c": " that reads ", "s": "21" },
+          { "k": "l5t6", "c": "`", "s": "22" },
+          { "k": "l5t7", "c": "index.template.html", "s": "23" },
+          { "k": "l5t8", "c": "`", "s": "22" },
+          { "k": "l5t9", "c": ", replaces a ", "s": "21" },
+          { "k": "l5t10", "c": "`", "s": "22" },
+          { "k": "l5t11", "c": "<!-- theme-script -->", "s": "23" },
+          { "k": "l5t12", "c": "`", "s": "22" },
+          { "k": "l5t13", "c": " marker placed first in ", "s": "21" },
+          { "k": "l5t14", "c": "`", "s": "22" },
+          { "k": "l5t15", "c": "<head>", "s": "23" },
+          { "k": "l5t16", "c": "`", "s": "22" },
+          { "k": "l5t17", "c": " with ", "s": "21" },
+          { "k": "l5t18", "c": "`", "s": "22" },
+          {
+            "k": "l5t19",
+            "c": "<script>${getThemeScript()}</script>",
+            "s": "23"
+          },
+          { "k": "l5t20", "c": "`", "s": "22" },
+          { "k": "l5t21", "c": ", and writes ", "s": "21" },
+          { "k": "l5t22", "c": "`", "s": "22" },
+          { "k": "l5t23", "c": "index.html", "s": "23" },
+          { "k": "l5t24", "c": "`", "s": "22" },
+          { "k": "l5t25", "c": ". Import ", "s": "21" },
+          { "k": "l5t26", "c": "`", "s": "22" },
+          { "k": "l5t27", "c": "getThemeScript", "s": "23" },
+          { "k": "l5t28", "c": "`", "s": "22" },
+          { "k": "l5t29", "c": " from ", "s": "21" },
+          { "k": "l5t30", "c": "`", "s": "22" },
+          {
+            "k": "l5t31",
+            "c": "@space-man/react-theme-animation/core",
+            "s": "23"
+          },
+          { "k": "l5t32", "c": "`", "s": "22" },
+          {
+            "k": "l5t33",
+            "c": ". Run the script before the dev server and the build in ",
+            "s": "21"
+          },
+          { "k": "l5t34", "c": "`", "s": "22" },
+          { "k": "l5t35", "c": "package.json", "s": "23" },
+          { "k": "l5t36", "c": "`", "s": "22" },
+          { "k": "l5t37", "c": ", and add ", "s": "21" },
+          { "k": "l5t38", "c": "`", "s": "22" },
+          { "k": "l5t39", "c": "index.html", "s": "23" },
+          { "k": "l5t40", "c": "`", "s": "22" },
+          { "k": "l5t41", "c": " to ", "s": "21" },
+          { "k": "l5t42", "c": "`", "s": "22" },
+          { "k": "l5t43", "c": ".gitignore", "s": "23" },
+          { "k": "l5t44", "c": "`", "s": "22" },
+          {
+            "k": "l5t45",
+            "c": ". The script applies the saved theme before React runs. If you change ",
+            "s": "21"
+          },
+          { "k": "l5t46", "c": "`", "s": "22" },
+          { "k": "l5t47", "c": "storageKey", "s": "23" },
+          { "k": "l5t48", "c": "`", "s": "22" },
+          { "k": "l5t49", "c": ", ", "s": "21" },
+          { "k": "l5t50", "c": "`", "s": "22" },
+          { "k": "l5t51", "c": "colorStorageKey", "s": "23" },
+          { "k": "l5t52", "c": "`", "s": "22" },
+          { "k": "l5t53", "c": " or ", "s": "21" },
+          { "k": "l5t54", "c": "`", "s": "22" },
+          { "k": "l5t55", "c": "colorThemes", "s": "23" },
+          { "k": "l5t56", "c": "`", "s": "22" },
+          {
+            "k": "l5t57",
+            "c": " on the provider, pass the same values to the script.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l6",
+        "t": [
+          { "k": "l6t0", "c": "5.", "s": "20" },
+          {
+            "k": "l6t1",
+            "c": " If the app uses Tailwind CSS v4, add ",
+            "s": "21"
+          },
+          { "k": "l6t2", "c": "`", "s": "22" },
+          {
+            "k": "l6t3",
+            "c": "@custom-variant dark (&:is(.dark *));",
+            "s": "23"
+          },
+          { "k": "l6t4", "c": "`", "s": "22" },
+          {
+            "k": "l6t5",
+            "c": " to the global stylesheet and define the dark values under ",
+            "s": "21"
+          },
+          { "k": "l6t6", "c": "`", "s": "22" },
+          { "k": "l6t7", "c": ".dark", "s": "23" },
+          { "k": "l6t8", "c": "`", "s": "22" },
+          {
+            "k": "l6t9",
+            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
+            "s": "21"
+          },
+          { "k": "l6t10", "c": "`", "s": "22" },
+          {
+            "k": "l6t11",
+            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
+            "s": "23"
+          },
+          { "k": "l6t12", "c": "`", "s": "22" },
+          { "k": "l6t13", "c": " after ", "s": "21" },
+          { "k": "l6t14", "c": "`", "s": "22" },
+          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
+          { "k": "l6t16", "c": "`", "s": "22" },
+          {
+            "k": "l6t17",
+            "c": ", with the path adjusted to the stylesheet’s folder.",
+            "s": "21"
+          }
+        ]
+      },
+      {
+        "k": "l7",
+        "t": [
+          { "k": "l7t0", "c": "6.", "s": "20" },
+          {
+            "k": "l7t1",
+            "c": " Add a theme toggle component. Call ",
+            "s": "21"
+          },
+          { "k": "l7t2", "c": "`", "s": "22" },
+          { "k": "l7t3", "c": "useViteTheme()", "s": "23" },
+          { "k": "l7t4", "c": "`", "s": "22" },
+          { "k": "l7t5", "c": ", put its ", "s": "21" },
+          { "k": "l7t6", "c": "`", "s": "22" },
+          { "k": "l7t7", "c": "ref", "s": "23" },
+          { "k": "l7t8", "c": "`", "s": "22" },
+          {
+            "k": "l7t9",
+            "c": " on the button so the transition starts from it, and call ",
+            "s": "21"
+          },
+          { "k": "l7t10", "c": "`", "s": "22" },
+          { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
+          { "k": "l7t12", "c": "`", "s": "22" },
+          {
+            "k": "l7t13",
+            "c": " on click. You can use the prebuilt ",
+            "s": "21"
+          },
+          { "k": "l7t14", "c": "`", "s": "22" },
+          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
+          { "k": "l7t16", "c": "`", "s": "22" },
+          { "k": "l7t17", "c": " instead.", "s": "21" }
+        ]
+      },
+      {
+        "k": "l8",
+        "t": [
+          { "k": "l8t0", "c": "7.", "s": "20" },
+          {
+            "k": "l8t1",
+            "c": " Add a note to AGENTS.md, creating it if needed: before changing theming, read ",
+            "s": "21"
+          },
+          { "k": "l8t2", "c": "`", "s": "22" },
+          {
+            "k": "l8t3",
+            "c": "node_modules/@space-man/react-theme-animation/docs/llms.txt",
+            "s": "23"
+          },
+          { "k": "l8t4", "c": "`", "s": "22" },
+          { "k": "l8t5", "c": " and ", "s": "21" },
+          { "k": "l8t6", "c": "`", "s": "22" },
+          {
+            "k": "l8t7",
+            "c": "node_modules/@space-man/react-theme-animation/docs/spa-build-tools.md",
+            "s": "23"
+          },
+          { "k": "l8t8", "c": "`", "s": "22" },
+          { "k": "l8t9", "c": ".", "s": "21" }
+        ]
+      },
+      {
+        "k": "l9",
+        "t": [
+          { "k": "l9t0", "c": "8.", "s": "20" },
+          {
+            "k": "l9t1",
+            "c": " Run the project’s build and make sure it passes.",
+            "s": "21"
+          }
+        ]
+      },
+      { "k": "l10", "t": [] },
+      {
+        "k": "l11",
+        "t": [
+          {
+            "k": "l11t0",
             "c": "When you’re done, ask me which transition effect and color themes I’d like.",
             "s": "3"
           }
