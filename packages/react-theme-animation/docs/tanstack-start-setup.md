@@ -397,4 +397,5 @@ Make sure your CSS defines `.system` behavior under `@media (prefers-color-schem
 
 - [Next.js / SSR Setup](./nextjs-setup.md)
 - [Vite Setup](./vite-setup.md)
+- [SPA Build Tools Setup](./spa-build-tools.md)
 - [Package README](../README.md)
