@@ -43,9 +43,24 @@ try {
   const archive = packed[0]
   assert.ok(
     archive.files.every((file) =>
-      /^(dist\/|README\.md$|LICENSE$|package\.json$)/u.test(file.path),
+      /^(dist\/|docs\/[a-z-]+\.(?:md|txt)$|README\.md$|LICENSE$|package\.json$)/u.test(
+        file.path,
+      ),
     ),
   )
+
+  for (const doc of [
+    'docs/llms.txt',
+    'docs/nextjs-setup.md',
+    'docs/tanstack-start-setup.md',
+    'docs/vite-setup.md',
+    'docs/spa-build-tools.md',
+    'docs/theme-transitions.md',
+  ])
+    assert.ok(
+      archive.files.some((file) => file.path === doc),
+      doc,
+    )
   assert.ok(
     archive.files.every((file) => !/\.(?:cjs|cts|map)$/u.test(file.path)),
   )
