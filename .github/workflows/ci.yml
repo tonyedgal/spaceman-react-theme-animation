@@ -40,11 +40,11 @@ jobs:
       - name: Format Check
         run: pnpm run format:check
 
-      - name: Lint
-        run: pnpm lint
-
       - name: Build
         run: pnpm run build
+
+      - name: Lint
+        run: pnpm lint
 
       - name: Type Check
         run: pnpm typecheck
