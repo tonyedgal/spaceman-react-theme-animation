@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  pull_request:
+    branches:
+      - main
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 10.18.3
+
+      - name: Setup Node.js 24.x
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: 'pnpm'
+
+      - name: Install Dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Format Check
+        run: pnpm run format:check
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Build
+        run: pnpm run build
+
+      - name: Type Check
+        run: pnpm typecheck
+
+      - name: Package Checks
+        run: |
+          pnpm --filter @space-man/react-theme-animation test
+          pnpm --filter @space-man/react-theme-animation test:unit
+          pnpm --filter @space-man/react-theme-animation test:types
+          pnpm --filter @space-man/react-theme-animation exec node scripts/check-packed-package.mjs
+
+      - name: Production Dependency Audit
+        run: pnpm audit --prod
