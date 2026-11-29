@@ -1,150 +1,104 @@
 # Contributing
 
-Thanks for your interest in contributing to `@space-man/react-theme-animation`.
+This guide tells you how to set up the repository, check a change and open a pull request.
 
-Please review this guide before opening a pull request.
+## Requirements
 
-## About this repository
+- Node.js 22 or newer.
+- pnpm. Use the version in the root `packageManager` field.
 
-This repository is a monorepo.
+## Repository
 
-- We use [pnpm](https://pnpm.io) workspaces.
-- We use [Turborepo](https://turbo.build/repo) for task orchestration.
-- We use [Changesets](https://github.com/changesets/changesets) for releases.
+The repository is a pnpm workspace. Turborepo runs the tasks. Changesets manages releases.
 
-## Repository structure
+| Path                                  | Contents                                    |
+| ------------------------------------- | ------------------------------------------- |
+| `packages/react-theme-animation`      | The published package                       |
+| `packages/react-theme-animation/docs` | The setup guides. They ship in the package. |
+| `apps/web`                            | The rta.spaceman.sh website                 |
 
-```text
-apps/
-  web/
-packages/
-  react-theme-animation/
-```
+The example apps live in a separate repository, [spaceman-rta-framework-guides](https://github.com/tonyedgal/spaceman-rta-framework-guides). Add or change an example app there.
 
-| Path                                  | Description                                       |
-| ------------------------------------- | ------------------------------------------------- |
-| `packages/react-theme-animation`      | Published package source                          |
-| `packages/react-theme-animation/docs` | Framework setup guides                            |
-| `apps/web`                            | The rta.spaceman.sh website (TanStack Start)      |
+## Set up
 
-The framework example apps live in the
-[spaceman-rta-framework-guides](https://github.com/tonyedgal/spaceman-rta-framework-guides)
-repository.
+1. Clone the repository.
 
-## Getting set up
+   ```bash
+   git clone https://github.com/tonyedgal/spaceman-react-theme-animation.git
+   cd spaceman-react-theme-animation
+   ```
 
-### Clone the repository
+2. Install the dependencies.
 
-```bash
-git clone https://github.com/tonyedgal/spaceman-react-theme-animation.git
-cd spaceman-react-theme-animation
-```
+   ```bash
+   pnpm install
+   ```
 
-### Install dependencies
+3. Build the package. The browser tests and the website import the built files.
 
-```bash
-pnpm install
-```
+   ```bash
+   pnpm --filter @space-man/react-theme-animation build
+   ```
 
-## Development
-
-### Run all workspace development tasks
+## Run
 
 ```bash
-pnpm dev
-```
-
-### Run a specific workspace
-
-Examples:
-
-```bash
-pnpm --filter @space-man/react-theme-animation dev
 pnpm --filter web dev
 ```
 
-## Verification
+The website runs on port 3010. The browser test fixture runs on port 4187.
 
-Before opening a pull request, run the relevant checks for the code you changed.
+## Check a change
 
-### Whole workspace
-
-```bash
-pnpm build
-pnpm typecheck
-pnpm quality
-pnpm --filter @space-man/react-theme-animation test
-pnpm --filter @space-man/react-theme-animation test:unit
-pnpm --filter @space-man/react-theme-animation test:types
-pnpm --filter @space-man/react-theme-animation exec node scripts/check-packed-package.mjs
-pnpm --filter @space-man/react-theme-animation test:browser
-```
-
-### Common targeted checks
+Run the checks for the code you changed.
 
 ```bash
-pnpm --filter @space-man/react-theme-animation build
 pnpm --filter @space-man/react-theme-animation typecheck
+pnpm --filter @space-man/react-theme-animation test
+pnpm --filter @space-man/react-theme-animation test:browser
 pnpm --filter web build
+pnpm lint
+pnpm format:check
 ```
 
-## Documentation
-
-Repository docs are split like this:
-
-- root `README.md` is the repository docs hub
-- `packages/react-theme-animation/README.md` is the package README and release-facing documentation
-- `packages/react-theme-animation/docs/*.md` contains framework-specific setup guides
-
-When changing API behavior, update the package README and the relevant framework guide in the same change.
-
-## Releases
-
-Releases are managed with Changesets.
-
-If your change affects the published package, add a changeset:
+Run the packed package check when you change exports, dependencies or shipped files:
 
 ```bash
-pnpm changeset
+pnpm --filter @space-man/react-theme-animation exec node scripts/check-packed-package.mjs
 ```
 
-The release workflow builds from the workspace root and publishes only `@space-man/react-theme-animation`.
+## Docs
 
-## Pull requests
+Edit the guides in `packages/react-theme-animation/docs`. The website copies them at build time. Do not edit the copies in `apps/web/public/docs`.
 
-Please keep pull requests focused and include:
+When you change behavior, update the guide for that behavior in the same pull request. Write in the style of short sentences, active voice and one term for one idea.
 
-- a clear summary of what changed
-- any API or behavior changes called out explicitly
-- doc updates when public behavior changed
-- verification notes describing what you ran
+## Changesets
 
-## Commit messages
+Add a changeset when a change affects the published package.
 
-Using conventional-style commit messages is preferred.
+- Use a patch for every change, including new features: `pnpm changeset:patch`.
+- Use a minor only for a breaking change: `pnpm changeset:feature`. Add a step to `MIGRATION.md`.
+- Do not publish a major version. Version 3 is the last major.
 
-Examples:
+## Commits
+
+Use [Conventional Commits](https://www.conventionalcommits.org). Examples:
 
 - `feat(next): add root ThemeProvider alias`
 - `fix(tanstack): sync server color theme updates`
-- `docs(readme): rewrite package documentation`
+- `docs: rewrite the package README`
 
-## Oxc quality tools
+## Pull requests
 
-The root Oxlint and Oxfmt tasks follow the [official Turborepo guide](https://turborepo.dev/docs/guides/tools/oxc). Run `pnpm quality` for lint and formatting checks, `pnpm lint:fix` for lint fixes, and `pnpm format:fix` to format. `pnpm format` and `pnpm format:check` check without writing. Repository VS Code settings select the Oxc formatter.
+Keep each pull request to one change. In the description, include:
 
-The configuration preserves the shared anti-slop and formatting rules and uses the published `antislop-plugin`. React and TypeScript rules run across the workspace. Next rules run in the Next app. The configuration uses the recommended rule options for component depth, prop forwarding, and read-only parameters. Browser objects and React refs keep their native types. Props and application data use read-only types. Raw inline bootstrap scripts have a narrow exception in the two script components, with inserted values encoded for safe HTML serialization.
+- what changed;
+- any change to the API or behavior;
+- the checks you ran.
 
-Build workspace dependencies before linting a fresh checkout. Run `pnpm typecheck` for all workspace packages. The library also provides `test`, `test:unit`, `test:types`, and `test:browser` for imports, runtime validation, test fixture types, and browser transitions.
+## Dependencies
 
-The TanStack builds format the generated route trees after generation. This keeps generated imports consistent with the shared Oxfmt rules.
-
-## Release artifacts
-
-The package ships ESM only with shared, minified JavaScript and TypeScript declarations. Build before running the import, type, and browser checks. The fixtures use compiled public entries. Review [the releasing guide](RELEASING.md) before changing versions or publishing.
-
-## Dependency compatibility
-
-Use React and React DOM >=18, Motion >=12, and Radix Select >=2. Development uses React 19.3 and Motion 14. TypeScript stays on 5.9.3: tsup 8.5.1 fails to build declarations with TypeScript 6 and 7. Do not hide compiler failures with deprecation flags. Replace or update the declaration builder before raising the compiler version.
-
-Vite 8 resolves TypeScript paths directly with `resolve.tsconfigPaths`; the old path plugin is no longer needed. TanStack server functions use `.validator()`.
+- The package needs React and React DOM 18 or newer.
+- TypeScript stays on 5.9.
+- The repository uses a release-age policy for new packages. Do not turn it off.
