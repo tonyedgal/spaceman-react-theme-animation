@@ -22,7 +22,7 @@ export function GitHubStars(): React.JSX.Element {
       className='press btn btn-secondary px-2.5 max-md:h-11'
     >
       <GitHubIcon />
-      <span className='text-ink-11 min-w-7 text-center tabular-nums'>
+      <span className='text-ink-11 tabular-nums'>
         {data === undefined ? text.empty : formatCount(data)}
       </span>
     </a>
