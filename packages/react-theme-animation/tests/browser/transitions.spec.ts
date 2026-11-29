@@ -717,7 +717,9 @@ for (const animation of [
     )
     test.skip(
       isMobile &&
-        (animation === 'blur-circle' || animation === 'polygon-gradient'),
+        (animation === 'triangle' ||
+          animation === 'blur-circle' ||
+          animation === 'polygon-gradient'),
       'Mobile emulation resizes the layout viewport under root zoom',
     )
 
