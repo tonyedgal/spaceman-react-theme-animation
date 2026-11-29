@@ -80,7 +80,7 @@ entry points from `dist`.
     `useTanStackTheme`.
   - `SpacemanThemeProvider` / `useSpacemanTheme` is the general provider.
 - Check a prop against the published type declarations before documenting it.
-  Only the Next.js provider accepts `nonce` and `disableTransitionOnChange`.
+  Every provider accepts `nonce` and `disableTransitionOnChange` (3.1.0).
 - Changing exports needs a Changeset and a packed package check.
 
 ## Theme and animation contracts
