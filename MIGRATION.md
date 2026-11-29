@@ -1,5 +1,14 @@
 # Migration
 
+## 3.2: No UI components
+
+The package no longer ships `ThemeSwitcher` or `ThemeSelector`, and it no longer needs `motion` or `@radix-ui/react-select`.
+
+1. Remove the `ThemeSwitcher` and `ThemeSelector` imports.
+2. Build a control with the provider hook, or pick one at [ui-theme.dev](https://www.ui-theme.dev/docs/components). Keep this package as the theme library.
+3. Remove the Tailwind `@source` line for this package.
+4. Remove `motion` and `@radix-ui/react-select` if nothing else in the app uses them.
+
 ## Planned v3: ESM only
 
 The next release removes CommonJS exports. Use static `import` in ESM code.

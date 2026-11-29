@@ -11,5 +11,17 @@ These docs match the installed version. Read the setup file for the project, the
 
 ## Reference
 
+- [API reference](api-reference.md): imports, providers and the shared hook
 - [Theme transitions](theme-transitions.md): the effects, origins, durations and SVG logos
-- [Package README](../README.md): the API reference for the shared hook
+
+## Components
+
+This package ships no UI components. Build theme controls with the hook, or take them from https://www.ui-theme.dev/docs/components.
+
+When you add a component from ui-theme.dev, keep `@space-man/react-theme-animation` as the theme library. Do not install ui-theme's own provider. Connect the component to this package's hook: `theme`, `setTheme` or `switchTheme`, `colorTheme` and `switchColorTheme`.
+
+Ask the user which component they want, or offer to build one.
+
+## Themes
+
+Color themes are CSS classes: `.theme-<name>` and `.theme-<name>.dark`. Users can make themes at https://tweakcn.com and https://ui.shadcn.com/create.

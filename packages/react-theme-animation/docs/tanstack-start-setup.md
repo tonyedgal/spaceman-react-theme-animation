@@ -1,6 +1,6 @@
 # TanStack Start Setup Guide
 
-Version 3 requires React and React DOM >=18, Motion >=12, and Radix Select >=2.
+Requires React and React DOM 18 or newer.
 
 Complete guide for using `@space-man/react-theme-animation` in TanStack Start apps with flash-aware theme support.
 
@@ -28,19 +28,6 @@ import {
   COLOR_STORAGE_KEY,
 } from '@space-man/react-theme-animation/tanstack'
 ```
-
-## Tailwind Setup For Prebuilt Components
-
-`ThemeSwitcher`, `ThemeSelector`, and the bundled select primitives use Tailwind utility classes. The package does not ship a compiled stylesheet for those components, so Tailwind needs to scan the installed package when you use them.
-
-For Tailwind v4, add an `@source` directive next to your Tailwind import:
-
-```css
-@import 'tailwindcss';
-@source '../node_modules/@space-man/react-theme-animation/dist';
-```
-
-Adjust the relative path to match your app structure.
 
 ## Choose Your Approach
 

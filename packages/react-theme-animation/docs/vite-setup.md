@@ -1,6 +1,6 @@
 # Vite React SPA Setup Guide
 
-Version 3 requires React and React DOM >=18, Motion >=12, and Radix Select >=2.
+Requires React and React DOM 18 or newer.
 
 Complete guide for using `@space-man/react-theme-animation` in Vite-based React single-page applications.
 
