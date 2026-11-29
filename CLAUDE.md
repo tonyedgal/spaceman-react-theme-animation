@@ -13,8 +13,8 @@ rta.spaceman.sh.
 - pnpm workspaces and Turborepo. Use the pnpm version in the root
   `packageManager` field.
 - Library: TypeScript, React, the View Transitions API, tsup, and Playwright.
-  Peer dependencies are `react`, `react-dom`, `motion`, and
-  `@radix-ui/react-select`.
+  Peer dependencies are `react` and `react-dom`. The
+  package ships no UI components.
 - Website: TanStack Start, fully prerendered, Tailwind CSS v4, Motion, Radix
   Dialog, and Shiki at build time.
 - oxlint with the antislop plugin and the root `oxlint.config.ts`. oxfmt
@@ -25,7 +25,7 @@ rta.spaceman.sh.
 ```text
 packages/react-theme-animation/    # Published @space-man/react-theme-animation
   src/core/                        # Transitions, logo, types, and animation utilities
-  src/react/components/            # Providers, pre-hydration scripts, ThemeSwitcher, ThemeSelector
+  src/react/components/            # Providers and pre-hydration scripts
   src/react/hooks/                 # useThemeAnimation, storage, and transition helpers
   src/tanstack/                    # TanStack Start server helpers
   tests/browser/                   # Playwright fixture and specs

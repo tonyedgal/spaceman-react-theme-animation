@@ -1,6 +1,6 @@
 # SPA Build Tools Setup Guide
 
-Version 3 requires React and React DOM >=18, Motion >=12, and Radix Select >=2.
+Requires React and React DOM 18 or newer.
 
 Set up `@space-man/react-theme-animation` in a React single-page app built with Farm, Rsbuild, Rspack, webpack, esbuild, Parcel, Bun or Ionify. For Vite, read [Vite setup](./vite-setup.md).
 
@@ -9,7 +9,7 @@ Every build tool uses the same provider and the same no-flash script. Only the w
 ## Installation
 
 ```bash
-npm install @space-man/react-theme-animation motion @radix-ui/react-select
+npm install @space-man/react-theme-animation
 ```
 
 ## Provider
