@@ -53,7 +53,7 @@ export function PromptPanel({
           data-code=''
           tabIndex={0}
           aria-label='Prompt'
-          className='rounded-container max-md:max-h-prompt min-h-0 flex-1 overflow-y-auto max-md:min-h-40 max-md:flex-none overscroll-contain p-4 font-mono text-xs leading-5 break-words whitespace-pre-wrap md:max-h-80'
+          className='rounded-container max-md:max-h-prompt min-h-0 flex-1 overflow-y-auto overscroll-contain p-4 font-mono text-xs leading-5 break-words whitespace-pre-wrap max-md:min-h-40 max-md:flex-none md:max-h-80'
         >
           {codeTokens.prompts[setup].map((line) => (
             <span key={line.k} className='block min-h-5'>
