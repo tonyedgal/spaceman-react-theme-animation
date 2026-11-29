@@ -717,9 +717,7 @@ for (const animation of [
     )
     test.skip(
       isMobile &&
-        (animation === 'triangle' ||
-          animation === 'blur-circle' ||
-          animation === 'polygon-gradient'),
+        (animation === 'blur-circle' || animation === 'polygon-gradient'),
       'Mobile emulation resizes the layout viewport under root zoom',
     )
 
@@ -736,6 +734,14 @@ for (const animation of [
         document.body.append(target)
       }, zoom)
       await page.locator('#freeze').click()
+      // font-dependent layout can put fixture content under the reveal and hide its dark pixels.
+      await page.evaluate(() => {
+        for (const child of document.body.children) {
+          if (child.id !== 'zoom-target' && child instanceof HTMLElement) {
+            child.style.visibility = 'hidden'
+          }
+        }
+      })
       const box = required(await page.locator('#zoom-target').boundingBox())
       void page.evaluate(async () =>
         window.themeFixture.state.switchTheme('dark', {
