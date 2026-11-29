@@ -59,6 +59,7 @@ const docs = [
   ['docs/tanstack-start-setup.md', 'tanstack-start-setup.md'],
   ['docs/spa-build-tools.md', 'spa-build-tools.md'],
   ['docs/theme-transitions.md', 'theme-transitions.md'],
+  ['docs/api-reference.md', 'api-reference.md'],
 ] as const
 
 mkdirSync(join(publicDir, 'docs'), { recursive: true })
@@ -79,7 +80,7 @@ const llms = `# ${site.name}
 
 > ${site.description}
 
-Package: \`${site.packageName}\` (version ${version}, ESM only, React 18 or newer, peer dependencies \`motion\` and \`@radix-ui/react-select\`).
+Package: \`${site.packageName}\` (version ${version}, ESM only, React 18 or newer).
 
 Install with \`npm i ${site.packageName}\`, then pick the provider for your framework:
 
@@ -100,7 +101,11 @@ ${frameworks
   .join('\n')}
 - [Other SPA build tools setup](${site.url}/docs/spa-build-tools.md): Farm, Rsbuild, Rspack, webpack, esbuild, Parcel, Bun and Ionify
 - [Theme transitions](${site.url}/docs/theme-transitions.md): the seven effects, origins, durations and SVG logos
-- [Package README](${site.url}/docs/readme.md): API reference for the shared hook
+- [API reference](${site.url}/docs/api-reference.md): imports, providers and the shared hook
+
+## Components and themes
+
+The package ships no UI components. Pick theme controls at https://www.ui-theme.dev/docs/components and keep @space-man/react-theme-animation as the theme library, or build a control with the hook. Make color themes at https://tweakcn.com or https://ui.shadcn.com/create.
 
 ## Example apps
 

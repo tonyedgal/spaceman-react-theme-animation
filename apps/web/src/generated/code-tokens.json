@@ -381,7 +381,7 @@
           { "k": "l3t0", "c": "1.", "s": "20" },
           {
             "k": "l3t1",
-            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "c": " Install @space-man/react-theme-animation with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
             "s": "21"
           }
         ]
@@ -496,27 +496,7 @@
           { "k": "l6t6", "c": "`", "s": "22" },
           { "k": "l6t7", "c": ".dark", "s": "23" },
           { "k": "l6t8", "c": "`", "s": "22" },
-          {
-            "k": "l6t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l6t10", "c": "`", "s": "22" },
-          {
-            "k": "l6t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
-            "s": "23"
-          },
-          { "k": "l6t12", "c": "`", "s": "22" },
-          { "k": "l6t13", "c": " after ", "s": "21" },
-          { "k": "l6t14", "c": "`", "s": "22" },
-          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
-          { "k": "l6t16", "c": "`", "s": "22" },
-          {
-            "k": "l6t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
-            "s": "21"
-          }
+          { "k": "l6t9", "c": ".", "s": "21" }
         ]
       },
       {
@@ -543,15 +523,7 @@
           { "k": "l7t10", "c": "`", "s": "22" },
           { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
           { "k": "l7t12", "c": "`", "s": "22" },
-          {
-            "k": "l7t13",
-            "c": " on click. You can use the prebuilt ",
-            "s": "21"
-          },
-          { "k": "l7t14", "c": "`", "s": "22" },
-          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l7t16", "c": "`", "s": "22" },
-          { "k": "l7t17", "c": " instead.", "s": "21" }
+          { "k": "l7t13", "c": " on click.", "s": "21" }
         ]
       },
       {
@@ -632,7 +604,7 @@
           { "k": "l3t0", "c": "1.", "s": "20" },
           {
             "k": "l3t1",
-            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "c": " Install @space-man/react-theme-animation with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
             "s": "21"
           }
         ]
@@ -747,27 +719,7 @@
           { "k": "l6t6", "c": "`", "s": "22" },
           { "k": "l6t7", "c": ".dark", "s": "23" },
           { "k": "l6t8", "c": "`", "s": "22" },
-          {
-            "k": "l6t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l6t10", "c": "`", "s": "22" },
-          {
-            "k": "l6t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
-            "s": "23"
-          },
-          { "k": "l6t12", "c": "`", "s": "22" },
-          { "k": "l6t13", "c": " after ", "s": "21" },
-          { "k": "l6t14", "c": "`", "s": "22" },
-          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
-          { "k": "l6t16", "c": "`", "s": "22" },
-          {
-            "k": "l6t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
-            "s": "21"
-          }
+          { "k": "l6t9", "c": ".", "s": "21" }
         ]
       },
       {
@@ -798,15 +750,7 @@
           { "k": "l7t14", "c": "`", "s": "22" },
           { "k": "l7t15", "c": "toggleTheme()", "s": "23" },
           { "k": "l7t16", "c": "`", "s": "22" },
-          {
-            "k": "l7t17",
-            "c": " on click. You can use the prebuilt ",
-            "s": "21"
-          },
-          { "k": "l7t18", "c": "`", "s": "22" },
-          { "k": "l7t19", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l7t20", "c": "`", "s": "22" },
-          { "k": "l7t21", "c": " instead.", "s": "21" }
+          { "k": "l7t17", "c": " on click.", "s": "21" }
         ]
       },
       {
@@ -887,7 +831,7 @@
           { "k": "l3t0", "c": "1.", "s": "20" },
           {
             "k": "l3t1",
-            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "c": " Install @space-man/react-theme-animation with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
             "s": "21"
           }
         ]
@@ -1025,27 +969,7 @@
           { "k": "l7t6", "c": "`", "s": "22" },
           { "k": "l7t7", "c": ".dark", "s": "23" },
           { "k": "l7t8", "c": "`", "s": "22" },
-          {
-            "k": "l7t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l7t10", "c": "`", "s": "22" },
-          {
-            "k": "l7t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
-            "s": "23"
-          },
-          { "k": "l7t12", "c": "`", "s": "22" },
-          { "k": "l7t13", "c": " after ", "s": "21" },
-          { "k": "l7t14", "c": "`", "s": "22" },
-          { "k": "l7t15", "c": "@import 'tailwindcss';", "s": "23" },
-          { "k": "l7t16", "c": "`", "s": "22" },
-          {
-            "k": "l7t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
-            "s": "21"
-          }
+          { "k": "l7t9", "c": ".", "s": "21" }
         ]
       },
       {
@@ -1072,15 +996,7 @@
           { "k": "l8t10", "c": "`", "s": "22" },
           { "k": "l8t11", "c": "toggleTheme()", "s": "23" },
           { "k": "l8t12", "c": "`", "s": "22" },
-          {
-            "k": "l8t13",
-            "c": " on click. You can use the prebuilt ",
-            "s": "21"
-          },
-          { "k": "l8t14", "c": "`", "s": "22" },
-          { "k": "l8t15", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l8t16", "c": "`", "s": "22" },
-          { "k": "l8t17", "c": " instead.", "s": "21" }
+          { "k": "l8t13", "c": " on click.", "s": "21" }
         ]
       },
       {
@@ -1151,7 +1067,7 @@
           { "k": "l2t0", "c": "1.", "s": "20" },
           {
             "k": "l2t1",
-            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "c": " Install @space-man/react-theme-animation with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
             "s": "21"
           }
         ]
@@ -1293,27 +1209,7 @@
           { "k": "l6t6", "c": "`", "s": "22" },
           { "k": "l6t7", "c": ".dark", "s": "23" },
           { "k": "l6t8", "c": "`", "s": "22" },
-          {
-            "k": "l6t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l6t10", "c": "`", "s": "22" },
-          {
-            "k": "l6t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
-            "s": "23"
-          },
-          { "k": "l6t12", "c": "`", "s": "22" },
-          { "k": "l6t13", "c": " after ", "s": "21" },
-          { "k": "l6t14", "c": "`", "s": "22" },
-          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
-          { "k": "l6t16", "c": "`", "s": "22" },
-          {
-            "k": "l6t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
-            "s": "21"
-          }
+          { "k": "l6t9", "c": ".", "s": "21" }
         ]
       },
       {
@@ -1340,15 +1236,7 @@
           { "k": "l7t10", "c": "`", "s": "22" },
           { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
           { "k": "l7t12", "c": "`", "s": "22" },
-          {
-            "k": "l7t13",
-            "c": " on click. You can use the prebuilt ",
-            "s": "21"
-          },
-          { "k": "l7t14", "c": "`", "s": "22" },
-          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l7t16", "c": "`", "s": "22" },
-          { "k": "l7t17", "c": " instead.", "s": "21" }
+          { "k": "l7t13", "c": " on click.", "s": "21" }
         ]
       },
       {
@@ -1419,7 +1307,7 @@
           { "k": "l2t0", "c": "1.", "s": "20" },
           {
             "k": "l2t1",
-            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "c": " Install @space-man/react-theme-animation with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
             "s": "21"
           }
         ]
@@ -1569,27 +1457,7 @@
           { "k": "l6t6", "c": "`", "s": "22" },
           { "k": "l6t7", "c": ".dark", "s": "23" },
           { "k": "l6t8", "c": "`", "s": "22" },
-          {
-            "k": "l6t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l6t10", "c": "`", "s": "22" },
-          {
-            "k": "l6t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
-            "s": "23"
-          },
-          { "k": "l6t12", "c": "`", "s": "22" },
-          { "k": "l6t13", "c": " after ", "s": "21" },
-          { "k": "l6t14", "c": "`", "s": "22" },
-          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
-          { "k": "l6t16", "c": "`", "s": "22" },
-          {
-            "k": "l6t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
-            "s": "21"
-          }
+          { "k": "l6t9", "c": ".", "s": "21" }
         ]
       },
       {
@@ -1616,15 +1484,7 @@
           { "k": "l7t10", "c": "`", "s": "22" },
           { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
           { "k": "l7t12", "c": "`", "s": "22" },
-          {
-            "k": "l7t13",
-            "c": " on click. You can use the prebuilt ",
-            "s": "21"
-          },
-          { "k": "l7t14", "c": "`", "s": "22" },
-          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l7t16", "c": "`", "s": "22" },
-          { "k": "l7t17", "c": " instead.", "s": "21" }
+          { "k": "l7t13", "c": " on click.", "s": "21" }
         ]
       },
       {
@@ -1695,7 +1555,7 @@
           { "k": "l2t0", "c": "1.", "s": "20" },
           {
             "k": "l2t1",
-            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "c": " Install @space-man/react-theme-animation with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
             "s": "21"
           }
         ]
@@ -1853,27 +1713,7 @@
           { "k": "l6t6", "c": "`", "s": "22" },
           { "k": "l6t7", "c": ".dark", "s": "23" },
           { "k": "l6t8", "c": "`", "s": "22" },
-          {
-            "k": "l6t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l6t10", "c": "`", "s": "22" },
-          {
-            "k": "l6t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
-            "s": "23"
-          },
-          { "k": "l6t12", "c": "`", "s": "22" },
-          { "k": "l6t13", "c": " after ", "s": "21" },
-          { "k": "l6t14", "c": "`", "s": "22" },
-          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
-          { "k": "l6t16", "c": "`", "s": "22" },
-          {
-            "k": "l6t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
-            "s": "21"
-          }
+          { "k": "l6t9", "c": ".", "s": "21" }
         ]
       },
       {
@@ -1900,15 +1740,7 @@
           { "k": "l7t10", "c": "`", "s": "22" },
           { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
           { "k": "l7t12", "c": "`", "s": "22" },
-          {
-            "k": "l7t13",
-            "c": " on click. You can use the prebuilt ",
-            "s": "21"
-          },
-          { "k": "l7t14", "c": "`", "s": "22" },
-          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l7t16", "c": "`", "s": "22" },
-          { "k": "l7t17", "c": " instead.", "s": "21" }
+          { "k": "l7t13", "c": " on click.", "s": "21" }
         ]
       },
       {
@@ -1979,7 +1811,7 @@
           { "k": "l2t0", "c": "1.", "s": "20" },
           {
             "k": "l2t1",
-            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "c": " Install @space-man/react-theme-animation with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
             "s": "21"
           }
         ]
@@ -2137,27 +1969,7 @@
           { "k": "l6t6", "c": "`", "s": "22" },
           { "k": "l6t7", "c": ".dark", "s": "23" },
           { "k": "l6t8", "c": "`", "s": "22" },
-          {
-            "k": "l6t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l6t10", "c": "`", "s": "22" },
-          {
-            "k": "l6t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
-            "s": "23"
-          },
-          { "k": "l6t12", "c": "`", "s": "22" },
-          { "k": "l6t13", "c": " after ", "s": "21" },
-          { "k": "l6t14", "c": "`", "s": "22" },
-          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
-          { "k": "l6t16", "c": "`", "s": "22" },
-          {
-            "k": "l6t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
-            "s": "21"
-          }
+          { "k": "l6t9", "c": ".", "s": "21" }
         ]
       },
       {
@@ -2184,15 +1996,7 @@
           { "k": "l7t10", "c": "`", "s": "22" },
           { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
           { "k": "l7t12", "c": "`", "s": "22" },
-          {
-            "k": "l7t13",
-            "c": " on click. You can use the prebuilt ",
-            "s": "21"
-          },
-          { "k": "l7t14", "c": "`", "s": "22" },
-          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l7t16", "c": "`", "s": "22" },
-          { "k": "l7t17", "c": " instead.", "s": "21" }
+          { "k": "l7t13", "c": " on click.", "s": "21" }
         ]
       },
       {
@@ -2263,7 +2067,7 @@
           { "k": "l2t0", "c": "1.", "s": "20" },
           {
             "k": "l2t1",
-            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "c": " Install @space-man/react-theme-animation with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
             "s": "21"
           }
         ]
@@ -2421,27 +2225,7 @@
           { "k": "l6t6", "c": "`", "s": "22" },
           { "k": "l6t7", "c": ".dark", "s": "23" },
           { "k": "l6t8", "c": "`", "s": "22" },
-          {
-            "k": "l6t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l6t10", "c": "`", "s": "22" },
-          {
-            "k": "l6t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
-            "s": "23"
-          },
-          { "k": "l6t12", "c": "`", "s": "22" },
-          { "k": "l6t13", "c": " after ", "s": "21" },
-          { "k": "l6t14", "c": "`", "s": "22" },
-          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
-          { "k": "l6t16", "c": "`", "s": "22" },
-          {
-            "k": "l6t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
-            "s": "21"
-          }
+          { "k": "l6t9", "c": ".", "s": "21" }
         ]
       },
       {
@@ -2468,15 +2252,7 @@
           { "k": "l7t10", "c": "`", "s": "22" },
           { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
           { "k": "l7t12", "c": "`", "s": "22" },
-          {
-            "k": "l7t13",
-            "c": " on click. You can use the prebuilt ",
-            "s": "21"
-          },
-          { "k": "l7t14", "c": "`", "s": "22" },
-          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l7t16", "c": "`", "s": "22" },
-          { "k": "l7t17", "c": " instead.", "s": "21" }
+          { "k": "l7t13", "c": " on click.", "s": "21" }
         ]
       },
       {
@@ -2547,7 +2323,7 @@
           { "k": "l2t0", "c": "1.", "s": "20" },
           {
             "k": "l2t1",
-            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "c": " Install @space-man/react-theme-animation with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
             "s": "21"
           }
         ]
@@ -2737,27 +2513,7 @@
           { "k": "l6t6", "c": "`", "s": "22" },
           { "k": "l6t7", "c": ".dark", "s": "23" },
           { "k": "l6t8", "c": "`", "s": "22" },
-          {
-            "k": "l6t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l6t10", "c": "`", "s": "22" },
-          {
-            "k": "l6t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
-            "s": "23"
-          },
-          { "k": "l6t12", "c": "`", "s": "22" },
-          { "k": "l6t13", "c": " after ", "s": "21" },
-          { "k": "l6t14", "c": "`", "s": "22" },
-          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
-          { "k": "l6t16", "c": "`", "s": "22" },
-          {
-            "k": "l6t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
-            "s": "21"
-          }
+          { "k": "l6t9", "c": ".", "s": "21" }
         ]
       },
       {
@@ -2784,15 +2540,7 @@
           { "k": "l7t10", "c": "`", "s": "22" },
           { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
           { "k": "l7t12", "c": "`", "s": "22" },
-          {
-            "k": "l7t13",
-            "c": " on click. You can use the prebuilt ",
-            "s": "21"
-          },
-          { "k": "l7t14", "c": "`", "s": "22" },
-          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l7t16", "c": "`", "s": "22" },
-          { "k": "l7t17", "c": " instead.", "s": "21" }
+          { "k": "l7t13", "c": " on click.", "s": "21" }
         ]
       },
       {
@@ -2863,7 +2611,7 @@
           { "k": "l2t0", "c": "1.", "s": "20" },
           {
             "k": "l2t1",
-            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "c": " Install @space-man/react-theme-animation with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
             "s": "21"
           }
         ]
@@ -3041,27 +2789,7 @@
           { "k": "l6t6", "c": "`", "s": "22" },
           { "k": "l6t7", "c": ".dark", "s": "23" },
           { "k": "l6t8", "c": "`", "s": "22" },
-          {
-            "k": "l6t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l6t10", "c": "`", "s": "22" },
-          {
-            "k": "l6t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
-            "s": "23"
-          },
-          { "k": "l6t12", "c": "`", "s": "22" },
-          { "k": "l6t13", "c": " after ", "s": "21" },
-          { "k": "l6t14", "c": "`", "s": "22" },
-          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
-          { "k": "l6t16", "c": "`", "s": "22" },
-          {
-            "k": "l6t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
-            "s": "21"
-          }
+          { "k": "l6t9", "c": ".", "s": "21" }
         ]
       },
       {
@@ -3088,15 +2816,7 @@
           { "k": "l7t10", "c": "`", "s": "22" },
           { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
           { "k": "l7t12", "c": "`", "s": "22" },
-          {
-            "k": "l7t13",
-            "c": " on click. You can use the prebuilt ",
-            "s": "21"
-          },
-          { "k": "l7t14", "c": "`", "s": "22" },
-          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l7t16", "c": "`", "s": "22" },
-          { "k": "l7t17", "c": " instead.", "s": "21" }
+          { "k": "l7t13", "c": " on click.", "s": "21" }
         ]
       },
       {
@@ -3167,7 +2887,7 @@
           { "k": "l2t0", "c": "1.", "s": "20" },
           {
             "k": "l2t1",
-            "c": " Install @space-man/react-theme-animation, motion and @radix-ui/react-select with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
+            "c": " Install @space-man/react-theme-animation with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.",
             "s": "21"
           }
         ]
@@ -3345,27 +3065,7 @@
           { "k": "l6t6", "c": "`", "s": "22" },
           { "k": "l6t7", "c": ".dark", "s": "23" },
           { "k": "l6t8", "c": "`", "s": "22" },
-          {
-            "k": "l6t9",
-            "c": ". If it uses the prebuilt ThemeSwitcher or ThemeSelector, also add ",
-            "s": "21"
-          },
-          { "k": "l6t10", "c": "`", "s": "22" },
-          {
-            "k": "l6t11",
-            "c": "@source '../node_modules/@space-man/react-theme-animation/dist';",
-            "s": "23"
-          },
-          { "k": "l6t12", "c": "`", "s": "22" },
-          { "k": "l6t13", "c": " after ", "s": "21" },
-          { "k": "l6t14", "c": "`", "s": "22" },
-          { "k": "l6t15", "c": "@import 'tailwindcss';", "s": "23" },
-          { "k": "l6t16", "c": "`", "s": "22" },
-          {
-            "k": "l6t17",
-            "c": ", with the path adjusted to the stylesheet’s folder.",
-            "s": "21"
-          }
+          { "k": "l6t9", "c": ".", "s": "21" }
         ]
       },
       {
@@ -3392,15 +3092,7 @@
           { "k": "l7t10", "c": "`", "s": "22" },
           { "k": "l7t11", "c": "toggleTheme()", "s": "23" },
           { "k": "l7t12", "c": "`", "s": "22" },
-          {
-            "k": "l7t13",
-            "c": " on click. You can use the prebuilt ",
-            "s": "21"
-          },
-          { "k": "l7t14", "c": "`", "s": "22" },
-          { "k": "l7t15", "c": "<ThemeSwitcher />", "s": "23" },
-          { "k": "l7t16", "c": "`", "s": "22" },
-          { "k": "l7t17", "c": " instead.", "s": "21" }
+          { "k": "l7t13", "c": " on click.", "s": "21" }
         ]
       },
       {
