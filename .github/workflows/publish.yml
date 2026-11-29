@@ -11,6 +11,9 @@ jobs:
   release:
     name: Release
     runs-on: ubuntu-latest
+    container:
+      image: mcr.microsoft.com/playwright:v1.63.0-noble
+      options: --ipc=host --init
     permissions:
       contents: write
       pull-requests: write
@@ -21,6 +24,9 @@ jobs:
         with:
           # This makes Actions able to push to protected branches
           token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Trust the Workspace
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v6
@@ -58,9 +64,6 @@ jobs:
 
       - name: Production Dependency Audit
         run: pnpm audit --prod
-
-      - name: Install Browser Engines
-        run: pnpm --filter @space-man/react-theme-animation exec playwright install --with-deps chromium firefox webkit
 
       - name: Browser Checks
         run: pnpm --filter @space-man/react-theme-animation test:browser
