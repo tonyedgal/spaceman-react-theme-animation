@@ -6,6 +6,7 @@ export default defineConfig({
     '**/dist/**',
     '**/.next/**',
     '**/coverage/**',
+    '**/routeTree.gen.ts',
   ],
   jsPlugins: [
     { name: 'anti-slop', specifier: 'antislop-plugin' },
