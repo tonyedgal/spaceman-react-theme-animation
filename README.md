@@ -1,39 +1,38 @@
-# spaceman-react-theme-animation
+# Spaceman React Theme Animation
 
-Monorepo for `@space-man/react-theme-animation` and its example apps.
-
-## Documentation
-
-- [Package README](./packages/react-theme-animation/README.md) - installation, release notes, API overview, and package usage
-- [Next.js / SSR Setup Guide](./packages/react-theme-animation/docs/nextjs-setup.md) - Next.js App Router, Pages Router, SSR, and `NextThemeProvider` / `useNextTheme`
-- [TanStack Start Setup Guide](./packages/react-theme-animation/docs/tanstack-start-setup.md) - cookie-based SSR and pre-hydration script setups
-- [Vite React SPA Setup Guide](./packages/react-theme-animation/docs/vite-setup.md) - client-side setup and Vite provider usage
-- [Contributing Guide](./CONTRIBUTING.md) - monorepo structure, development workflow, and verification commands
-- [Security Policy](./SECURITY.md) - private vulnerability reporting guidance
-- [Support Guide](./SUPPORT.md) - issue reporting and support expectations
-- [Migration Guide](./MIGRATION.md) - root-import migration notes and compatibility paths
-- [Theme Transitions](./packages/react-theme-animation/docs/theme-transitions.md) - effects, origins, logos, and lifecycle
-- [Releasing Guide](./RELEASING.md) - release flow and local provenance verification
-
-## Package
-
-- [`packages/react-theme-animation`](./packages/react-theme-animation/) - published package source
-
-## Website
-
-- [`apps/web`](./apps/web/) - the [rta.spaceman.sh](https://rta.spaceman.sh) website, built with TanStack Start and deployed to Cloudflare
-
-## Framework Guides
-
-The framework guides live in [spaceman-rta-framework-guides](https://github.com/tonyedgal/spaceman-rta-framework-guides):
-
-- [Next.js guide](https://rta.spaceman.sh/guides/next/)
-- [Vite guide](https://rta.spaceman.sh/guides/vite/)
-- [TanStack Start guide](https://rta.spaceman.sh/guides/tanstack/)
-
-## Development
+Animated theme switching for React with the View Transitions API. This repository holds the `@space-man/react-theme-animation` package and its website.
 
 ```bash
-pnpm install
-pnpm build
+npm install @space-man/react-theme-animation
 ```
+
+[Read the docs](https://rta.spaceman.sh)
+
+## Components and themes
+
+The package ships no UI components. Pick a theme control at [ui-theme.dev](https://www.ui-theme.dev/docs/components), or ask your agent to build one with the hook.
+
+Make color themes with [tweakcn](https://tweakcn.com) or [shadcn/ui create](https://ui.shadcn.com/create).
+
+## Example apps
+
+The example apps live in [spaceman-rta-framework-guides](https://github.com/tonyedgal/spaceman-rta-framework-guides). Each app is a working setup for one framework or build tool.
+
+## Repository
+
+| Path                             | Contents                                               |
+| -------------------------------- | ------------------------------------------------------ |
+| `packages/react-theme-animation` | The published package and its docs                     |
+| `apps/web`                       | The [rta.spaceman.sh](https://rta.spaceman.sh) website |
+
+## More
+
+- [Contributing](./CONTRIBUTING.md)
+- [Migration](./MIGRATION.md)
+- [Security](./SECURITY.md)
+- [Support](./SUPPORT.md)
+- [Releasing](./RELEASING.md)
+
+## License
+
+MIT
