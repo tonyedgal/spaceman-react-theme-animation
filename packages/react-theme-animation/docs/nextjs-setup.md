@@ -372,6 +372,7 @@ import {
 
 - [TanStack Start Setup](./tanstack-start-setup.md)
 - [Vite Setup](./vite-setup.md)
+- [SPA Build Tools Setup](./spa-build-tools.md)
 - [Package README](../README.md)
 
 See [Theme transitions](theme-transitions.md) for the shared animation settings and per-call options.

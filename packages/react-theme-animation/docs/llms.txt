@@ -1,0 +1,15 @@
+# @space-man/react-theme-animation docs
+
+These docs match the installed version. Read the setup file for the project, then only the files the task needs.
+
+## Setup
+
+- [Next.js App Router](nextjs-setup.md): NextThemeProvider, useNextTheme and the built-in no-flash script
+- [TanStack Start](tanstack-start-setup.md): TanStackStartThemeScript, TanStackThemeProvider and useTanStackTheme
+- [Vite](vite-setup.md): ViteThemeProvider, useViteTheme and the themeScript() plugin
+- [Other SPA build tools](spa-build-tools.md): Farm, Rsbuild, Rspack, webpack, esbuild, Parcel, Bun, Ionify and any other tool, with getThemeScript()
+
+## Reference
+
+- [Theme transitions](theme-transitions.md): the effects, origins, durations and SVG logos
+- [Package README](../README.md): the API reference for the shared hook

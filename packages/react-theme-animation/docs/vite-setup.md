@@ -69,22 +69,9 @@ export default defineConfig({
 })
 ```
 
-### Other bundlers
+### Other build tools
 
-`getThemeScript()` returns the script as a string. Put it in an inline `<script>` at the start of `<head>`:
-
-```ts
-import { getThemeScript } from '@space-man/react-theme-animation/core'
-
-const html = `<script>${getThemeScript()}</script>`
-```
-
-- **Rsbuild:** pass it in `html.tags`.
-- **Rspack and webpack:** put it in the `templateContent` of `HtmlRspackPlugin` or `html-webpack-plugin`.
-- **Farm:** add `themeScript()` to `vitePlugins`.
-- **Parcel, esbuild, Bun and Ionify:** write `index.html` from a template before the build.
-
-Each setup is a working app in the [build tool examples](https://github.com/tonyedgal/spaceman-rta-framework-guides/tree/main/apps).
+For Farm, Rsbuild, Rspack, webpack, esbuild, Parcel, Bun or Ionify, read [SPA build tools setup](./spa-build-tools.md).
 
 ### Options
 
@@ -297,6 +284,7 @@ If your app already has a lot of CSS transitions, try enabling `disableTransitio
 
 - [Next.js / SSR Setup](./nextjs-setup.md)
 - [TanStack Start Setup](./tanstack-start-setup.md)
+- [SPA Build Tools Setup](./spa-build-tools.md)
 - [Package README](../README.md)
 
 See [Theme transitions](theme-transitions.md) for the shared animation settings and per-call options.
