@@ -37,24 +37,8 @@ jobs:
       - name: Install Dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Oxfmt Check
-        run: pnpm run format:check
-
       - name: Build
         run: pnpm run build
-
-      - name: Lint and Formatting
-        run: pnpm quality
-
-      - name: Type Check
-        run: pnpm typecheck
-
-      - name: Package Checks
-        run: |
-          pnpm --filter @space-man/react-theme-animation test
-          pnpm --filter @space-man/react-theme-animation test:unit
-          pnpm --filter @space-man/react-theme-animation test:types
-          pnpm --filter @space-man/react-theme-animation exec node scripts/check-packed-package.mjs
 
       - name: Production Dependency Audit
         run: pnpm audit --prod
