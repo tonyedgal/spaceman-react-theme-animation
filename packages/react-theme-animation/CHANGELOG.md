@@ -1,5 +1,18 @@
 # @space-man/react-theme-animation
 
+## 3.2.0
+
+### Minor Changes
+
+- f8403ea: Remove the `ThemeSwitcher` and `ThemeSelector` components and their prop types. The package no longer needs `motion`, `@radix-ui/react-select` or `clsx`. Build theme controls with the hook, or pick one at ui-theme.dev. Add an API reference to the shipped docs.
+
+### Patch Changes
+
+- 4667107: Fix the Next.js provider leaving both `light` and `dark` on `<html>` after a theme switch. The provider now removes the `light` class that its pre-hydration script writes. With the `system` theme, the script now writes the resolved `light` or `dark` value instead of `system`, so a dark system preference no longer paints light before hydration.
+- 2942c44: Ship the setup guides in the package under `docs/`, with a `docs/llms.txt` index and a new guide for Farm, Rsbuild, Rspack, webpack, esbuild, Parcel, Bun and Ionify. Agents can read the docs for the installed version from `node_modules`.
+- 8dba986: Add `getThemeScript()` and a Vite plugin at `@space-man/react-theme-animation/vite`. The script applies the saved theme before React runs, so a plain React app does not flash the wrong theme on load. It works with any bundler: put the string in an inline `<script>` at the start of `<head>`. Its defaults match `ViteThemeProvider`, so the script and the provider write the same classes.
+- 4064413: Point the npm `homepage` at https://rta.spaceman.sh, describe the package by what it does, and add search keywords for dark mode, color themes, theme toggles and TanStack Start. The setup guides now link to the framework guides at rta.spaceman.sh instead of the removed workspace examples.
+
 ## 3.1.0
 
 ### Minor Changes
