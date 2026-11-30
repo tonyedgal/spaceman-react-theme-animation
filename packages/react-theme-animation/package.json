@@ -1,6 +1,6 @@
 {
   "name": "@space-man/react-theme-animation",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "description": "Animated theme switching for React with the View Transitions API: dark mode, color themes and no-flash setups for Next.js, Vite and TanStack Start",
   "keywords": [
     "animation",
