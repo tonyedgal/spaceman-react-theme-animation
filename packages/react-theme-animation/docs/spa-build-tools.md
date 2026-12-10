@@ -71,6 +71,8 @@ export default defineConfig({
 })
 ```
 
+If you add other Vite plugins, put `themeScript()` last in `vitePlugins`.
+
 ### Rsbuild
 
 Pass the script in `html.tags`, first in `<head>`:

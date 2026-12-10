@@ -69,6 +69,8 @@ export default defineConfig({
 })
 ```
 
+Put `themeScript()` last in `plugins`. The plugin then adds its script after the other plugins, so the script stays first in `<head>`.
+
 ### Other build tools
 
 For Farm, Rsbuild, Rspack, webpack, esbuild, Parcel, Bun or Ionify, read [SPA build tools setup](./spa-build-tools.md).
