@@ -1,4 +1,9 @@
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+
 import { expect, test, type Page } from '@playwright/test'
+import { build, type Plugin } from 'vite'
 
 import { getThemeScript } from '@space-man/react-theme-animation/core'
 import { themeScript } from '@space-man/react-theme-animation/vite'
@@ -125,16 +130,31 @@ test('the vite provider keeps the classes the script wrote', async ({
   expect(modes(result.after)).toEqual(['dark'])
 })
 
-test('the vite plugin puts the script first in head with a nonce', () => {
-  const plugin = themeScript({ nonce: 'abc' })
-  const tags = plugin.transformIndexHtml.handler()
+test('the vite plugin puts the script first in head with a nonce', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'theme-script-'))
+  await writeFile(
+    join(root, 'index.html'),
+    '<!doctype html><html><head><title>t</title></head><body><script type="module" src="/main.js"></script></body></html>',
+  )
+  await writeFile(join(root, 'main.js'), 'document.title = "ok"')
 
-  expect(tags).toEqual([
-    {
-      tag: 'script',
-      attrs: { nonce: 'abc' },
-      children: getThemeScript(),
-      injectTo: 'head-prepend',
-    },
-  ])
+  const otherPrepend: Plugin = {
+    name: 'other-head-prepend',
+    transformIndexHtml: () => [
+      { tag: 'script', children: 'window.other = 1', injectTo: 'head-prepend' },
+    ],
+  }
+
+  await build({
+    root,
+    logLevel: 'silent',
+    plugins: [otherPrepend, themeScript({ nonce: 'abc' })],
+  })
+
+  const html = await readFile(join(root, 'dist', 'index.html'), 'utf8')
+  await rm(root, { recursive: true, force: true })
+  const head = html.slice(html.indexOf('<head>') + '<head>'.length)
+
+  expect(head.trimStart()).toMatch(/^<script nonce="abc">/)
+  expect(head).toContain(getThemeScript())
 })
