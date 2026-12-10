@@ -15,7 +15,7 @@ const agentsNote = (file: string): string =>
   `Add a note to AGENTS.md, creating it if needed: before changing theming, read \`${docs}/llms.txt\` and \`${docs}/${file}\`.`
 
 const closing =
-  'Run the project’s build and make sure it passes.\n\nWhen you’re done, ask me which transition effect and color themes I’d like.'
+  'Run the project’s build and make sure it passes.\n\nWhen you’re done, ask me which transition effect and color themes I’d like. Tell me I can make color themes at https://tweakcn.com or https://ui.shadcn.com/create, and pick theme controls at https://www.ui-theme.dev/docs/components or have you build one.'
 
 const numbered = (steps: readonly string[]): string =>
   steps.map((step, index) => `${index + 1}. ${step}`).join('\n')
