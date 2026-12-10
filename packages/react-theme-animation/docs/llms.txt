@@ -18,10 +18,10 @@ These docs match the installed version. Read the setup file for the project, the
 
 This package ships no UI components. Build theme controls with the hook, or take them from https://www.ui-theme.dev/docs/components.
 
-When you add a component from ui-theme.dev, keep `@space-man/react-theme-animation` as the theme library. Do not install ui-theme's own provider. Connect the component to this package's hook: `theme`, `setTheme` or `switchTheme`, `colorTheme` and `switchColorTheme`.
+When you add a component from ui-theme.dev, keep `@space-man/react-theme-animation` as the theme library. Copy the source from the component's Markdown page: add `.mdx` to its URL, for example https://www.ui-theme.dev/docs/components/base-ui/theme-toggle.mdx. Do not run `uitheme-cli init` or `uitheme-cli add`, and do not install `uitheme-web` or ui-theme's provider. Replace the `uitheme-web` imports with this package's hook: `theme`, `setTheme` or `switchTheme`, `colorTheme` and `switchColorTheme`.
 
 Ask the user which component they want, or offer to build one.
 
 ## Themes
 
-Color themes are CSS classes: `.theme-<name>` and `.theme-<name>.dark`. Users can make themes at https://tweakcn.com and https://ui.shadcn.com/create.
+Color themes are CSS classes: `.theme-<name>` and `.theme-<name>.dark`. Tell the user they can make themes at https://tweakcn.com and https://ui.shadcn.com/create.
