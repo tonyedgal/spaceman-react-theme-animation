@@ -1,4 +1,6 @@
 @import 'tailwindcss';
+@import '@fontsource/barlow/400.css';
+@import '@fontsource/barlow/500.css';
 @import '@fontsource/noto-sans/400.css';
 @import '@fontsource/noto-sans/500.css';
 @import '@fontsource-variable/geist-mono';
@@ -190,6 +192,9 @@
   --shadow-modal: var(--shadow-modal);
   --shadow-hairline: var(--shadow-hairline);
   --shadow-swatch: var(--shadow-swatch);
+  --color-swatch-dark: oklch(from var(--primary) 0.38 c h);
+  --color-swatch-mid: oklch(from var(--primary) 0.6 c h);
+  --color-swatch-light: oklch(from var(--primary) 0.86 c h);
   --color-backdrop: var(--backdrop);
   --color-code-foreground: var(--code-foreground);
   --color-code-muted: var(--code-muted);
@@ -214,6 +219,12 @@
   --breakpoint-md: 48rem;
 }
 
+/* the next 14px swatch overlaps this one by 7px; cut a 1.5px gap around it */
+@utility swatch-under {
+  margin-right: -7px;
+  mask: radial-gradient(circle 8.5px at 100% 50%, transparent 99%, #000);
+}
+
 @utility scrollbar-none {
   scrollbar-width: none;
 
@@ -236,10 +247,6 @@
 
 @utility max-h-sheet {
   max-height: 90dvh;
-}
-
-@utility max-h-prompt {
-  max-height: 44dvh;
 }
 
 @utility w-dialog {
@@ -291,6 +298,8 @@
 }
 
 @theme {
+  --font-ui: 'Noto Sans', ui-sans-serif, system-ui, sans-serif;
+  --breakpoint-xs: 22.5rem;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 }
