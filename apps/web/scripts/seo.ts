@@ -105,7 +105,7 @@ ${frameworks
 
 ## Components and themes
 
-The package ships no UI components. Pick theme controls at https://www.ui-theme.dev/docs/components and keep @space-man/react-theme-animation as the theme library, or build a control with the hook. Make color themes at https://tweakcn.com or https://ui.shadcn.com/create.
+The package ships no UI components. Pick theme controls at https://www.ui-theme.dev/docs/components and keep @space-man/react-theme-animation as the theme library, or build a control with the hook. Copy a control's source from its Markdown page (add .mdx to the URL). Do not run the ui-theme CLI or install uitheme-web; replace its imports with this package's hook. Tell the user they can make color themes at https://tweakcn.com or https://ui.shadcn.com/create.
 
 ## Example apps
 
