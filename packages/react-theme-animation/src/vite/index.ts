@@ -17,7 +17,7 @@ export interface ThemeScriptTag {
 export interface ThemeScriptPlugin {
   readonly name: string
   readonly transformIndexHtml: {
-    readonly order: 'pre'
+    readonly order: 'post'
     readonly handler: () => ThemeScriptTag[]
   }
 }
@@ -32,7 +32,7 @@ export function themeScript({
   return {
     name: 'spaceman-theme-script',
     transformIndexHtml: {
-      order: 'pre',
+      order: 'post',
       handler: () => [
         { tag: 'script', attrs, children, injectTo: 'head-prepend' },
       ],
