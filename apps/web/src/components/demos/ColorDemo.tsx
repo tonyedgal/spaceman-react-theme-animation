@@ -14,7 +14,7 @@ export function ColorDemo(): React.JSX.Element {
       <div
         role='radiogroup'
         aria-label='Color theme'
-        className='grid grid-cols-2 gap-1.5 sm:grid-cols-3 md:grid-cols-2'
+        className='xs:grid-cols-2 font-ui grid grid-cols-1 gap-1.5 sm:grid-cols-3 md:grid-cols-2'
       >
         {colorThemes.map((name) => (
           <ColorSwatch key={name} name={name} />
