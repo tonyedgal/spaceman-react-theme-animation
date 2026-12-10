@@ -668,7 +668,7 @@
   --sidebar-accent-foreground: oklch(0.3772 0.0619 212.664);
   --sidebar-border: oklch(0.8931 0.0205 204.4136);
   --sidebar-ring: oklch(0.5624 0.0947 203.2755);
-  --font-sans: Courier New, monospace;
+  --font-sans: Barlow, sans-serif;
   --font-serif: Courier New, monospace;
   --font-mono: Courier New, monospace;
   --shadow-color: hsl(185 70% 30% / 0.15);
@@ -734,7 +734,7 @@
   --sidebar-accent-foreground: oklch(0.852 0.1269 195.0354);
   --sidebar-border: oklch(0.3775 0.0564 216.501);
   --sidebar-ring: oklch(0.852 0.1269 195.0354);
-  --font-sans: Source Code Pro, monospace;
+  --font-sans: Barlow, sans-serif;
   --font-serif: Source Code Pro, monospace;
   --font-mono: Source Code Pro, monospace;
   --shadow-color: hsl(180 70% 60% / 0.2);

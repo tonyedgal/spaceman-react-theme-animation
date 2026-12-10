@@ -1,22 +1,46 @@
 import { useEffect } from 'react'
 
-import { useTanStackTheme } from '@space-man/react-theme-animation'
+// palettes use oklch, which the browser chrome may not read as a theme-color
+function toRgb(color: string): string | undefined {
+  const context = document.createElement('canvas').getContext('2d')
 
-const colors = { light: '#f9f9f8', dark: '#0c0c0b' } as const
+  if (!context) return undefined
+
+  context.fillStyle = color
+  context.fillRect(0, 0, 1, 1)
+
+  const [red, green, blue] = context.getImageData(0, 0, 1, 1).data
+
+  return `rgb(${red}, ${green}, ${blue})`
+}
 
 export function ThemeColorSync(): null {
-  const { resolvedTheme, isHydrated } = useTanStackTheme()
-
-  // the os-based theme-color tags are wrong once the visitor picks a theme in the app
+  // the os-based theme-color tags are wrong once the visitor picks a mode or a palette
   useEffect(() => {
-    if (!isHydrated) return
+    const root = document.documentElement
 
-    for (const tag of document.querySelectorAll<HTMLMetaElement>(
-      'meta[name="theme-color"]',
-    )) {
-      tag.content = colors[resolvedTheme]
+    const sync = (): void => {
+      const color = toRgb(getComputedStyle(root).backgroundColor)
+
+      if (color === undefined) return
+
+      for (const tag of document.querySelectorAll<HTMLMetaElement>(
+        'meta[name="theme-color"]',
+      )) {
+        tag.content = color
+      }
     }
-  }, [resolvedTheme, isHydrated])
+
+    sync()
+
+    const observer = new MutationObserver(sync)
+
+    observer.observe(root, { attributes: true, attributeFilter: ['class'] })
+
+    return (): void => {
+      observer.disconnect()
+    }
+  }, [])
 
   return null
 }

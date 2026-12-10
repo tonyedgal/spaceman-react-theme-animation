@@ -23,7 +23,7 @@ export function ColorSwatch({
         }).catch(() => undefined)
       }}
       className={clsx(
-        'press rounded-control tracking-control flex h-9 items-center gap-2 pr-3 pl-2.5 text-sm max-md:h-11',
+        'press rounded-control tracking-control flex h-9 items-center gap-1.5 px-2.5 text-sm max-md:h-11',
         active
           ? 'bg-raised text-ink-12 dark:bg-ink-4 shadow-button-on'
           : 'text-ink-11 [@media(hover:hover)_and_(pointer:fine)]:hover:bg-ink-3 [@media(hover:hover)_and_(pointer:fine)]:hover:text-ink-12',
@@ -32,11 +32,15 @@ export function ColorSwatch({
       <span
         aria-hidden
         className={clsx(
-          'shadow-swatch size-3 shrink-0 rounded-full bg-(--primary)',
+          'flex shrink-0',
           `theme-${name}`,
           resolvedTheme === 'dark' && 'dark',
         )}
-      />
+      >
+        <span className='shadow-swatch bg-swatch-dark swatch-under size-3.5 rounded-full' />
+        <span className='shadow-swatch bg-swatch-mid swatch-under size-3.5 rounded-full' />
+        <span className='shadow-swatch bg-swatch-light size-3.5 rounded-full' />
+      </span>
       {colorThemeLabels[name]}
     </button>
   )
